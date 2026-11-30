@@ -1,0 +1,7 @@
+/* Formule lunghe: scorrono in orizzontale invece di uscire dalla colonna del testo */
+.md-typeset mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.1em 0;
+}

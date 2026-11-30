@@ -331,7 +331,17 @@ Conseguenze:
 
 1. Intersezioni: $x^2 = x + 2 \iff x^2 - x - 2 = 0 \iff x = -1$ o $x = 2$.
 2. Fra $-1$ e $2$ la retta sta sopra la parabola (per esempio in $x = 0$: $2 > 0$).
-3. $\displaystyle A = \int_{-1}^{2}(x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{2} = \left(2 + 4 - \frac{8}{3}\right) - \left(\frac{1}{2} - 2 + \frac{1}{3}\right) = \frac{10}{3} + \frac{7}{6}.$
+3. L'area è l'integrale della differenza fra la funzione sopra e quella sotto:
+
+    $$
+    A = \int_{-1}^{2}(x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{2}.
+    $$
+
+4. Si valuta la primitiva agli estremi:
+
+    $$
+    A = \left(2 + 4 - \frac{8}{3}\right) - \left(\frac{1}{2} - 2 + \frac{1}{3}\right) = \frac{10}{3} + \frac{7}{6} = \frac{9}{2}.
+    $$
 
 **Risultato.** $A = \dfrac{9}{2}$.
 
