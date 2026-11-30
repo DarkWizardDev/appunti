@@ -7,7 +7,7 @@ Appunti universitari del primo anno di Ingegneria, riscritti per argomento e lib
 | Materia | Contenuto | Stato |
 | --- | --- | --- |
 | [Chimica](docs/chimica/index.md) | 30 capitoli, dalla nomenclatura all'elettrochimica | completa |
-| Analisi | | in preparazione |
+| [Analisi](docs/analisi/index.md) | 20 capitoli, dalla logica agli integrali impropri | completa |
 | Informatica | | in preparazione |
 
 ## Leggere gli appunti

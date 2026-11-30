@@ -84,3 +84,25 @@ nav:
       - "28. Celle galvaniche": chimica/28-celle-galvaniche.md
       - "29. Pile e batterie": chimica/29-pile-e-batterie.md
       - "30. Elettrolisi": chimica/30-elettrolisi.md
+  - Analisi:
+      - analisi/index.md
+      - "1. Logica e linguaggio matematico": analisi/01-logica.md
+      - "2. Insiemi": analisi/02-insiemi.md
+      - "3. Insiemi numerici e numeri reali": analisi/03-numeri-reali.md
+      - "4. Intervalli, estremo superiore e inferiore": analisi/04-estremo-superiore.md
+      - "5. Valore assoluto e disequazioni": analisi/05-valore-assoluto-e-disequazioni.md
+      - "6. Funzioni: definizioni e proprietà": analisi/06-funzioni.md
+      - "7. Composizione e funzione inversa": analisi/07-composizione-e-inversa.md
+      - "8. Funzioni elementari": analisi/08-funzioni-elementari.md
+      - "9. Successioni e loro limiti": analisi/09-successioni.md
+      - "10. Limiti di funzioni": analisi/10-limiti-di-funzioni.md
+      - "11. Continuità": analisi/11-continuita.md
+      - "12. Simboli di Landau e calcolo dei limiti": analisi/12-simboli-di-landau.md
+      - "13. La derivata": analisi/13-derivata.md
+      - "14. Teoremi del calcolo differenziale": analisi/14-teoremi-del-calcolo-differenziale.md
+      - "15. Convessità e flessi": analisi/15-convessita.md
+      - "16. Formula di Taylor": analisi/16-formula-di-taylor.md
+      - "17. Primitive e metodi di integrazione": analisi/17-primitive.md
+      - "18. Integrazione delle funzioni razionali": analisi/18-integrazione-funzioni-razionali.md
+      - "19. Integrale di Riemann e teorema fondamentale": analisi/19-integrale-definito.md
+      - "20. Integrali impropri": analisi/20-integrali-impropri.md
