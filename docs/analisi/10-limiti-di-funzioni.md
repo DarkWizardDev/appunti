@@ -119,10 +119,18 @@ La forma contronominale è altrettanto utile: se $f(x) \geq 0$ in un intorno buc
 !!! tip "Teorema dei carabinieri"
     Se $g(x) \leq f(x) \leq h(x)$ in un intorno bucato di $c$ e $g, h \to l$, allora $f \to l$.
 
-La dimostrazione è come per le successioni: fissato $\varepsilon$, si prendono i $\delta$ delle tre condizioni (le due convergenze e la disuguaglianza) e si usa il più piccolo.
+**Dimostrazione ($l$ finito, $c = x_0$).** Fissato $\varepsilon > 0$, esistono $\delta_1$ e $\delta_2$ tali che $l - \varepsilon < g(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta_1$ e $l - \varepsilon < h(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta_2$; inoltre la disuguaglianza $g \leq f \leq h$ vale per $0 < |x - x_0| < \delta_3$. Con $\delta_0 = \min\{\delta_1, \delta_2, \delta_3\}$, per $0 < |x - x_0| < \delta_0$:
+
+$$
+l - \varepsilon < g(x) \leq f(x) \leq h(x) < l + \varepsilon,
+$$
+
+cioè $|f(x) - l| < \varepsilon$.
 
 !!! tip "Teorema (limitatezza locale)"
-    Se $\lim_{x \to c} f(x) = l \in \mathbb{R}$, allora $f$ è limitata in un intorno bucato di $c$. (Con $\varepsilon = 1$: $l - 1 < f(x) < l + 1$.)
+    Se $\lim_{x \to c} f(x) = l \in \mathbb{R}$, allora $f$ è limitata in un intorno bucato di $c$.
+
+**Dimostrazione.** Con $\varepsilon = 1$ nella definizione di limite esiste un intorno bucato di $c$ in cui $l - 1 < f(x) < l + 1$: in quell'intorno $f$ ha minorante $l - 1$ e maggiorante $l + 1$.
 
 ### 3.1 Infinitesimi, infiniti e funzioni limitate
 

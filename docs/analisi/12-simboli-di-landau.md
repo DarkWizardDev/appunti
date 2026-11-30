@@ -118,7 +118,15 @@ Il senso della 6: vicino a 0, $x^2$ è molto più piccolo di $x$; quindi $o(x^2)
         \lim \frac{f_1 + f_2}{g_1 + g_2} = \lim\frac{f_1}{g_1}.
         $$
 
-**Dimostrazione della 1 (quoziente).** $\dfrac{f_1}{g_1} = \dfrac{f_1}{f_2}\cdot\dfrac{f_2}{g_2}\cdot\dfrac{g_2}{g_1}$, e il primo e il terzo fattore tendono a 1.
+**Dimostrazione della 1.** Per il quoziente, $\dfrac{f_1}{g_1} = \dfrac{f_1}{f_2}\cdot\dfrac{f_2}{g_2}\cdot\dfrac{g_2}{g_1}$, e il primo e il terzo fattore tendono a 1. Per il prodotto, $f_1 g_1 = \dfrac{f_1}{f_2}\cdot\dfrac{g_1}{g_2}\cdot f_2 g_2$, e di nuovo i primi due fattori tendono a 1.
+
+**Dimostrazione della 2.** Si raccolgono $f_1$ al numeratore e $g_1$ al denominatore:
+
+$$
+\frac{f_1 + f_2}{g_1 + g_2} = \frac{f_1}{g_1}\cdot\frac{1 + \frac{f_2}{f_1}}{1 + \frac{g_2}{g_1}}.
+$$
+
+Poiché $\dfrac{f_2}{f_1} \to 0$ e $\dfrac{g_2}{g_1} \to 0$, il secondo fattore tende a $1$, quindi i due limiti coincidono.
 
 In pratica: in un **prodotto** o in un **quoziente** ogni fattore si può sostituire con un suo asintotico; in una **somma** si possono buttare via i termini trascurabili rispetto agli altri.
 

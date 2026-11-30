@@ -82,7 +82,7 @@ $$
 
 La pendenza della corda sta fra le due pendenze delle tangenti; in particolare $f'(x_1) \leq f'(x_2)$.
 
-**Idea di $(\Leftarrow)$.** Per Lagrange $f(x) - f(x_0) = f'(c)(x - x_0)$ con $c$ fra $x_0$ e $x$. Se $x > x_0$, allora $c > x_0$ e $f'(c) \geq f'(x_0)$; se $x < x_0$, allora $f'(c) \leq f'(x_0)$ ma $x - x_0 < 0$. In entrambi i casi $f'(c)(x - x_0) \geq f'(x_0)(x - x_0)$, che è la disuguaglianza della tangente.
+**Dimostrazione di $(\Leftarrow)$ nel punto 1.** Fissato $x_0 \in I$, per Lagrange $f(x) - f(x_0) = f'(c)(x - x_0)$ con $c$ fra $x_0$ e $x$. Se $x > x_0$, allora $c > x_0$ e $f'(c) \geq f'(x_0)$; se $x < x_0$, allora $f'(c) \leq f'(x_0)$ ma $x - x_0 < 0$. In entrambi i casi $f'(c)(x - x_0) \geq f'(x_0)(x - x_0)$, che è la disuguaglianza della tangente.
 
 Unendo il teorema con il [test di monotonia](14-teoremi-del-calcolo-differenziale.md#5-conseguenze-derivata-e-monotonia) applicato a $f'$:
 
