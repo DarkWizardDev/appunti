@@ -261,6 +261,8 @@ Mettendo insieme i due esempi (con il caso analogo « $n$ pari $\Rightarrow n^2$
 !!! info "Approfondimento"
     La matematica si inventa o si scopre? I **formalisti** la vedono come un gioco di simboli governato da regole scelte da noi; i **platonisti** pensano che gli oggetti matematici esistano indipendentemente da noi e che il matematico li scopra. La questione resta aperta; per lo studio pratico conta che le regole logiche di questo capitolo valgano in entrambe le visioni.
 
+    C'è anche una differenza tra chi la studia. Alcuni sono **centometristi**: colgono un'idea al volo e passano subito alla successiva. Altri sono più **lenti**: hanno bisogno di rigirarla, provarla sugli esempi e scriverla in simboli prima di sentirla propria. Nessuno dei due stili è sbagliato. Il primo dà velocità, il secondo solidità, e chi va piano arriva spesso a capire più a fondo. Questi appunti sono pensati per entrambi: le definizioni sono precise per chi vuole verificare ogni passo, i riquadri «Da ricordare» servono a chi vuole l'essenziale.
+
 ---
 
 ## Esercizi
