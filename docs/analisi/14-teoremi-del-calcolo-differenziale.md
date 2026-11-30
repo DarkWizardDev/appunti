@@ -216,8 +216,22 @@ In pratica, studiando il **segno di $f'$** si trovano gli intervalli di monotoni
 
 Il teorema di Lagrange ha una versione per due funzioni, da cui segue un metodo per le forme indeterminate.
 
-!!! info "Approfondimento"
-    **Teorema di Cauchy.** Se $f$ e $g$ sono continue su $[a, b]$, derivabili su $(a, b)$ e $g' \neq 0$ su $(a, b)$, allora esiste $c \in (a, b)$ con $\dfrac{f(b) - f(a)}{g(b) - g(a)} = \dfrac{f'(c)}{g'(c)}$. Si dimostra applicando Rolle a $h(x) = f(x)\big(g(b) - g(a)\big) - g(x)\big(f(b) - f(a)\big)$, che ha $h(a) = h(b)$.
+!!! tip "Teorema di Cauchy"
+    Se $f$ e $g$ sono continue su $[a, b]$, derivabili su $(a, b)$ e $g'(x) \neq 0$ per ogni $x \in (a, b)$, allora $g(b) \neq g(a)$ ed esiste $c \in (a, b)$ con
+
+    $$
+    \frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(c)}{g'(c)}.
+    $$
+
+**Dimostrazione.** Se fosse $g(a) = g(b)$, per Rolle $g'$ si annullerebbe in un punto di $(a, b)$, contro l'ipotesi: quindi $g(b) \neq g(a)$. Consideriamo
+
+$$
+h(x) = f(x)\big(g(b) - g(a)\big) - g(x)\big(f(b) - f(a)\big).
+$$
+
+È continua su $[a, b]$ e derivabile su $(a, b)$. Svolgendo i conti, $h(a) = f(a)g(b) - g(a)f(b) = h(b)$. Per Rolle esiste $c \in (a, b)$ con $h'(c) = 0$, cioè $f'(c)\big(g(b) - g(a)\big) = g'(c)\big(f(b) - f(a)\big)$. Dividendo per $g'(c)\big(g(b) - g(a)\big) \neq 0$ si ottiene la tesi.
+
+Con $g(x) = x$ il teorema di Cauchy diventa il teorema di Lagrange.
 
 !!! tip "Teorema di de l'Hôpital"
     Siano $f$ e $g$ derivabili in un intorno bucato di $c \in \overline{\mathbb{R}}$, con $g'(x) \neq 0$, e supponiamo che $\tfrac{f}{g}$ sia una forma $\tfrac{0}{0}$ oppure $\tfrac{\infty}{\infty}$ per $x \to c$. Se esiste
@@ -227,6 +241,46 @@ Il teorema di Lagrange ha una versione per due funzioni, da cui segue un metodo 
     $$
 
     allora esiste anche $\lim_{x\to c}\dfrac{f(x)}{g(x)}$ ed è uguale a $L$.
+
+**Dimostrazione (forma $\tfrac{0}{0}$, $c = x_0^+$ con $x_0 \in \mathbb{R}$).** Poniamo $f(x_0) = g(x_0) = 0$: così $f$ e $g$ diventano continue in $x_0$ da destra, e per ogni $x$ abbastanza vicino a $x_0$ (con $x > x_0$) sono continue su $[x_0, x]$ e derivabili su $(x_0, x)$. Per il teorema di Cauchy su $[x_0, x]$ si ha $g(x) \neq g(x_0) = 0$ ed esiste $\xi_x \in (x_0, x)$ con
+
+$$
+\frac{f(x)}{g(x)} = \frac{f(x) - f(x_0)}{g(x) - g(x_0)} = \frac{f'(\xi_x)}{g'(\xi_x)}.
+$$
+
+Sia $V$ un intorno di $L$. Per ipotesi esiste $\delta > 0$ tale che $\dfrac{f'(t)}{g'(t)} \in V$ per ogni $t \in (x_0, x_0 + \delta)$. Se $x_0 < x < x_0 + \delta$, anche $\xi_x$ sta in $(x_0, x_0 + \delta)$, quindi $\dfrac{f(x)}{g(x)} = \dfrac{f'(\xi_x)}{g'(\xi_x)} \in V$. Per la definizione di limite, $\dfrac{f}{g} \to L$.
+
+Gli altri casi si riconducono a questo:
+
+- per $x \to x_0^-$ il ragionamento è identico su $[x, x_0]$, e per $x \to x_0$ basta unire i due limiti laterali;
+- per $x \to +\infty$ si pone $x = \tfrac{1}{t}$ con $t \to 0^+$. Le funzioni $F(t) = f\big(\tfrac{1}{t}\big)$ e $G(t) = g\big(\tfrac{1}{t}\big)$ danno ancora una forma $\tfrac{0}{0}$ e
+
+    $$
+    \frac{F'(t)}{G'(t)} = \frac{-\frac{1}{t^2}f'\big(\frac{1}{t}\big)}{-\frac{1}{t^2}g'\big(\frac{1}{t}\big)} = \frac{f'\big(\frac{1}{t}\big)}{g'\big(\frac{1}{t}\big)} \to L,
+    $$
+
+    quindi per il caso già dimostrato $\dfrac{f(x)}{g(x)} = \dfrac{F(t)}{G(t)} \to L$. Per $x \to -\infty$ è lo stesso con $t \to 0^-$.
+
+!!! info "Approfondimento: la forma $\tfrac{\infty}{\infty}$"
+    Sia $|g(x)| \to +\infty$ per $x \to x_0^+$ e $L$ finito. Fissato $\varepsilon > 0$, per ipotesi esiste $y > x_0$ tale che $\left|\dfrac{f'(t)}{g'(t)} - L\right| < \varepsilon$ per ogni $t \in (x_0, y)$. Per $x \in (x_0, y)$ il teorema di Cauchy su $[x, y]$ dà
+
+    $$
+    Q(x) = \frac{f(x) - f(y)}{g(x) - g(y)} = \frac{f'(\xi)}{g'(\xi)}, \quad \xi \in (x, y), \qquad \text{quindi} \quad |Q(x) - L| < \varepsilon.
+    $$
+
+    Si verifica direttamente l'identità
+
+    $$
+    \frac{f(x)}{g(x)} = \frac{f(y)}{g(x)} + \left(1 - \frac{g(y)}{g(x)}\right) Q(x).
+    $$
+
+    Con $y$ fissato e $x \to x_0^+$, si ha $\dfrac{f(y)}{g(x)} \to 0$ e $\dfrac{g(y)}{g(x)} \to 0$ perché $|g(x)| \to +\infty$. Allora, per $x$ abbastanza vicino a $x_0$,
+
+    $$
+    \left|\frac{f(x)}{g(x)} - L\right| \leq \left|\frac{f(y)}{g(x)}\right| + \left|1 - \frac{g(y)}{g(x)}\right|\,|Q(x) - L| + \left|\frac{g(y)}{g(x)}\right|\,|L| < \varepsilon + 2\varepsilon + \varepsilon = 4\varepsilon.
+    $$
+
+    Poiché $\varepsilon$ è arbitrario, $\dfrac{f}{g} \to L$. Il caso $L = \pm\infty$ e gli altri valori di $c$ si trattano allo stesso modo. Si noti che non serve sapere che $f$ tende a infinito: basta che lo faccia $g$.
 
 **Esempi.**
 

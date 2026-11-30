@@ -38,7 +38,29 @@ Ogni ipotesi in più migliora l'errore di un ordine. Se $f$ è derivabile due vo
     f(x) = T_{n, x_0}(x) + o\big((x - x_0)^n\big) \qquad (x \to x_0).
     $$
 
-**Idea della dimostrazione.** Il resto $R(x) = f(x) - T_{n, x_0}(x)$ ha in $x_0$ valore e prime $n$ derivate nulli. Applicando de l'Hôpital $n - 1$ volte a $\dfrac{R(x)}{(x - x_0)^n}$ si arriva a $\dfrac{R^{(n-1)}(x)}{n!\,(x - x_0)}$, che tende a $\tfrac{R^{(n)}(x_0)}{n!} = 0$ per la definizione di derivata.
+**Dimostrazione.** Sia $R(x) = f(x) - T_{n, x_0}(x)$. Poiché $T_{n, x_0}$ ha in $x_0$ lo stesso valore e le stesse prime $n$ derivate di $f$,
+
+$$
+R(x_0) = R'(x_0) = \dots = R^{(n)}(x_0) = 0.
+$$
+
+Dire che $f$ è derivabile $n$ volte in $x_0$ significa che $f^{(n-1)}$ esiste in un intorno di $x_0$; quindi anche $R, R', \dots, R^{(n-1)}$ esistono e sono continue in un intorno di $x_0$. Bisogna mostrare che $\dfrac{R(x)}{(x - x_0)^n} \to 0$.
+
+È una forma $\tfrac{0}{0}$. Derivando $n - 1$ volte numeratore e denominatore (ogni volta si ottiene ancora $\tfrac{0}{0}$) si arriva a
+
+$$
+\frac{R^{(n-1)}(x)}{n!\,(x - x_0)} = \frac{1}{n!}\cdot\frac{R^{(n-1)}(x) - R^{(n-1)}(x_0)}{x - x_0} \to \frac{R^{(n)}(x_0)}{n!} = 0,
+$$
+
+per la definizione di derivata. Poiché quest'ultimo limite esiste, la [regola di de l'Hôpital](14-teoremi-del-calcolo-differenziale.md#6-la-regola-di-de-lhopital), applicata a ritroso $n - 1$ volte, garantisce che esistano e valgano $0$ anche i limiti precedenti, fino a $\dfrac{R(x)}{(x - x_0)^n} \to 0$.
+
+Per $n = 2$ la dimostrazione spiega da dove viene il coefficiente $\tfrac{f''(x_0)}{2}$: cercando $a$ con $f(x) - f(x_0) - f'(x_0)(x - x_0) - a(x - x_0)^2 = o\big((x - x_0)^2\big)$, de l'Hôpital dà
+
+$$
+\lim_{x\to x_0}\frac{f(x) - f(x_0) - f'(x_0)(x - x_0)}{(x - x_0)^2} = \lim_{x\to x_0}\frac{f'(x) - f'(x_0)}{2(x - x_0)} = \frac{f''(x_0)}{2},
+$$
+
+quindi deve essere $a = \tfrac{f''(x_0)}{2}$.
 
 !!! tip "Teorema di Taylor con resto di Lagrange"
     Se $f$ è derivabile $n + 1$ volte in un intervallo che contiene $x_0$ e $x$, esiste $c$ compreso fra $x_0$ e $x$ con
@@ -96,6 +118,14 @@ Osservazioni:
 
 !!! tip "Teorema (unicità)"
     Se $f(x) = P(x) + o\big((x - x_0)^n\big)$ con $P$ polinomio di grado $\leq n$, allora $P = T_{n, x_0}$.
+
+**Dimostrazione.** Per Taylor vale anche $f(x) = T_{n, x_0}(x) + o\big((x - x_0)^n\big)$. Sottraendo, $Q = P - T_{n, x_0}$ è un polinomio di grado $\leq n$ con $Q(x) = o\big((x - x_0)^n\big)$. Scriviamolo come
+
+$$
+Q(x) = b_0 + b_1(x - x_0) + b_2(x - x_0)^2 + \dots + b_n(x - x_0)^n.
+$$
+
+Per $x \to x_0$ si ha $Q(x) \to b_0$, ma anche $Q(x) \to 0$: quindi $b_0 = 0$. Ora $\dfrac{Q(x)}{x - x_0} = b_1 + b_2(x - x_0) + \dots \to b_1$, e d'altra parte tende a $0$ perché $Q = o\big((x - x_0)^n\big)$ con $n \geq 1$: quindi $b_1 = 0$. Ripetendo con $\dfrac{Q(x)}{(x - x_0)^k}$ per $k = 2, \dots, n$ si trova $b_2 = \dots = b_n = 0$. Dunque $Q = 0$, cioè $P = T_{n, x_0}$.
 
 L'unicità permette di ottenere nuovi sviluppi **senza calcolare derivate**: sostituendo, moltiplicando e componendo quelli noti, qualunque strada porti a un polinomio con resto $o\big((x - x_0)^n\big)$ dà lo sviluppo giusto.
 
