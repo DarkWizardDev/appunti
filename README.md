@@ -8,7 +8,7 @@ Appunti universitari del primo anno di Ingegneria, riscritti per argomento e lib
 | --- | --- | --- |
 | [Chimica](docs/chimica/index.md) | 30 capitoli, dalla nomenclatura all'elettrochimica | completa |
 | [Analisi](docs/analisi/index.md) | 20 capitoli, dalla logica agli integrali impropri | completa |
-| Informatica | | in preparazione |
+| [Informatica](docs/informatica/index.md) | 29 capitoli, dal codice binario ai dizionari in Python | completa |
 
 ## Leggere gli appunti
 

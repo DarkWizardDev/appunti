@@ -6,7 +6,7 @@ Appunti universitari del primo anno di Ingegneria, organizzati per argomento. Og
 
 - [**Chimica**](chimica/index.md): trenta capitoli di chimica generale, dalla nomenclatura all'elettrochimica.
 - [**Analisi**](analisi/index.md): venti capitoli di analisi in una variabile, dalla logica agli integrali impropri.
-- **Informatica**: in preparazione.
+- [**Informatica**](informatica/index.md): ventinove capitoli, da come un calcolatore rappresenta i dati alla programmazione in Python.
 
 ---
 
