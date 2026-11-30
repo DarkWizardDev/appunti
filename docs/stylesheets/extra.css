@@ -4,4 +4,22 @@
   overflow-y: hidden;
   max-width: 100%;
   padding: 0.1em 0;
+  /* contiene anche la copia nascosta per i lettori di schermo (posizionata in assoluto) */
+  position: relative;
+}
+
+/* Formule nel testo troppo larghe per lo schermo (marcate da javascripts/mathjax.js) */
+.md-typeset mjx-container.mjx-wide {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+  position: relative;
+}
+
+/* Copia delle formule per i lettori di schermo: resta leggibile ma non allarga la pagina sui telefoni */
+.md-typeset mjx-assistive-mml {
+  width: 1px !important;
+  height: 1px !important;
 }
