@@ -1,0 +1,86 @@
+site_name: Appunti
+site_description: Appunti universitari liberi per il primo anno di Ingegneria
+copyright: Testi rilasciati con licenza CC BY-NC-SA 4.0
+
+theme:
+  name: material
+  language: it
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Passa al tema scuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Passa al tema chiaro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Chimica:
+      - chimica/index.md
+      - "1. Nomenclatura e numero di ossidazione": chimica/01-nomenclatura.md
+      - "2. La mole e le formule": chimica/02-mole-e-formule.md
+      - "3. Equazioni chimiche e stechiometria": chimica/03-equazioni-e-stechiometria.md
+      - "4. Reazioni di ossidoriduzione": chimica/04-reazioni-redox.md
+      - "5. I modelli atomici": chimica/05-modelli-atomici.md
+      - "6. Orbitali e numeri quantici": chimica/06-orbitali-e-numeri-quantici.md
+      - "7. Configurazione elettronica": chimica/07-configurazione-elettronica.md
+      - "8. Proprietà periodiche": chimica/08-proprieta-periodiche.md
+      - "9. Legame ionico e covalente": chimica/09-legame-ionico-e-covalente.md
+      - "10. Strutture di Lewis": chimica/10-strutture-di-lewis.md
+      - "11. Geometria molecolare e ibridazione": chimica/11-geometria-e-ibridazione.md
+      - "12. Legami multipli e idrocarburi": chimica/12-legami-multipli-e-idrocarburi.md
+      - "13. Orbitali molecolari e bande": chimica/13-orbitali-molecolari-e-bande.md
+      - "14. Legame metallico e solidi": chimica/14-legame-metallico-e-solidi.md
+      - "15. Lo stato gassoso": chimica/15-stato-gassoso.md
+      - "16. Teoria cinetica dei gas": chimica/16-teoria-cinetica-dei-gas.md
+      - "17. Forze intermolecolari": chimica/17-forze-intermolecolari.md
+      - "18. Lo stato liquido": chimica/18-stato-liquido.md
+      - "19. Soluzioni e concentrazioni": chimica/19-soluzioni-e-concentrazioni.md
+      - "20. Proprietà colligative": chimica/20-proprieta-colligative.md
+      - "21. Passaggi di stato e diagrammi di fase": chimica/21-passaggi-di-stato-e-diagrammi-di-fase.md
+      - "22. Termodinamica chimica": chimica/22-termodinamica-chimica.md
+      - "23. Equilibrio chimico": chimica/23-equilibrio-chimico.md
+      - "24. Cinetica chimica": chimica/24-cinetica-chimica.md
+      - "25. Solubilità e prodotto di solubilità": chimica/25-solubilita-e-kps.md
+      - "26. Acidi, basi e pH": chimica/26-acidi-basi-e-ph.md
+      - "27. Idrolisi, tamponi e indicatori": chimica/27-idrolisi-tamponi-indicatori.md
+      - "28. Celle galvaniche": chimica/28-celle-galvaniche.md
+      - "29. Pile e batterie": chimica/29-pile-e-batterie.md
+      - "30. Elettrolisi": chimica/30-elettrolisi.md
