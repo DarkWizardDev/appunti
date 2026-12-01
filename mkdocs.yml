@@ -109,3 +109,34 @@ nav:
       - "18. Integrazione delle funzioni razionali": analisi/18-integrazione-funzioni-razionali.md
       - "19. Integrale di Riemann e teorema fondamentale": analisi/19-integrale-definito.md
       - "20. Integrali impropri": analisi/20-integrali-impropri.md
+  - Informatica:
+      - informatica/index.md
+      - "1. Calcolatori e programmi": informatica/01-calcolatori-e-programmi.md
+      - "2. Numeri interi in binario": informatica/02-numeri-interi-in-binario.md
+      - "3. Numeri con segno": informatica/03-numeri-con-segno.md
+      - "4. Numeri reali in virgola mobile": informatica/04-numeri-reali-in-virgola-mobile.md
+      - "5. Codifica dei caratteri": informatica/05-codifica-dei-caratteri.md
+      - "6. Il processore e il ciclo di istruzione": informatica/06-processore-e-ciclo-di-istruzione.md
+      - "7. Memoria, bus e sistema operativo": informatica/07-memoria-bus-e-sistema-operativo.md
+      - "8. Algoritmi e diagrammi di flusso": informatica/08-algoritmi-e-diagrammi-di-flusso.md
+      - "9. Il primo programma in Python": informatica/09-primo-programma-in-python.md
+      - "10. Variabili e aritmetica": informatica/10-variabili-e-aritmetica.md
+      - "11. Stringhe": informatica/11-stringhe.md
+      - "12. Input e output formattato": informatica/12-input-e-output-formattato.md
+      - "13. L'istruzione if": informatica/13-istruzione-if.md
+      - "14. Condizioni booleane e validazione": informatica/14-condizioni-booleane-e-validazione.md
+      - "15. Il ciclo while": informatica/15-ciclo-while.md
+      - "16. Il ciclo for e gli algoritmi con i cicli": informatica/16-ciclo-for-e-algoritmi-con-cicli.md
+      - "17. Numeri casuali e simulazioni": informatica/17-numeri-casuali-e-simulazioni.md
+      - "18. Funzioni": informatica/18-funzioni.md
+      - "19. Parametri, visibilità e moduli": informatica/19-parametri-visibilita-e-moduli.md
+      - "20. Liste": informatica/20-liste.md
+      - "21. Algoritmi sulle liste": informatica/21-algoritmi-sulle-liste.md
+      - "22. Tuple e comprehension": informatica/22-tuple-e-comprehension.md
+      - "23. Tabelle": informatica/23-tabelle.md
+      - "24. File di testo e CSV": informatica/24-file-di-testo-e-csv.md
+      - "25. Eccezioni": informatica/25-eccezioni.md
+      - "26. Insiemi": informatica/26-insiemi.md
+      - "27. Dizionari": informatica/27-dizionari.md
+      - "28. Scegliere il contenitore": informatica/28-scegliere-il-contenitore.md
+      - "29. Esercizi di riepilogo": informatica/29-esercizi-di-riepilogo.md
