@@ -167,6 +167,7 @@ Il **sistema operativo** gestisce le risorse della macchina e offre servizi di b
 
 ### 4.1 Che cosa gestisce
 
+- **Interprete dei comandi.** Riceve le richieste dell'utente, scritte in un terminale o date con un clic in un'interfaccia grafica, e le traduce in azioni: avviare un programma, copiare un file, aprire una cartella.
 - **Processi.** Un programma è un'entità passiva, un file sul disco; un **processo** è un programma in esecuzione, con le sue risorse (tempo di CPU, memoria, file aperti). Il sistema operativo crea, sospende e termina i processi e decide a turno chi usa il processore, così molti programmi sembrano girare insieme.
 - **Memoria principale.** Tiene traccia di quali zone della RAM sono occupate e da chi, decide quali processi caricare e quando liberare spazio.
 - **Memoria di massa.** Organizza i dati in **file** e cartelle (il **file system**), assegna e libera lo spazio, ordina le operazioni di lettura e scrittura per renderle più veloci.
