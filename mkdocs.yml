@@ -5,21 +5,30 @@ copyright: Testi rilasciati con licenza CC BY-NC-SA 4.0
 theme:
   name: material
   language: it
+  # Stile ripreso dal profilo GitHub e da Arcane Circuit Toolkit:
+  # viola su fondo quasi nero, Chakra Petch per i titoli, Instrument Sans per il testo.
+  # I colori veri sono in docs/stylesheets/extra.css.
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: indigo
-      accent: indigo
-      toggle:
-        icon: material/brightness-7
-        name: Passa al tema scuro
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Passa al tema chiaro
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Passa al tema scuro
+  font:
+    text: Instrument Sans
+    code: Fira Code
+  icon:
+    logo: material/crystal-ball
+  favicon: assets/favicon.svg
   features:
     - navigation.tabs
     - navigation.sections
@@ -38,6 +47,9 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.arithmatex:
       generic: true
   - pymdownx.superfences:
