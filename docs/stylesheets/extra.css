@@ -1,3 +1,165 @@
+/* ═══════════════ Stile del sito ═══════════════
+   Ripreso dal profilo GitHub e da Arcane Circuit Toolkit:
+   viola su fondo quasi nero, titoli in Chakra Petch, testo in Instrument Sans. */
+
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&display=swap");
+
+:root {
+  --arc-void: #08030f;
+  --arc-deep: #130826;
+  --arc-panel: #1a0c31;
+  --arc-line: #36215c;
+  --arc-royal: #4c1d95;
+  --arc-violet: #a855f7;
+  --arc-glow: #c084fc;
+  --arc-lilac: #ede4ff;
+  --arc-mist: #a99bc2;
+  --arc-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+}
+
+/* ── Tema chiaro: testo scuro su bianco, intestazione viola scuro ── */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #4c1d95;
+  --md-primary-fg-color--light: #6d28d9;
+  --md-primary-fg-color--dark: #2e1065;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-accent-fg-color: #7c3aed;
+  --md-accent-fg-color--transparent: rgba(124, 58, 237, 0.1);
+  --md-typeset-a-color: #6d28d9;
+  --md-footer-bg-color: #2e1065;
+  --md-footer-bg-color--dark: #1e0b47;
+  --arc-card-bg: #faf7ff;
+  --arc-card-line: #ddd0f5;
+  --arc-card-glow: rgba(124, 58, 237, 0.18);
+}
+
+/* ── Tema scuro: i colori di Arcane Circuit ── */
+[data-md-color-scheme="slate"] {
+  --md-hue: 270;
+  --md-default-bg-color: var(--arc-void);
+  --md-default-bg-color--light: rgba(8, 3, 15, 0.54);
+  --md-default-fg-color: rgba(237, 228, 255, 0.87);
+  --md-default-fg-color--light: rgba(237, 228, 255, 0.62);
+  --md-default-fg-color--lighter: rgba(237, 228, 255, 0.32);
+  --md-default-fg-color--lightest: rgba(237, 228, 255, 0.12);
+  --md-typeset-color: var(--arc-lilac);
+  --md-primary-fg-color: var(--arc-deep);
+  --md-primary-fg-color--light: var(--arc-panel);
+  --md-primary-fg-color--dark: var(--arc-void);
+  --md-primary-bg-color: var(--arc-lilac);
+  --md-primary-bg-color--light: rgba(237, 228, 255, 0.7);
+  --md-accent-fg-color: var(--arc-glow);
+  --md-accent-fg-color--transparent: rgba(192, 132, 252, 0.12);
+  --md-typeset-a-color: var(--arc-glow);
+  --md-code-bg-color: #140a24;
+  --md-code-fg-color: #e2d6f7;
+  --md-footer-bg-color: var(--arc-deep);
+  --md-footer-bg-color--dark: var(--arc-void);
+  --md-shadow-z1: 0 0 0 1px var(--arc-line);
+  --arc-card-bg: linear-gradient(180deg, var(--arc-deep), rgba(19, 8, 38, 0.4));
+  --arc-card-line: var(--arc-line);
+  --arc-card-glow: rgba(168, 85, 247, 0.28);
+}
+
+/* Bagliore viola in cima alla home, come su Arcane Circuit */
+[data-md-color-scheme="slate"] .md-main:has(.arc-hero) {
+  background: radial-gradient(ellipse 90% 420px at 50% 0, #2b0d55 0%, transparent 70%) no-repeat;
+}
+
+/* Intestazione e schede di navigazione: un'unica fascia scura con un filo viola sotto */
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs {
+  background-color: var(--arc-deep);
+}
+[data-md-color-scheme="slate"] .md-tabs {
+  border-bottom: 1px solid var(--arc-line);
+}
+
+/* Titoli in Chakra Petch */
+.md-header__topic,
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-nav__title,
+.md-tabs__link {
+  font-family: var(--arc-display);
+}
+.md-header__topic:first-child { font-weight: 700; }
+.md-typeset h1 { font-weight: 700; letter-spacing: 0; }
+.md-typeset h2, .md-typeset h3 { font-weight: 600; letter-spacing: 0; }
+[data-md-color-scheme="default"] .md-typeset h1 { color: #2e1065; }
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: var(--arc-lilac);
+  text-shadow: 0 0 28px rgba(168, 85, 247, 0.5);
+}
+
+/* Soluzioni a scomparsa e tabelle: bordi viola tenui */
+[data-md-color-scheme="slate"] .md-typeset details,
+[data-md-color-scheme="slate"] .md-typeset .admonition {
+  background-color: rgba(26, 12, 49, 0.45);
+}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) {
+  border-color: var(--arc-line);
+}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background-color: var(--arc-panel);
+}
+
+/* Selezione del testo */
+::selection { background: rgba(168, 85, 247, 0.35); }
+
+/* ═══════════════ Home ═══════════════ */
+
+.arc-hero {
+  text-align: center;
+  padding: 1.2rem 0 0.6rem;
+}
+.md-typeset .arc-hero h1 {
+  font-size: clamp(2.2rem, 6.5vw, 3.4rem);
+  line-height: 1.05;
+  margin: 0 0 0.8rem;
+}
+.md-typeset .arc-hero .arc-lede {
+  max-width: 52ch;
+  margin: 0 auto 0.4rem;
+  font-size: 0.9rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Schede delle materie */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  background: var(--arc-card-bg);
+  border: 1px solid var(--arc-card-line);
+  border-radius: 18px;
+  padding: 1.1rem 1.2rem 1.2rem;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 0 24px var(--arc-card-glow);
+  transform: translateY(-2px);
+}
+.md-typeset .grid.cards .twemoji.lg {
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .grid.cards strong {
+  font-family: var(--arc-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.md-typeset .grid.cards hr {
+  border-bottom-color: var(--arc-card-line);
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .grid.cards > ul > li { transition: none; }
+  .md-typeset .grid.cards > ul > li:hover { transform: none; }
+}
+
+/* ═══════════════ Formule ═══════════════ */
+
 /* Formule lunghe: scorrono in orizzontale invece di uscire dalla colonna del testo */
 .md-typeset mjx-container[display="true"] {
   overflow-x: auto;
