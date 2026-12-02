@@ -1,37 +1,34 @@
 # Calcolatori e programmi
 
-Un calcolatore sa fare pochissime cose, ma le fa in fretta e senza sbagliare. Questo capitolo spiega di cosa è fatto, cosa vuol dire «eseguire un programma» e in che senso un linguaggio come Python sta a metà strada fra noi e la macchina.
+Un calcolatore sa fare pochissime cose, ma le fa in fretta e senza sbagliare. Questo capitolo parte da un gesto quotidiano, fare un conto con il telefono, e lo usa per vedere di che cosa è fatta la macchina, che cosa capisce davvero il processore e perché per parlargli si usano linguaggi come Python.
 
 ---
 
-## 1. Che cosa studia l'informatica
+## 1. Che cosa succede quando si fa un conto con il telefono
 
-L'**informatica** studia come si rappresenta l'informazione e come la si trasforma in modo automatico. Le due parole chiave sono *rappresentare* e *trasformare*: prima bisogna decidere come scrivere i dati in una forma che una macchina può maneggiare, poi bisogna descrivere i passi che li trasformano nel risultato voluto.
+Si apre l'app della calcolatrice, si digita 12 × 7 e compare 84. Dietro questi due secondi c'è già tutto quello che fa un calcolatore.
 
-Ogni elaborazione ha la stessa forma:
+1. **L'app viene caricata.** Il programma della calcolatrice è salvato nella memoria permanente del telefono. Quando lo si apre, le sue istruzioni vengono copiate nella memoria di lavoro, la **RAM**, perché il processore legge le istruzioni solo da lì.
+2. **Arrivano i dati.** Ogni tocco sullo schermo diventa un numero che il programma riceve: prima «1», poi «2», poi «×» e così via.
+3. **Il processore esegue.** La **CPU** legge le istruzioni del programma una alla volta e le esegue. Sono istruzioni minuscole: prendi questo numero, moltiplicalo per quello, metti il risultato in quella cella di memoria.
+4. **Esce il risultato.** Altre istruzioni trasformano il numero 84 nei puntini colorati che formano le cifre sullo schermo.
+
+Togliendo i dettagli resta uno schema che vale per ogni elaborazione, da un termostato a un videogioco:
 
 ```mermaid
 flowchart LR
     I["Dati in ingresso<br/>(input)"] --> E["Elaborazione"] --> O["Risultati<br/>(output)"]
 ```
 
-Un termostato legge la temperatura (input), la confronta con quella desiderata (elaborazione) e accende o spegne la caldaia (output). Un navigatore legge la posizione e la destinazione, calcola un percorso e lo disegna sullo schermo. La struttura è sempre questa; cambia la quantità di lavoro nel mezzo.
+Il termostato riceve la temperatura della stanza, la confronta con quella desiderata e accende o spegne la caldaia. Il navigatore riceve posizione e destinazione, calcola il percorso e lo disegna. Cambia solo quanto lavoro c'è nel mezzo.
 
-Per far lavorare una macchina servono quindi tre traduzioni:
-
-1. dai dati del mondo reale a una codifica che la macchina capisce;
-2. dal procedimento che abbiamo in mente a una sequenza di operazioni che la macchina sa eseguire;
-3. dalla codifica del risultato a qualcosa che una persona sa leggere.
-
-### Tutto diventa bit
-
-Dentro un calcolatore ogni informazione (un numero, una lettera, una foto, una canzone, un video) è scritta come sequenza di **bit**, cioè di cifre che valgono 0 oppure 1. Il motivo è tecnologico: un circuito distingue in modo affidabile due soli stati, per esempio «tensione alta» e «tensione bassa». Come si passa da un numero o da una lettera a una fila di bit è l'argomento dei capitoli dal [2](02-numeri-interi-in-binario.md) al [5](05-codifica-dei-caratteri.md).
+L'**informatica** è la disciplina che studia proprio questo: come si scrivono le informazioni in una forma adatta a una macchina, e come si descrivono i passi che le trasformano automaticamente nel risultato voluto.
 
 ---
 
 ## 2. Hardware e software
 
-Un calcolatore è fatto di due parti di natura molto diversa.
+Nell'esempio compaiono due cose di natura diversa: oggetti fisici (lo schermo, la memoria, il processore) e istruzioni (l'app).
 
 !!! tip "Da ricordare"
     - L'**hardware** è la parte fisica: circuiti elettronici, dischi, schermo, tastiera, cavi.
@@ -39,65 +36,47 @@ Un calcolatore è fatto di due parti di natura molto diversa.
 
 ### 2.1 I componenti hardware
 
-| Componente | Che cosa fa | Esempi |
+| Componente | Che cosa fa | Nell'esempio della calcolatrice |
 | --- | --- | --- |
-| **CPU** (unità centrale di elaborazione) | esegue le istruzioni dei programmi ed elabora i dati | il processore del portatile o del telefono |
-| **Memoria principale** (RAM) | contiene i programmi in esecuzione e i loro dati; si svuota allo spegnimento | i moduli di RAM |
-| **Memoria di massa** (o secondaria) | conserva programmi e dati anche a macchina spenta | SSD, disco rigido, chiavetta USB |
-| **Dispositivi di ingresso e uscita** (I/O) | permettono lo scambio di informazioni con l'utente e con altre macchine | tastiera, mouse, schermo, stampante, scheda di rete |
+| **CPU** (unità centrale di elaborazione) | esegue le istruzioni dei programmi ed elabora i dati | fa la moltiplicazione |
+| **Memoria principale** (RAM) | contiene i programmi in esecuzione e i loro dati; si svuota allo spegnimento | tiene l'app aperta, 12, 7 e 84 |
+| **Memoria di massa** (o secondaria) | conserva programmi e dati anche a macchina spenta | conserva l'app quando è chiusa |
+| **Dispositivi di ingresso e uscita** (I/O) | permettono lo scambio di informazioni con l'utente e con altre macchine | lo schermo tattile, in entrambe le direzioni |
 
-Il funzionamento di ciascun blocco è descritto nei capitoli [6](06-processore-e-ciclo-di-istruzione.md) e [7](07-memoria-bus-e-sistema-operativo.md).
+Su un portatile la memoria di massa è un SSD o un disco rigido, i dispositivi di ingresso sono tastiera e mouse, quelli di uscita lo schermo e la stampante; la scheda di rete fa entrambe le cose. Come funziona ciascun blocco è spiegato nei capitoli [6](06-processore-e-ciclo-di-istruzione.md) e [7](07-memoria-bus-e-sistema-operativo.md).
 
 ### 2.2 Il software
 
-Sono software il foglio di calcolo, il browser e i videogiochi, ma anche il **sistema operativo** (che gestisce la macchina e fa da intermediario fra i programmi e l'hardware) e i **driver**, piccoli programmi che sanno comandare un dispositivo specifico, come una stampante.
+Sono software le app, il browser e i videogiochi, ma anche due tipi di programma che l'utente quasi non vede: il **sistema operativo**, che gestisce la macchina e fa da intermediario fra i programmi e l'hardware, e i **driver**, piccoli programmi che sanno comandare un dispositivo specifico, come una stampante o una webcam.
 
-Un programma è una sequenza di istruzioni, scritta in un **linguaggio di programmazione** e poi tradotta in una forma che il processore sa eseguire. Le istruzioni che il processore capisce davvero sono elementari: «somma questi due numeri», «copia questo valore in quella cella di memoria», «se il risultato è zero salta all'istruzione numero 40». Un compito complesso si ottiene mettendone in fila milioni.
-
-Questo è anche il motivo per cui lo stesso calcolatore sa fare cose diversissime: l'hardware resta lo stesso, cambia il programma che gli si fa eseguire.
+Lo stesso telefono fa da calcolatrice, da macchina fotografica e da mappa senza cambiare un solo circuito: cambia il programma che sta eseguendo. È questa la forza di un calcolatore, e il motivo per cui conta tanto saper scrivere programmi.
 
 ---
 
-## 3. Eseguire un programma
+## 3. Che cosa capisce davvero il processore
 
-Programmi e dati sono conservati in forma digitale nella memoria di massa. Per eseguire un programma:
+### 3.1 Solo bit
 
-1. il programma viene **caricato**: le sue istruzioni sono copiate dalla memoria di massa nella memoria principale, dove la CPU le può leggere;
-2. la CPU legge le istruzioni **una alla volta** e le esegue nell'ordine stabilito dal programma;
-3. durante l'esecuzione la CPU legge dati (dalla memoria, dalla tastiera, da un file), li modifica e scrive i risultati in memoria, sullo schermo o su disco.
+Dentro il telefono non ci sono cifre decimali, lettere o colori: c'è soltanto una lunghissima fila di **bit**, cifre che valgono 0 oppure 1. Il motivo è tecnologico: un circuito distingue in modo affidabile due soli stati, per esempio «tensione alta» e «tensione bassa», mentre dieci livelli diversi si confonderebbero facilmente.
 
-L'ordine delle istruzioni non è sempre quello in cui sono scritte: alcune istruzioni servono proprio a scegliere quale sarà la prossima, in base ai dati o a ciò che l'utente ha digitato. È così che un programma «prende decisioni».
+Numeri, testi, foto, musica e video vanno quindi tutti scritti come sequenze di bit, secondo regole precise. Come si fa è l'argomento dei capitoli dal [2](02-numeri-interi-in-binario.md) al [5](05-codifica-dei-caratteri.md).
 
----
+### 3.2 Istruzioni elementari
 
-## 4. Che cosa vuol dire programmare
+Anche le istruzioni sono sequenze di bit, scritte nel **linguaggio macchina** del processore. Ognuna fa pochissimo: somma due numeri, copia un valore da una cella di memoria a un'altra, confronta due valori. Un'istruzione speciale, il **salto**, dice al processore di continuare da un'altra istruzione invece che dalla successiva, magari solo se un confronto è andato in un certo modo. È con i salti che un programma sceglie fra due strade o ripete un gruppo di istruzioni: è l'unico modo in cui una macchina «prende decisioni».
 
-**Programmare** significa progettare, scrivere e collaudare un programma che risolve un problema. Il programma si scrive in un file di testo, il **codice sorgente**, che descrive la soluzione in un linguaggio di programmazione.
-
-Due osservazioni prima di cominciare.
-
-- Per un problema non esiste *la* soluzione: di solito ce ne sono molte, e alcune sono migliori di altre perché più veloci, più semplici da leggere o meno avide di memoria.
-- Passare direttamente dal testo del problema al codice funziona solo per problemi banali. Per tutti gli altri si procede per gradi, rendendo la soluzione via via più precisa.
-
-```mermaid
-flowchart LR
-    P["Problema"] --> S1["Soluzione informale<br/>(a parole)"] --> S2["Soluzione formale<br/>(pseudocodice o<br/>diagramma di flusso)"] --> C["Programma"]
-```
-
-Il passaggio decisivo è quello centrale: una volta che la soluzione è scritta in modo preciso e senza ambiguità, tradurla in Python è quasi meccanico. Come si arriva alla soluzione formale è l'argomento del capitolo [8](08-algoritmi-e-diagrammi-di-flusso.md).
-
-Saper programmare vuol dire soprattutto saper fare questo lavoro mentale: scomporre un problema in pezzi più piccoli, descrivere la soluzione senza lasciare nulla di sottinteso, rendere espliciti tutti i passaggi del ragionamento. È un'abilità utile ben oltre l'informatica.
+Un compito complesso, come mostrare una foto o calcolare un percorso, si ottiene mettendo in fila milioni di queste istruzioni. Il processore ne esegue miliardi al secondo, e per questo il risultato sembra immediato.
 
 ---
 
-## 5. Linguaggi ad alto e a basso livello
+## 4. Linguaggi per parlare alla macchina
 
-I linguaggi di programmazione si distinguono per quanto sono vicini alla macchina.
+Scrivere direttamente in bit sarebbe impossibile per qualunque programma serio. Per questo esistono linguaggi più comodi, a distanze diverse dalla macchina.
 
-- I **linguaggi ad alto livello** (Python, C, C++, Java, JavaScript…) hanno istruzioni che corrispondono a idee: «ripeti finché», «se… altrimenti», «per ogni elemento della lista». Non dipendono dal processore: lo stesso programma Python funziona su un portatile e su un server.
-- I **linguaggi assembly** hanno un'istruzione per ogni operazione elementare del processore. Ogni famiglia di processori ha il suo assembly, e un programma scritto per una non funziona sulle altre.
+- Un **linguaggio assembly** dà un nome leggibile a ogni istruzione del linguaggio macchina (`ADD` per la somma, `JLE` per un salto condizionato…). Resta un'istruzione elementare per riga, e ogni famiglia di processori ha il suo assembly: un programma scritto per una non funziona sulle altre.
+- Un **linguaggio ad alto livello**, come Python, C, Java o JavaScript, ha istruzioni che corrispondono a idee: «ripeti finché», «se… altrimenti», «per ogni elemento della lista». Una sua riga diventa molte istruzioni macchina, e lo stesso programma funziona su processori diversi.
 
-La stessa operazione, «se il punteggio supera 100, raddoppia il bonus», nei due stili:
+Ecco la stessa operazione, «se il punteggio supera 100, raddoppia il bonus», nei due stili:
 
 ```python
 if punteggio > 100:
@@ -114,25 +93,15 @@ if punteggio > 100:
 fine:   ...
 ```
 
-(L'assembly qui è inventato, ma ha la forma tipica: ogni riga fa una sola cosa.)
+(L'assembly qui è inventato, ma ha la forma tipica: ogni riga fa una sola cosa.) Nella versione assembly si vedono i dettagli che Python nasconde: i **registri** (piccole memorie dentro la CPU, qui R1 e R2) e il salto che evita il raddoppio quando la condizione è falsa.
 
-### 5.1 Dati: nomi al posto di indirizzi
-
-La memoria è una lunga fila di celle numerate, e ogni cella si individua con il suo numero, l'**indirizzo**. Un linguaggio ad alto livello ci permette di dimenticarcene: diamo un **nome** al dato (`punteggio`) e il traduttore decide in quale cella metterlo e quanti byte riservargli in base al **tipo** del dato (un intero, un numero con la virgola, un carattere).
-
-### 5.2 Tre tipi di istruzioni
-
-In un programma si possono riconoscere tre famiglie di istruzioni.
-
-- **Direttive** al traduttore: non producono operazioni della macchina, ma dicono come trattare il resto del programma (per esempio dichiarare che un nome è una costante, o caricare una libreria).
-- **Istruzioni elementari**: corrispondono quasi direttamente a operazioni dell'hardware, come leggere un dato, fare un calcolo, scrivere un risultato, comunicare con un dispositivo.
-- **Istruzioni di controllo del flusso**: decidono quale istruzione eseguire dopo, cioè permettono di scegliere fra alternative e di ripetere blocchi di istruzioni.
+Python nasconde anche un'altra cosa. La memoria è una lunga fila di celle numerate, e ogni cella si individua con il suo numero, l'**indirizzo**. In Python non si parla mai di indirizzi: si dà un **nome** al dato (`punteggio`), e a scegliere in quale cella metterlo, e quanto spazio riservargli a seconda che sia un intero, un numero con la virgola o un testo, ci pensa il sistema.
 
 ---
 
-## 6. Compilatori e interpreti
+## 5. Compilatori e interpreti
 
-Il processore capisce solo il proprio **linguaggio macchina**, fatto di istruzioni codificate in binario. Un programma scritto in un linguaggio ad alto livello va quindi tradotto. Ci sono due strategie.
+Il processore capisce solo il proprio linguaggio macchina, quindi un programma ad alto livello va tradotto. Ci sono due strategie.
 
 | | Compilatore | Interprete |
 | --- | --- | --- |
@@ -148,6 +117,16 @@ Python usa una via di mezzo. Quando si avvia un programma, Python lo traduce pri
 
 ---
 
+## 6. Che cosa vuol dire programmare
+
+**Programmare** significa progettare, scrivere e collaudare un programma che risolve un problema. Il programma si scrive in un file di testo, il **codice sorgente**.
+
+La parte difficile raramente è la sintassi del linguaggio. È trasformare una richiesta detta a parole, che a una persona basta («trova il prezzo più basso»), in una sequenza di passi così precisa che una macchina senza buon senso possa eseguirla: che cosa fare se l'elenco è vuoto? Se due prezzi sono uguali, quale si sceglie? Una volta chiariti questi punti e scritti i passi, la traduzione in Python è quasi meccanica. Il [capitolo 8](08-algoritmi-e-diagrammi-di-flusso.md) mostra come si fa.
+
+Di solito non c'è una sola soluzione giusta: lo stesso problema si risolve in molti modi, alcuni più veloci, altri più facili da leggere o da modificare. Imparare a programmare vuol dire anche imparare a scegliere.
+
+---
+
 ## Esercizi
 
 1. Classificare come hardware o software: il sistema operativo, la RAM, un driver della stampante, il file di una canzone, la scheda video, un'app per le note.
@@ -160,20 +139,25 @@ Python usa una via di mezzo. Quando si avvia un programma, Python lo traduce pri
     ??? question "Soluzione"
         La CPU legge le istruzioni solo dalla memoria principale, che è molto più veloce della memoria di massa. Il disco serve a conservare il programma quando non è in uso (anche a macchina spenta); la RAM serve a tenerlo a portata di mano mentre viene eseguito.
 
-3. Un compagno sostiene che un programma assembly è «più facile» per il calcolatore e quindi andrebbe usato sempre. Quali svantaggi ha?
+3. Qualcuno sostiene che un programma assembly è «più facile» per il calcolatore e quindi andrebbe usato sempre. Quali svantaggi ha?
 
     ??? question "Soluzione"
         Un programma assembly funziona solo sulla famiglia di processori per cui è scritto, richiede molte più righe per fare la stessa cosa (ogni riga è un'operazione elementare) ed è molto più difficile da leggere, correggere e modificare. Si usa solo dove servono prestazioni estreme o il controllo diretto dell'hardware.
 
-4. Nel frammento assembly del §5, che cosa succede se `punteggio` vale esattamente 100?
+4. Nel frammento assembly del §4, che cosa succede se `punteggio` vale esattamente 100?
 
     ??? question "Soluzione"
         `CMP` confronta 100 con 100 e `JLE` («salta se minore o uguale») salta a `fine`: il bonus non cambia. È coerente con il Python, dove la condizione è `punteggio > 100` (stretta).
 
-5. Indicare per ciascuna istruzione se è una direttiva, un'istruzione elementare o un'istruzione di controllo del flusso: (a) «carica la libreria per i calcoli matematici»; (b) «somma 3 alla variabile `x`»; (c) «ripeti le tre righe seguenti finché `x` è minore di 10»; (d) «stampa `x`».
+5. Descrivere con lo schema ingresso-elaborazione-uscita (§1) una lavatrice con programma automatico: che cosa entra, che cosa viene elaborato, che cosa esce?
 
     ??? question "Soluzione"
-        (a) direttiva; (b) elementare; (c) controllo del flusso; (d) elementare (un'operazione di uscita verso lo schermo).
+        Ingresso: il programma scelto, la temperatura impostata e i sensori (livello dell'acqua, temperatura reale, peso del carico). Elaborazione: in base a questi dati il controllo decide quanta acqua far entrare, quando scaldarla e quanto far girare il cestello. Uscita: i comandi alla valvola dell'acqua, alla resistenza e al motore, e il tempo residuo sul display.
+
+6. Perché un programma C compilato per un portatile non parte su un telefono con un processore diverso, mentre lo stesso programma Python funziona su entrambi?
+
+    ??? question "Soluzione"
+        Il file eseguibile prodotto dal compilatore contiene istruzioni nel linguaggio macchina di un processore preciso, che un processore di un'altra famiglia non capisce. Il programma Python invece viene distribuito come sorgente e tradotto al momento in bytecode, eseguito dalla macchina virtuale Python presente su ciascun dispositivo (§5).
 
 ---
 

@@ -7,20 +7,20 @@ Una funzione è un blocco di istruzioni con un nome, che riceve dei dati, fa un 
 
 ---
 
-## 1. Le funzioni come scatole nere
+## 1. Che cosa succede in una chiamata
 
-Quando si scrive `round(6.8275, 2)`:
+Quando si scrive `max(14, 31, 9)`:
 
-1. il programma **chiama** (o invoca) la funzione `round`, passandole due **argomenti**, `6.8275` e `2`;
+1. il programma **chiama** (o invoca) la funzione `round`, passandole tre **argomenti**, `14`, `31` e `9`;
 2. il programma si sospende mentre la funzione esegue le sue istruzioni;
-3. la funzione termina e **restituisce** un valore, `6.83`, che prende il posto della chiamata nell'espressione;
+3. la funzione termina e **restituisce** un valore, `31`, che prende il posto della chiamata nell'espressione;
 4. il programma riprende dal punto in cui si era fermato.
 
-Per usare `round` non serve sapere **come** arrotonda: basta sapere che cosa vuole in ingresso e che cosa restituisce. In questo senso una funzione è una **scatola nera**, come il termostato di casa: si imposta la temperatura e il riscaldamento si regola, senza conoscere il circuito interno.
+Per usare `max` non serve sapere **come** confronta i valori: basta sapere che cosa vuole in ingresso e che cosa restituisce. In questo senso una funzione è una **scatola nera**, come il termostato di casa: si imposta la temperatura e il riscaldamento si regola, senza conoscere il circuito interno.
 
 ```mermaid
 flowchart LR
-    A["argomenti<br/>6.8275, 2"] --> F["round"] --> R["valore restituito<br/>6.83"]
+    A["argomenti<br/>14, 31, 9"] --> F["max"] --> R["valore restituito<br/>31"]
 ```
 
 Una funzione può avere zero, uno o più argomenti, e restituisce **un solo** valore (che però può essere un contenitore con più dati, [capitolo 19](19-parametri-visibilita-e-moduli.md)).

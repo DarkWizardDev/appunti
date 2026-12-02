@@ -9,34 +9,39 @@ Questo capitolo presenta il linguaggio Python e gli strumenti per usarlo: dove s
 
 ## 1. Il linguaggio Python
 
-Python è stato progettato da Guido van Rossum all'inizio degli anni Novanta. L'obiettivo era un linguaggio con cui scrivere programmi **in fretta** e **modificarli facilmente**, a differenza dei linguaggi dell'epoca, pensati soprattutto per programmi grandi ed efficienti. Ne derivano alcune caratteristiche:
+Python è uno dei linguaggi più usati al mondo: per analizzare dati, fare calcoli scientifici, automatizzare lavori ripetitivi, costruire siti web, addestrare modelli di intelligenza artificiale. Per chi comincia ha tre pregi concreti.
 
-- una sintassi semplice e pulita, che si impara più in fretta di quella di C, C++ o Java;
-- una ricca **libreria standard** già inclusa, con funzioni pronte per la matematica, i file, le date, la rete e molto altro;
-- è **interpretato** ([capitolo 1](01-calcolatori-e-programmi.md)): si scrive una riga e la si prova subito.
+- **Si legge quasi come pseudocodice.** Il programma che somma i numeri da 1 a 100 è una riga, `print(sum(range(1, 101)))`, e i blocchi si riconoscono dal rientro delle righe invece che da parentesi e punti e virgola.
+- **Si prova subito.** Python è interpretato ([capitolo 1](01-calcolatori-e-programmi.md)): non c'è un passaggio di compilazione da aspettare, e una singola istruzione si può provare da sola (§3.1).
+- **Ha molto già pronto.** Con Python arriva una ricca **libreria standard**, con funzioni per la matematica, i file, le date, i numeri casuali e molto altro; per tutto il resto esistono migliaia di librerie gratuite.
 
-I programmi Python sono eseguiti dall'**interprete Python**, che si scarica gratuitamente dal sito ufficiale del linguaggio, dove si trova anche la documentazione completa della libreria standard.
+Python è gratuito e libero. Si scarica dal sito ufficiale del linguaggio, che contiene anche la documentazione completa: conviene tenerla a portata di mano fin dall'inizio.
+
+!!! info "Approfondimento"
+    Python è nato all'inizio degli anni Novanta da un'idea di Guido van Rossum, che voleva un linguaggio in cui scrivere e modificare programmi in fretta. Il nome non viene dal serpente ma dal gruppo comico inglese Monty Python, e la documentazione ufficiale è piena di citazioni dei loro sketch.
 
 ---
 
 ## 2. Dove si scrive un programma
 
-Un programma Python è un file di testo semplice con estensione `.py`. Si può scrivere in due modi.
+Un programma Python è un file di testo semplice con estensione `.py`. Lavorarci vuol dire ripetere sempre lo stesso giro:
 
-- Con un **editor di testo** qualsiasi, purché salvi testo semplice ([capitolo 5](05-codifica-dei-caratteri.md)).
-- Con un **IDE** (*integrated development environment*, ambiente di sviluppo integrato): un programma che riunisce tutto ciò che serve. Ce ne sono molti, gratuiti e non; alcuni funzionano anche nel browser, senza installare nulla.
+```mermaid
+flowchart LR
+    A["Scrivere<br/>il codice"] --> B["Salvare<br/>il file .py"] --> C["Eseguire"] --> D["Leggere output<br/>ed errori"] --> E["Correggere"] --> A
+```
 
-Un IDE offre di solito:
+Il giro si può fare con strumenti diversi.
 
-- un **editor del codice** con numeri di riga, colori diversi per parole chiave, testi e commenti, indentazione automatica, segnalazione degli errori di sintassi mentre si scrive, completamento automatico dei nomi;
-- una **finestra di output**, dove compare ciò che il programma stampa;
-- un **debugger**, che esegue il programma una riga alla volta e mostra il valore delle variabili: lo strumento principale per trovare gli errori logici;
-- la gestione dei **progetti**: un programma grande è fatto di molti file, e l'IDE li raggruppa (di solito tutti i file di un progetto stanno in una cartella).
+- **Un editor di testo** qualunque, purché salvi testo semplice ([capitolo 5](05-codifica-dei-caratteri.md)), più una finestra di comandi per eseguire il file (§3). È la soluzione minima e funziona sempre.
+- **Un ambiente di sviluppo** (IDE, *integrated development environment*), che mette tutto il giro nella stessa finestra. Ce ne sono molti, gratuiti e non, e alcuni funzionano direttamente nel browser.
 
-Lo strumento giusto è quello con cui ci si trova meglio. Conta di più l'abitudine a usarlo bene.
+Il vantaggio di un ambiente di sviluppo si vede a ogni passo del giro. Mentre si scrive, colora in modo diverso parole chiave, testi e commenti, rientra le righe da solo e sottolinea gli errori di sintassi prima ancora di eseguire. L'esecuzione parte con un pulsante e l'output compare in un riquadro accanto al codice. Quando il risultato è sbagliato, il **debugger** permette di eseguire il programma una riga alla volta guardando come cambiano le variabili: è lo strumento più efficace per trovare gli errori logici (§5.3). Infine, quando un programma cresce e si divide in più file, l'ambiente li tiene insieme come un unico progetto, di solito una cartella.
+
+Quale ambiente scegliere conta poco: conta usarlo bene, e prendere confidenza con il debugger presto, prima di averne bisogno.
 
 !!! tip "Da ricordare"
-    Una cartella per ogni programma, tutte dentro una cartella del corso. E copie di sicurezza frequenti, su un disco esterno o un servizio cloud: un file perso il giorno prima di una consegna non si recupera.
+    Una cartella per ogni programma, tutte dentro una cartella dedicata agli esercizi. E copie di sicurezza frequenti, su un disco esterno o un servizio cloud: un file perso il giorno prima di una consegna non si recupera.
 
 ---
 
