@@ -39,6 +39,12 @@ theme:
     - search.highlight
     - toc.follow
 
+# Il plugin privacy scarica font, script e fogli di stile esterni durante la build
+# e li serve dal sito stesso: chi legge non contatta Google Fonts né i CDN.
+plugins:
+  - search
+  - privacy
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -63,7 +69,8 @@ extra_css:
 
 extra_javascript:
   - javascripts/mathjax.js
-  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+  # MathJax 3.2.2 copiato nella repo (con i suoi font), così le formule non passano da un CDN.
+  - javascripts/mathjax/tex-mml-chtml.js
 
 nav:
   - Home: index.md
