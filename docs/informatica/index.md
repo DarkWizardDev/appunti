@@ -19,7 +19,7 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 
 ## Come funziona un calcolatore
 
-- [1. Calcolatori e programmi](01-calcolatori-e-programmi.md): hardware e software, che cos'è un programma, linguaggi macchina e ad alto livello, compilatori e interpreti.
+- [1. Calcolatori e programmi](01-calcolatori-e-programmi.md): che cosa succede durante un calcolo, hardware e software, bit e istruzioni macchina, linguaggi assembly e ad alto livello, compilatori e interpreti.
 - [2. Numeri interi in binario](02-numeri-interi-in-binario.md): sistemi posizionali, basi 2, 8 e 16, conversioni, somma e sottrazione, overflow.
 - [3. Numeri con segno](03-numeri-con-segno.md): modulo e segno, complemento a due, intervalli rappresentabili, overflow con segno.
 - [4. Numeri reali in virgola mobile](04-numeri-reali-in-virgola-mobile.md): virgola fissa e mobile, standard IEEE 754, errori di arrotondamento, i float di Python.
@@ -29,7 +29,7 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 
 ## Programmare in Python
 
-- [8. Algoritmi e diagrammi di flusso](08-algoritmi-e-diagrammi-di-flusso.md): che cos'è un algoritmo, pseudocodice, diagrammi di flusso, come affrontare un problema, casi di prova.
+- [8. Algoritmi e diagrammi di flusso](08-algoritmi-e-diagrammi-di-flusso.md): che cos'è un algoritmo, sequenza, scelta e ripetizione, diagrammi di flusso, pseudocodice, un problema risolto dall'inizio, casi di prova.
 - [9. Il primo programma in Python](09-primo-programma-in-python.md): il linguaggio, dove si scrive ed esegue un programma, `print`, errori di sintassi, di esecuzione e logici.
 - [10. Variabili e aritmetica](10-variabili-e-aritmetica.md): variabili e tipi, costanti, operatori, divisione intera e resto, funzioni matematiche, conversioni.
 - [11. Stringhe](11-stringhe.md): indici e porzioni, immutabilità, metodi, sequenze di escape, codici dei caratteri.
