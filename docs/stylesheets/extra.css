@@ -1,162 +1,522 @@
 /* ═══════════════ Stile del sito ═══════════════
-   Ripreso dal profilo GitHub e da Arcane Circuit Toolkit:
-   viola su fondo quasi nero, titoli in Chakra Petch, testo in Instrument Sans. */
+   Ripreso dal planner (nome ancora sigillato), stile «Ossidiana»: nero puro, vetro scuro e una sola luce calda.
+   Il testo in tre luci (bianco caldo per quello che conta, argento per il resto, grigio per il seguito);
+   le superfici sono vetro nero con un filo di luce sul bordo alto, niente cornici.
+   L'oro è la luce: la pagina in lettura, la sezione dell'indice, una parola nel titolo.
+   Titoli in Newsreader, testo in Hanken Grotesk (scaricati dal plugin privacy e serviti dal sito).
+   Il tema chiaro è la «carta»: la stessa idea su un foglio chiaro, con l'oro bruno. */
 
-@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap");
 
 :root {
-  --arc-void: #08030f;
-  --arc-deep: #130826;
-  --arc-panel: #1a0c31;
-  --arc-line: #36215c;
-  --arc-royal: #4c1d95;
-  --arc-violet: #a855f7;
-  --arc-glow: #c084fc;
-  --arc-lilac: #ede4ff;
-  --arc-mist: #a99bc2;
-  --arc-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --nk-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --nk-ease: cubic-bezier(.2, .7, .15, 1);
 }
 
-/* ── Tema chiaro: testo scuro su bianco, intestazione viola scuro ── */
-[data-md-color-scheme="default"] {
-  --md-primary-fg-color: #4c1d95;
-  --md-primary-fg-color--light: #6d28d9;
-  --md-primary-fg-color--dark: #2e1065;
-  --md-primary-bg-color: #ffffff;
-  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
-  --md-accent-fg-color: #7c3aed;
-  --md-accent-fg-color--transparent: rgba(124, 58, 237, 0.1);
-  --md-typeset-a-color: #6d28d9;
-  --md-footer-bg-color: #2e1065;
-  --md-footer-bg-color--dark: #1e0b47;
-  --arc-card-bg: #faf7ff;
-  --arc-card-line: #ddd0f5;
-  --arc-card-glow: rgba(124, 58, 237, 0.18);
-}
-
-/* ── Tema scuro: i colori di Arcane Circuit ── */
+/* ── Notte (tema scuro): i colori del planner ── */
 [data-md-color-scheme="slate"] {
-  --md-hue: 270;
-  --md-default-bg-color: var(--arc-void);
-  --md-default-bg-color--light: rgba(8, 3, 15, 0.54);
-  --md-default-fg-color: rgba(237, 228, 255, 0.87);
-  --md-default-fg-color--light: rgba(237, 228, 255, 0.62);
-  --md-default-fg-color--lighter: rgba(237, 228, 255, 0.32);
-  --md-default-fg-color--lightest: rgba(237, 228, 255, 0.12);
-  --md-typeset-color: var(--arc-lilac);
-  --md-primary-fg-color: var(--arc-deep);
-  --md-primary-fg-color--light: var(--arc-panel);
-  --md-primary-fg-color--dark: var(--arc-void);
-  --md-primary-bg-color: var(--arc-lilac);
-  --md-primary-bg-color--light: rgba(237, 228, 255, 0.7);
-  --md-accent-fg-color: var(--arc-glow);
-  --md-accent-fg-color--transparent: rgba(192, 132, 252, 0.12);
-  --md-typeset-a-color: var(--arc-glow);
-  --md-code-bg-color: #140a24;
-  --md-code-fg-color: #e2d6f7;
-  --md-footer-bg-color: var(--arc-deep);
-  --md-footer-bg-color--dark: var(--arc-void);
-  --md-shadow-z1: 0 0 0 1px var(--arc-line);
-  --arc-card-bg: linear-gradient(180deg, var(--arc-deep), rgba(19, 8, 38, 0.4));
-  --arc-card-line: var(--arc-line);
-  --arc-card-glow: rgba(168, 85, 247, 0.28);
+  --nk-canvas: #000000;
+  --nk-surface-1: #0C0C0E;
+  --nk-surface-2: #131316;
+  --nk-surface-3: #1B1B1F;
+  --nk-text-1: #F5F5F6;
+  --nk-read: #D2D2D8;
+  --nk-text-2: #ABABB3;
+  --nk-text-3: #8A8A92;
+  --nk-rule: rgba(255, 255, 255, .07);
+  --nk-rule-strong: rgba(255, 255, 255, .11);
+  --nk-gold-1: #FFE9B8;
+  --nk-gold-2: #F6C15C;
+  --nk-gold-3: #E9963A;
+  --nk-gold-text: #F6C15C;
+  --nk-amber-tint: #1E170C;
+  --nk-sage: #9CC39B;
+  --nk-steel: #B4C3D6;
+  --nk-straw: #E3D998;
+  --nk-signal: #F3918F;
+  --nk-silver: #D8D8DC;
+  --nk-glass: radial-gradient(130% 70% at 50% 0%, #141416 0%, #0A0A0B 55%, #070708 100%);
+  --nk-glass-edge: inset 0 1px 0 rgba(255, 255, 255, .08), inset 0 0 0 1px rgba(255, 255, 255, .045);
+  --nk-glass-edge-hi: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 0 0 1px rgba(255, 255, 255, .09);
+  --nk-glass-drop: 0 50px 90px -50px rgba(0, 0, 0, 1);
+  --nk-chip: rgba(255, 255, 255, .07);
+  --nk-chip-hi: rgba(255, 255, 255, .11);
+  --nk-underline: rgba(255, 255, 255, .35);
+  --nk-header: rgba(0, 0, 0, .78);
+  --nk-title: linear-gradient(180deg, #FFFFFF 18%, #E4E4E8 52%, #A4A4AC 100%);
+
+  --md-hue: 240;
+  --md-default-bg-color: var(--nk-canvas);
+  --md-default-bg-color--light: rgba(0, 0, 0, .54);
+  --md-default-bg-color--lighter: rgba(0, 0, 0, .26);
+  --md-default-bg-color--lightest: rgba(0, 0, 0, .07);
+  --md-default-fg-color: var(--nk-text-1);
+  --md-default-fg-color--light: var(--nk-text-2);
+  --md-default-fg-color--lighter: var(--nk-text-3);
+  --md-default-fg-color--lightest: var(--nk-rule-strong);
+  --md-typeset-color: var(--nk-read);
+  --md-typeset-a-color: var(--nk-text-1);
+  --md-primary-fg-color: var(--nk-canvas);
+  --md-primary-fg-color--light: var(--nk-surface-1);
+  --md-primary-fg-color--dark: var(--nk-canvas);
+  --md-primary-bg-color: var(--nk-text-1);
+  --md-primary-bg-color--light: var(--nk-text-2);
+  --md-accent-fg-color: var(--nk-gold-2);
+  --md-accent-fg-color--transparent: rgba(246, 193, 92, .1);
+  --md-accent-bg-color: #1A1206;
+  --md-code-bg-color: var(--nk-surface-1);
+  --md-code-fg-color: #E4E4E8;
+  --md-code-hl-color: rgba(246, 193, 92, .12);
+  --md-code-hl-keyword-color: var(--nk-steel);
+  --md-code-hl-string-color: var(--nk-sage);
+  --md-code-hl-number-color: var(--nk-gold-2);
+  --md-code-hl-constant-color: var(--nk-gold-2);
+  --md-code-hl-special-color: var(--nk-straw);
+  --md-code-hl-function-color: var(--nk-text-1);
+  --md-code-hl-name-color: var(--md-code-fg-color);
+  --md-code-hl-operator-color: var(--nk-text-2);
+  --md-code-hl-punctuation-color: var(--nk-text-2);
+  --md-code-hl-comment-color: var(--nk-text-3);
+  --md-code-hl-generic-color: var(--nk-text-2);
+  --md-code-hl-variable-color: var(--nk-silver);
+  --md-footer-bg-color: var(--nk-canvas);
+  --md-footer-bg-color--dark: var(--nk-canvas);
+  --md-footer-fg-color: var(--nk-text-1);
+  --md-footer-fg-color--light: var(--nk-text-2);
+  --md-footer-fg-color--lighter: var(--nk-text-3);
+  --md-shadow-z1: var(--nk-glass-edge);
+  --md-shadow-z2: var(--nk-glass-edge), 0 24px 60px -20px rgba(0, 0, 0, 1);
+  --md-shadow-z3: var(--nk-glass-edge), 0 24px 60px -20px rgba(0, 0, 0, 1);
+  color-scheme: dark;
 }
 
-/* Bagliore viola in cima alla home, come su Arcane Circuit */
-[data-md-color-scheme="slate"] .md-main:has(.arc-hero) {
-  background: radial-gradient(ellipse 90% 420px at 50% 0, #2b0d55 0%, transparent 70%) no-repeat;
+/* ── Carta (tema chiaro): inchiostro su un foglio chiaro, l'oro diventa bruno ── */
+[data-md-color-scheme="default"] {
+  --nk-canvas: #F7F7F8;
+  --nk-surface-1: #FFFFFF;
+  --nk-surface-2: #EFEFF1;
+  --nk-surface-3: #E6E6E9;
+  --nk-text-1: #0C0C0E;
+  --nk-read: #26262B;
+  --nk-text-2: #55555C;
+  --nk-text-3: #6B6B73;
+  --nk-rule: rgba(0, 0, 0, .08);
+  --nk-rule-strong: rgba(0, 0, 0, .13);
+  --nk-gold-1: #E2A047;
+  --nk-gold-2: #C97A1E;
+  --nk-gold-3: #A65F12;
+  --nk-gold-text: #8F5410;
+  --nk-amber-tint: #FBF1E2;
+  --nk-sage: #3F7A45;
+  --nk-steel: #3D5A80;
+  --nk-straw: #7D6300;
+  --nk-signal: #B3261E;
+  --nk-silver: #55555C;
+  --nk-glass: linear-gradient(180deg, #FFFFFF 0%, #FBFBFC 100%);
+  --nk-glass-edge: inset 0 0 0 1px rgba(0, 0, 0, .07), 0 1px 0 rgba(0, 0, 0, .03);
+  --nk-glass-edge-hi: inset 0 0 0 1px rgba(0, 0, 0, .14), 0 1px 0 rgba(0, 0, 0, .03);
+  --nk-glass-drop: 0 30px 60px -40px rgba(0, 0, 0, .25);
+  --nk-chip: rgba(0, 0, 0, .05);
+  --nk-chip-hi: rgba(0, 0, 0, .09);
+  --nk-underline: rgba(0, 0, 0, .3);
+  --nk-header: rgba(247, 247, 248, .82);
+  --nk-title: linear-gradient(180deg, #0C0C0E 30%, #3A3A40 100%);
+
+  --md-default-bg-color: var(--nk-canvas);
+  --md-default-fg-color: var(--nk-text-1);
+  --md-default-fg-color--light: var(--nk-text-2);
+  --md-default-fg-color--lighter: var(--nk-text-3);
+  --md-default-fg-color--lightest: var(--nk-rule-strong);
+  --md-typeset-color: var(--nk-read);
+  --md-typeset-a-color: var(--nk-text-1);
+  --md-primary-fg-color: var(--nk-canvas);
+  --md-primary-fg-color--light: var(--nk-surface-1);
+  --md-primary-fg-color--dark: var(--nk-surface-2);
+  --md-primary-bg-color: var(--nk-text-1);
+  --md-primary-bg-color--light: var(--nk-text-2);
+  --md-accent-fg-color: var(--nk-gold-text);
+  --md-accent-fg-color--transparent: rgba(201, 122, 30, .1);
+  --md-accent-bg-color: #FFFFFF;
+  --md-code-bg-color: var(--nk-surface-2);
+  --md-code-fg-color: #1F1F24;
+  --md-code-hl-color: rgba(201, 122, 30, .14);
+  --md-code-hl-keyword-color: var(--nk-steel);
+  --md-code-hl-string-color: var(--nk-sage);
+  --md-code-hl-number-color: var(--nk-gold-text);
+  --md-code-hl-constant-color: var(--nk-gold-text);
+  --md-code-hl-special-color: var(--nk-straw);
+  --md-code-hl-function-color: var(--nk-text-1);
+  --md-code-hl-operator-color: var(--nk-text-2);
+  --md-code-hl-punctuation-color: var(--nk-text-2);
+  --md-code-hl-comment-color: var(--nk-text-3);
+  --md-footer-bg-color: var(--nk-surface-2);
+  --md-footer-bg-color--dark: var(--nk-surface-3);
+  --md-footer-fg-color: var(--nk-text-1);
+  --md-footer-fg-color--light: var(--nk-text-2);
+  --md-footer-fg-color--lighter: var(--nk-text-3);
+  --md-shadow-z1: var(--nk-glass-edge);
 }
 
-/* Intestazione e schede di navigazione: un'unica fascia scura con un filo viola sotto */
-[data-md-color-scheme="slate"] .md-header,
-[data-md-color-scheme="slate"] .md-tabs {
-  background-color: var(--arc-deep);
+::selection { background: rgba(242, 181, 68, .3); }
+[data-md-color-scheme="slate"] ::selection { color: #FFFFFF; }
+
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* ═══════════════ Intestazione ═══════════════ */
+
+/* Vetro nero (o carta) con un filo sotto, invece di una fascia colorata */
+.md-header,
+.md-tabs {
+  background-color: var(--nk-header);
+  color: var(--nk-text-1);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
 }
-[data-md-color-scheme="slate"] .md-tabs {
-  border-bottom: 1px solid var(--arc-line);
+.md-header { box-shadow: none; }
+.md-header--shadow { box-shadow: 0 1px 0 var(--nk-rule); }
+.md-tabs { border-bottom: 1px solid var(--nk-rule); }
+
+/* Il nome del sito come il marchio del planner: Newsreader, accanto al simbolo */
+.md-header__topic:first-child {
+  font-family: var(--nk-serif);
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: -.01em;
+}
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg { height: 1.4rem; width: auto; }
+
+/* Le schede delle materie: argento, quella aperta in bianco con il punto d'oro sotto */
+.md-tabs__link {
+  font-size: .72rem;
+  font-weight: 500;
+  color: var(--nk-text-2);
+  opacity: 1;
+  transition: color 120ms var(--nk-ease);
+}
+.md-tabs__item { position: relative; }
+.md-tabs__link:is(:hover, :focus) { color: var(--nk-text-1); }
+.md-tabs__item--active .md-tabs__link { color: var(--nk-text-1); }
+.md-tabs__item--active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: .25rem;
+  width: 4px;
+  height: 4px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background: var(--nk-gold-2);
+  box-shadow: 0 0 8px rgba(242, 181, 68, .55);
 }
 
-/* Titoli in Chakra Petch */
-.md-header__topic,
+/* Ricerca: un campo di vetro con gli angoli morbidi */
+.md-search__form {
+  border-radius: 999px;
+  background-color: var(--nk-chip);
+  box-shadow: inset 0 0 0 1px var(--nk-rule-strong);
+}
+.md-search__form:hover { background-color: var(--nk-chip-hi); }
+.md-search__input { color: var(--nk-text-1); }
+.md-search__input::placeholder { color: var(--nk-text-3); }
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form { border-radius: 1rem 1rem 0 0; }
+.md-search__output { border-radius: 0 0 1rem 1rem; }
+.md-search-result mark { color: var(--nk-gold-text); }
+
+/* ═══════════════ Menu laterale e indice ═══════════════ */
+
+.md-nav { font-size: .7rem; }
+.md-nav__title { color: var(--nk-text-2); }
+.md-nav__link { color: var(--nk-text-2); transition: color 70ms var(--nk-ease); }
+.md-nav__link:is(:hover, :focus),
+.md-nav__item .md-nav__link--active:is(:hover, :focus) { color: var(--nk-text-1); }
+/* La pagina in lettura: bianca, con il filo d'oro a sinistra (come «adesso» sul piano) */
+.md-nav__item .md-nav__link--active,
+.md-nav__item .md-nav__link--active code {
+  color: var(--nk-text-1);
+}
+.md-sidebar--primary .md-nav__link--active:not(.md-nav__link--index),
+.md-sidebar--secondary .md-nav__link--active {
+  box-shadow: inset 2px 0 0 var(--nk-gold-2);
+  padding-left: .5rem;
+  margin-left: -.5rem;
+}
+.md-nav--secondary .md-nav__title { font-size: .6rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+
+/* ═══════════════ Testo ═══════════════ */
+
+.md-typeset {
+  font-size: .8rem;
+  line-height: 1.7;
+}
+@media screen and (min-width: 76.25em) {
+  .md-typeset { font-size: .85rem; }
+}
+
 .md-typeset h1,
 .md-typeset h2,
-.md-typeset h3,
-.md-nav__title,
-.md-tabs__link {
-  font-family: var(--arc-display);
+.md-typeset h3 {
+  font-family: var(--nk-serif);
+  font-optical-sizing: auto;
+  text-wrap: balance;
+  color: var(--nk-text-1);
 }
-.md-header__topic:first-child { font-weight: 700; }
-.md-typeset h1 { font-weight: 700; letter-spacing: 0; }
-.md-typeset h2, .md-typeset h3 { font-weight: 600; letter-spacing: 0; }
-[data-md-color-scheme="default"] .md-typeset h1 { color: #2e1065; }
-[data-md-color-scheme="slate"] .md-typeset h1 {
-  color: var(--arc-lilac);
-  text-shadow: 0 0 28px rgba(168, 85, 247, 0.5);
+/* Il titolo della pagina: Newsreader leggero, stretto, con l'argento */
+.md-typeset h1 {
+  font-weight: 380;
+  font-size: 2.3em;
+  line-height: 1.08;
+  letter-spacing: -.022em;
+  margin-bottom: .9em;
+  background-image: var(--nk-title);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  padding-bottom: .08em;
+}
+/* Il ¶ del titolo prenderebbe anche lui l'argento (background-clip: text): sul titolo di pagina non serve */
+.md-typeset h1 .headerlink { display: none; }
+.md-typeset h2 {
+  font-weight: 400;
+  font-size: 1.6em;
+  line-height: 1.2;
+  letter-spacing: -.015em;
+  margin-top: 1.6em;
+}
+.md-typeset h3 {
+  font-weight: 450;
+  font-size: 1.28em;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+}
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 { color: var(--nk-text-1); font-weight: 600; }
+.md-typeset strong { color: var(--nk-text-1); font-weight: 600; }
+.md-typeset .headerlink { color: var(--nk-text-3); }
+.md-typeset .headerlink:is(:hover, :focus),
+.md-typeset :target > .headerlink { color: var(--nk-gold-text); }
+
+/* I link nel testo: bianchi, sottolineati con un filo tenue che si accende sotto il puntatore */
+.md-typeset a {
+  color: var(--nk-text-1);
+  text-decoration: underline;
+  text-decoration-color: var(--nk-underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 120ms var(--nk-ease), color 120ms var(--nk-ease);
+}
+.md-typeset a:is(:hover, :focus) { color: var(--nk-text-1); text-decoration-color: currentColor; }
+.md-typeset a.headerlink,
+.md-typeset a.footnote-ref,
+.md-typeset a.footnote-backref,
+.md-typeset .md-button { text-decoration: none; }
+
+/* Focus da tastiera: un anello chiaro, come sul planner */
+:is(a, button, summary, label, input):focus-visible {
+  outline: 2px solid var(--nk-text-1);
+  outline-offset: 2px;
 }
 
-/* Soluzioni a scomparsa e tabelle: bordi viola tenui */
-[data-md-color-scheme="slate"] .md-typeset details,
-[data-md-color-scheme="slate"] .md-typeset .admonition {
-  background-color: rgba(26, 12, 49, 0.45);
-}
-[data-md-color-scheme="slate"] .md-typeset table:not([class]) {
-  border-color: var(--arc-line);
-}
-[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
-  background-color: var(--arc-panel);
-}
+.md-typeset hr { border-bottom-color: var(--nk-rule); }
 
-/* Selezione del testo */
-::selection { background: rgba(168, 85, 247, 0.35); }
+/* Codice: un riquadro di vetro scuro con gli angoli morbidi */
+.md-typeset code { border-radius: .4rem; }
+.md-typeset :not(pre) > code {
+  background-color: var(--nk-surface-2);
+  box-shadow: inset 0 0 0 1px var(--nk-rule);
+}
+.md-typeset pre > code {
+  border-radius: 14px;
+  box-shadow: var(--nk-glass-edge);
+}
+.md-typeset .highlighttable,
+.md-typeset .highlight { border-radius: 14px; }
+
+/* Tabelle: righe con il loro filo, intestazione appena più chiara */
+.md-typeset table:not([class]) {
+  border: 0;
+  border-radius: 16px;
+  background: var(--nk-surface-1);
+  box-shadow: var(--nk-glass-edge);
+  font-size: .72rem;
+}
+.md-typeset table:not([class]) th {
+  background-color: var(--nk-surface-2);
+  color: var(--nk-text-1);
+  font-weight: 600;
+}
+.md-typeset table:not([class]) td { border-top: 1px solid var(--nk-rule); }
+.md-typeset table:not([class]) tbody tr:hover { background-color: var(--nk-chip); box-shadow: none; }
+
+/* ═══════════════ Riquadri e soluzioni ═══════════════ */
+
+/* Ogni tipo ha la sua barra e il suo segno, come i messaggi del planner:
+   oro per i suggerimenti, acciaio per le informazioni, paglia per le attenzioni,
+   salvia per le soluzioni, argento per le note. */
+.md-typeset :is(.admonition, details) { --nk-tone: var(--nk-silver); }
+.md-typeset :is(.admonition, details):is(.tip, .hint, .important) { --nk-tone: var(--nk-gold-2); }
+.md-typeset :is(.admonition, details):is(.info, .todo, .abstract, .summary, .tldr) { --nk-tone: var(--nk-steel); }
+.md-typeset :is(.admonition, details):is(.warning, .caution, .attention) { --nk-tone: var(--nk-straw); }
+.md-typeset :is(.admonition, details):is(.danger, .error, .failure, .fail, .missing, .bug) { --nk-tone: var(--nk-signal); }
+.md-typeset :is(.admonition, details):is(.question, .help, .faq, .success, .check, .done) { --nk-tone: var(--nk-sage); }
+
+/* «html» davanti: le regole di Material per ogni tipo (.admonition.note …) sono più specifiche */
+html .md-typeset :is(.admonition, details)[class],
+html .md-typeset :is(.admonition, details)[class]:focus-within {
+  font-size: .78rem;
+  border: 0;
+  border-left: 3px solid var(--nk-tone);
+  border-radius: 14px;
+  background: var(--nk-glass);
+  box-shadow: var(--nk-glass-edge);
+  color: var(--nk-read);
+}
+html .md-typeset :is(.admonition, details) > :is(.admonition-title, summary) {
+  background-color: transparent;
+  color: var(--nk-text-1);
+  font-weight: 600;
+  border-radius: 0 14px 14px 0;
+}
+html .md-typeset :is(.admonition, details) > :is(.admonition-title, summary)::before {
+  background-color: var(--nk-tone);
+}
+html .md-typeset details > summary::after { background-color: var(--nk-text-2); color: var(--nk-text-2); }
+html .md-typeset details > summary:hover::after { background-color: var(--nk-text-1); }
+.md-typeset details[open] > summary { border-bottom: 1px solid var(--nk-rule); }
 
 /* ═══════════════ Home ═══════════════ */
 
-.arc-hero {
+.nk-hero {
   text-align: center;
-  padding: 1.2rem 0 0.6rem;
-}
-.md-typeset .arc-hero h1 {
-  font-size: clamp(2.2rem, 6.5vw, 3.4rem);
-  line-height: 1.05;
-  margin: 0 0 0.8rem;
-}
-.md-typeset .arc-hero .arc-lede {
-  max-width: 52ch;
-  margin: 0 auto 0.4rem;
-  font-size: 0.9rem;
-  color: var(--md-default-fg-color--light);
+  padding: 1.6rem 0 .4rem;
 }
 
-/* Schede delle materie */
+/* La luna del planner in CSS: una sfera di vetro nero con il terminatore d'oro */
+.nk-moon {
+  width: 7.5rem;
+  aspect-ratio: 1;
+  margin: 0 auto 1.6rem;
+  border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle at 34% 30%, #151517 0%, #09090A 46%, #030303 72%);
+  box-shadow:
+    inset -16px 2px 20px -10px rgba(242, 170, 80, .55),
+    inset -3px 0 3px -1px rgba(255, 214, 160, .7),
+    inset 6px -6px 22px rgba(0, 0, 0, .9),
+    0 0 0 1px rgba(255, 255, 255, .025),
+    0 30px 80px -30px rgba(242, 170, 80, .25);
+  animation: nk-rise 1.2s var(--nk-ease) both;
+}
+.nk-moon > span {
+  position: absolute;
+  inset: 3%;
+  border-radius: 50%;
+  background: conic-gradient(from 250deg, transparent 0deg, rgba(255, 255, 255, .16) 40deg, transparent 80deg);
+  -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 5px), #000 calc(100% - 3px));
+  mask: radial-gradient(closest-side, transparent calc(100% - 5px), #000 calc(100% - 3px));
+  filter: blur(1.5px);
+}
+[data-md-color-scheme="default"] .nk-moon {
+  background: radial-gradient(circle at 34% 30%, #2A2A2F 0%, #141416 46%, #0A0A0B 72%);
+  box-shadow:
+    inset -16px 2px 20px -10px rgba(242, 170, 80, .6),
+    inset -3px 0 3px -1px rgba(255, 214, 160, .75),
+    inset 6px -6px 22px rgba(0, 0, 0, .9),
+    0 30px 60px -30px rgba(0, 0, 0, .45);
+}
+@keyframes nk-rise { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+
+.md-typeset .nk-eyebrow {
+  margin: 0 0 .9rem;
+  font-size: .6rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--nk-text-2);
+}
+.md-typeset .nk-hero h1 {
+  font-size: clamp(2.6rem, 9vw, 4.4rem);
+  line-height: 1;
+  letter-spacing: -.034em;
+  margin: 0 0 1rem;
+}
+.md-typeset .nk-hero h1 .headerlink { display: none; }
+/* La parola d'oro: una sola, come nei titoli del planner */
+.md-typeset .nk-gold {
+  background-image: linear-gradient(100deg, var(--nk-gold-1) 0%, var(--nk-gold-2) 42%, var(--nk-gold-3) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-style: italic;
+}
+.md-typeset .nk-hero .nk-lede {
+  max-width: 46ch;
+  margin: 0 auto .4rem;
+  font-size: .9rem;
+  line-height: 1.6;
+  color: var(--nk-text-2);
+  text-wrap: pretty;
+}
+.md-typeset .nk-hero + h2 { text-align: center; margin-top: 2em; }
+
+/* Schede delle materie: pannelli di vetro nero, un filo di luce sul bordo alto */
 .md-typeset .grid.cards > ul > li,
 .md-typeset .grid.cards > ol > li {
-  background: var(--arc-card-bg);
-  border: 1px solid var(--arc-card-line);
-  border-radius: 18px;
-  padding: 1.1rem 1.2rem 1.2rem;
-  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  border: 0;
+  border-radius: 24px;
+  background: var(--nk-glass);
+  box-shadow: var(--nk-glass-edge), var(--nk-glass-drop);
+  padding: 1.2rem 1.3rem 1.3rem;
+  transition: box-shadow 240ms var(--nk-ease), transform 240ms var(--nk-ease);
 }
 .md-typeset .grid.cards > ul > li:hover,
-.md-typeset .grid.cards > ol > li:hover {
-  border-color: var(--md-accent-fg-color);
-  box-shadow: 0 0 24px var(--arc-card-glow);
+.md-typeset .grid.cards > ol > li:hover,
+.md-typeset .grid.cards > ul > li:focus-within {
+  border: 0;
+  box-shadow: var(--nk-glass-edge-hi), var(--nk-glass-drop);
   transform: translateY(-2px);
 }
-.md-typeset .grid.cards .twemoji.lg {
-  color: var(--md-accent-fg-color);
-}
+.md-typeset .grid.cards .twemoji.lg { color: var(--nk-gold-2); }
 .md-typeset .grid.cards strong {
-  font-family: var(--arc-display);
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-family: var(--nk-serif);
+  font-size: 1.35rem;
+  font-weight: 400;
+  letter-spacing: -.015em;
 }
-.md-typeset .grid.cards hr {
-  border-bottom-color: var(--arc-card-line);
+.md-typeset .grid.cards hr { border-bottom-color: var(--nk-rule); }
+.md-typeset .grid.cards > ul > li > p { color: var(--nk-text-2); }
+/* «Apri …»: una pillola di vetro, come il pulsante secondario del planner */
+.md-typeset .grid.cards > ul > li > p:last-child > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 2.2rem;
+  padding: 0 1rem 0 .8rem;
+  border-radius: 999px;
+  background: var(--nk-chip);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), inset 0 0 0 1px var(--nk-rule-strong);
+  color: var(--nk-text-1);
+  font-size: .72rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 120ms var(--nk-ease);
 }
+.md-typeset .grid.cards > ul > li > p:last-child > a:hover { background: var(--nk-chip-hi); }
+
 @media (prefers-reduced-motion: reduce) {
+  .nk-moon { animation: none; }
   .md-typeset .grid.cards > ul > li { transition: none; }
   .md-typeset .grid.cards > ul > li:hover { transform: none; }
 }
+
+/* ═══════════════ Piede ═══════════════ */
+
+.md-footer { border-top: 1px solid var(--nk-rule); }
+.md-footer__title { font-family: var(--nk-serif); }
+.md-footer-meta { border-top: 1px solid var(--nk-rule); }
 
 /* ═══════════════ Formule ═══════════════ */
 

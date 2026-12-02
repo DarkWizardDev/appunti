@@ -4,11 +4,15 @@ hide:
   - toc
 ---
 
-<div class="arc-hero" markdown>
+<div class="nk-hero" markdown>
 
-# Appunti
+<div class="nk-moon" aria-hidden="true"><span></span></div>
 
-<p class="arc-lede">Appunti universitari del primo anno di Ingegneria, organizzati per argomento. Ogni capitolo parte dalle definizioni, arriva ai calcoli con esempi svolti e si chiude con esercizi risolti. Le soluzioni sono nascoste: si aprono con un clic, dopo averci provato.</p>
+<p class="nk-eyebrow">Primo anno di Ingegneria</p>
+
+# Appunti, <span class="nk-gold">per argomento</span>
+
+<p class="nk-lede">Ogni capitolo parte dalle definizioni, arriva ai calcoli con esempi svolti e si chiude con esercizi risolti. Le soluzioni sono nascoste: si aprono con un clic, dopo averci provato.</p>
 
 </div>
 
