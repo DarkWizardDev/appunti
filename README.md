@@ -1,18 +1,32 @@
 # Appunti
 
+<p align="center">
+  <a href="https://darkwizarddev.github.io/appunti/"><img alt="Leggi gli appunti online" src="https://img.shields.io/badge/Leggi_gli_appunti_online-%E2%86%92-F6C15C?style=for-the-badge&labelColor=111111"></a>
+</p>
+
+<p align="center"><strong>👉 <a href="https://darkwizarddev.github.io/appunti/">darkwizarddev.github.io/appunti</a></strong></p>
+
 Appunti universitari del primo anno di Ingegneria, riscritti per argomento e liberi per tutti gli studenti. Ogni capitolo spiega un argomento dalle definizioni ai calcoli, con esempi svolti ed esercizi risolti.
+
+Il modo più comodo per leggerli è il **sito**: formule ben impaginate, ricerca, tema chiaro e scuro, soluzioni degli esercizi nascoste finché non le apri. Non serve installare niente e non ci sono cookie né tracciamenti.
 
 ## Materie
 
-| Materia | Contenuto | Stato |
-| --- | --- | --- |
-| [Chimica](docs/chimica/index.md) | 30 capitoli, dalla nomenclatura all'elettrochimica | completa |
-| [Analisi](docs/analisi/index.md) | 20 capitoli, dalla logica agli integrali impropri | completa |
-| [Informatica](docs/informatica/index.md) | 29 capitoli, dal codice binario ai dizionari in Python | completa |
+| Materia | Contenuto | Sul sito | Sorgente |
+| --- | --- | --- | --- |
+| Chimica | 30 capitoli, dalla nomenclatura all'elettrochimica | [Leggi →](https://darkwizarddev.github.io/appunti/chimica/) | [Markdown](docs/chimica/) |
+| Analisi | 20 capitoli, dalla logica agli integrali impropri | [Leggi →](https://darkwizarddev.github.io/appunti/analisi/) | [Markdown](docs/analisi/) |
+| Informatica | 29 capitoli, dal codice binario ai dizionari in Python | [Leggi →](https://darkwizarddev.github.io/appunti/informatica/) | [Markdown](docs/informatica/) |
 
-## Leggere gli appunti
+### Come navigare il sito
 
-I file sono in Markdown, nella cartella [`docs/`](docs/), e si leggono anche direttamente su GitHub. Per vederli come sito, con formule, riquadri e ricerca:
+- Dalla home scegli la materia; nella barra laterale trovi i capitoli in ordine, da leggere in sequenza.
+- La ricerca (in alto, o tasto <kbd>/</kbd>) trova un termine in tutte le materie.
+- Negli esercizi la soluzione è chiusa: provaci, poi aprila con un clic.
+
+## Sorgenti e sito in locale
+
+Il sito si aggiorna da solo a ogni modifica di questa repository. I file sorgente sono in Markdown, nella cartella [`docs/`](docs/), e si leggono anche direttamente su GitHub (alcune formule e riquadri lì si vedono peggio). Per avere il sito in locale:
 
 ```bash
 python -m venv .venv
