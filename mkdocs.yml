@@ -5,29 +5,30 @@ copyright: Testi rilasciati con licenza CC BY-NC-SA 4.0
 theme:
   name: material
   language: it
-  # Stile ripreso dal profilo GitHub e da Arcane Circuit Toolkit:
-  # viola su fondo quasi nero, Chakra Petch per i titoli, Instrument Sans per il testo.
-  # I colori veri sono in docs/stylesheets/extra.css.
+  # Stile ripreso dal planner (nome ancora sigillato, stile «Ossidiana»): nero puro, vetro scuro e una sola
+  # luce d'oro; Newsreader per i titoli, Hanken Grotesk per il testo.
+  # I colori veri sono in docs/stylesheets/extra.css, il simbolo in overrides/.icons.
+  custom_dir: overrides
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: custom
       accent: custom
       toggle:
-        icon: material/brightness-4
-        name: Passa al tema chiaro
+        icon: material/weather-night
+        name: Passa alla carta (tema chiaro)
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: custom
       accent: custom
       toggle:
-        icon: material/brightness-7
-        name: Passa al tema scuro
+        icon: material/weather-sunny
+        name: Passa alla notte (tema scuro)
   font:
-    text: Instrument Sans
+    text: Hanken Grotesk
     code: Fira Code
   icon:
-    logo: material/crystal-ball
+    logo: appunti/logo
   favicon: assets/favicon.svg
   features:
     - navigation.tabs
