@@ -1,5 +1,6 @@
 site_name: Appunti
 site_description: Appunti universitari liberi per il primo anno di Ingegneria
+site_url: https://darkwizarddev.github.io/appunti/
 copyright: Testi rilasciati con licenza CC BY-NC-SA 4.0
 
 theme:
