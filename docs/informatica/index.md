@@ -54,3 +54,7 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 - [27. Dizionari](27-dizionari.md): chiavi e valori, scorrere un dizionario, contare, raggruppare, tabelle di conversione.
 - [28. Scegliere il contenitore](28-scegliere-il-contenitore.md): strutture annidate, ordinare con `key` e `lambda`, come scegliere la struttura dati.
 - [29. Esercizi di riepilogo](29-esercizi-di-riepilogo.md): problemi completi con file, strutture dati e ordinamenti, con soluzione.
+
+## Prepararsi alla prova intermedia
+
+- [La prova intermedia](prova-intermedia.md): com'è fatta la prova (teoria e bonus, punti, tempo), che cosa ripassare per ogni domanda, esercizi dello stesso tipo con soluzione.

@@ -33,10 +33,29 @@ $$
 
 Su 8 bit si va da −127 a +127; su 16 bit da −32 767 a +32 767.
 
+### Somma in modulo e segno
+
+Per sommare due numeri in modulo e segno si fa quello che si fa a mano con i numeri relativi: si guardano prima i segni, poi si lavora sui soli moduli.
+
+!!! tip "Da ricordare"
+    Somma $A + B$ in modulo e segno su $N$ bit:
+    - **segni uguali**: si sommano i moduli (gli ultimi $N-1$ bit) e il risultato prende quel segno. Se la somma dei moduli non sta in $N-1$ bit c'è **overflow**;
+    - **segni diversi**: si sottrae il modulo minore dal maggiore e il risultato prende il segno di quello con il modulo maggiore. Qui l'overflow è impossibile, perché il risultato è più piccolo, in valore assoluto, di uno dei due addendi.
+
+Tre esempi su 8 bit (1 bit di segno e 7 di modulo):
+
+| somma | codifiche | segni | conto sui moduli | risultato |
+| --- | --- | --- | --- | --- |
+| $(+45) + (-28)$ | $00101101$, $10011100$ | diversi | $0101101 - 0011100 = 0010001$ | $00010001 = +17$ |
+| $(-50) + (-40)$ | $10110010$, $10101000$ | uguali | $0110010 + 0101000 = 1011010$ | $11011010 = -90$ |
+| $(+100) + (+30)$ | $01100100$, $00011110$ | uguali | $1100100 + 0011110 = 10000010$ | 8 bit di modulo: overflow |
+
+Nell'ultimo caso il risultato vero, 130, supera il massimo $+127$.
+
 ### Perché non basta
 
 - **Lo zero è doppio**: 0000 e 1000 rappresentano lo stesso numero. Si spreca una combinazione e ogni confronto con zero deve controllarne due.
-- **Le operazioni dipendono dai segni**: per sommare $A + B$ bisogna prima guardare i due segni. Se sono uguali si sommano i moduli; se sono diversi si sottrae il modulo minore dal maggiore e si prende il segno del maggiore. Un circuito che fa tutto questo è complicato e lento.
+- **Le operazioni dipendono dai segni**: come si è visto, per sommare bisogna prima confrontare i segni e poi decidere se sommare o sottrarre i moduli, e quale dei due sottrarre dall'altro. Un circuito che fa tutto questo è complicato e lento.
 
 Modulo e segno si usa ancora dove serve la sola rappresentazione, per esempio per il segno dei numeri in virgola mobile ([capitolo 4](04-numeri-reali-in-virgola-mobile.md)), ma non per fare conti sugli interi.
 
@@ -186,7 +205,7 @@ Due positivi danno un risultato con MSB 1, cioè negativo: overflow. Il valore v
 | codifica | minimo | massimo | −1 | 0 | +1 | come si vede l'overflow |
 | --- | --- | --- | --- | --- | --- | --- |
 | binario naturale | 0 | $2^N - 1$ | non esiste | 00…0 | 00…01 | riporto (o prestito) oltre l'MSB |
-| modulo e segno | $-(2^{N-1}-1)$ | $2^{N-1}-1$ | 10…01 | 00…0 e 10…0 | 00…01 | dipende dai casi: va controllato a parte |
+| modulo e segno | $-(2^{N-1}-1)$ | $2^{N-1}-1$ | 10…01 | 00…0 e 10…0 | 00…01 | con segni uguali, la somma dei moduli non sta in $N-1$ bit |
 | complemento a due | $-2^{N-1}$ | $2^{N-1}-1$ | 11…1 | 00…0 | 00…01 | segno del risultato opposto a quello di due addendi concordi |
 
 Gli interi `int` di Python, come detto nel [capitolo 2](02-numeri-interi-in-binario.md), non hanno un numero fisso di bit e non vanno in overflow; il complemento a due resta però il modo in cui il processore lavora sotto, e lo si ritrova in tutti i linguaggi con interi di dimensione fissa.
