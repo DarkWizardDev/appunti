@@ -80,7 +80,7 @@ I connettivi costruiscono proposizioni nuove a partire da altre. Il valore di ve
 | F | F | V | F | F |
 
 !!! warning "Attenzione"
-    La «o» della matematica è **inclusiva**: $p \lor q$ è vera anche quando $p$ e $q$ sono vere entrambe. Non è la «o» esclusiva di «o mangi la minestra o salti dalla finestra».
+    La «o» della matematica è **inclusiva**: $p \lor q$ è vera anche quando $p$ e $q$ sono vere entrambe. Corrisponde alla «o» di «si entra mostrando la carta d'identità o il passaporto», dove chi li ha tutti e due entra lo stesso; non a quella di «la moneta cade su testa o su croce», dove i due casi non possono capitare insieme (la «o» **esclusiva**).
 
 Due fatti che seguono subito dalle tavole: $p \lor \lnot p$ è sempre vera (principio del terzo escluso), $p \land \lnot p$ è sempre falsa (principio di non contraddizione).
 

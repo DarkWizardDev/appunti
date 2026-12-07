@@ -1,26 +1,23 @@
-# La prova intermedia
+# Quiz
 
-La prova intermedia è uno scritto breve: **35 minuti** per due parti, una di teoria e una di programmazione. Questa pagina riassume come è fatta, indica per ogni domanda quali capitoli ripassare e propone qualche esercizio dello stesso tipo, con la soluzione.
+Domande brevi ed esercizi veloci per controllare di aver capito, da fare senza aprire gli appunti. Ogni sezione indica dove ripassare; la soluzione si apre con un clic, dopo averci provato.
 
----
+| sezione | che cosa si fa |
+| --- | --- |
+| [1. Python](#1-domande-su-python) | domande di teoria sul linguaggio, spesso «che cosa stampa?» |
+| [2. Architettura](#2-domande-di-architettura) | come è fatto e come lavora un calcolatore |
+| [3. Somme con segno](#3-somme-in-complemento-a-due-e-in-modulo-e-segno) | sommare in complemento a due e in modulo e segno, con l'overflow |
+| [4. Riga mancante](#4-trovare-la-riga-mancante) | completare un breve programma Python |
+| [5. Righe in disordine](#5-rimettere-in-ordine-le-righe) | ricostruire un programma Python a partire dalle sue righe |
 
-## Com'è fatta
-
-| | Teoria | Bonus |
-| --- | --- | --- |
-| **Punti** | fino a 6 | fino a 3 |
-| **Quante domande** | 3, una per argomento | 3 esercizi |
-| **Che cosa si chiede** | una domanda di teoria su Python, una sull'architettura del calcolatore, una somma in complemento a due o in modulo e segno | leggere un breve programma Python e trovare la riga che manca, oppure rimettere in ordine le sue righe |
-| **Dove ripassare** | [Python](#1-la-domanda-su-python), [architettura](#2-la-domanda-di-architettura), [numerazione](#3-la-somma-in-complemento-a-due-o-in-modulo-e-segno) | [riga mancante](#41-trovare-la-riga-mancante), [righe da riordinare](#42-rimettere-in-ordine-le-righe) |
-
-!!! tip "Il tempo"
-    Sei domande in 35 minuti fanno meno di sei minuti l'una. La teoria vale il doppio del bonus: conviene farla per prima, lasciare la somma binaria per ultima fra le tre domande di teoria (è la più meccanica, ma va ricontrollata) e tenere qualche minuto per verificarla tornando in decimale.
+!!! tip "Come usarlo"
+    Conviene farlo a tempo, pochi minuti per domanda, e scrivere la risposta prima di aprire la soluzione. Una risposta sbagliata dice esattamente quale paragrafo rileggere.
 
 ---
 
-## 1. La domanda su Python
+## 1. Domande su Python
 
-Una domanda di teoria sul linguaggio: che cosa fa un'istruzione, che differenza c'è fra due costrutti, perché un frammento di codice dà un certo risultato o un certo errore. Gli argomenti su cui è più facile essere interrogati, con il punto degli appunti in cui sono spiegati:
+Domande di teoria sul linguaggio: che cosa fa un'istruzione, che differenza c'è fra due costrutti, perché un frammento di codice dà un certo risultato o un certo errore. Gli argomenti principali, con il punto degli appunti in cui sono spiegati:
 
 | argomento | dove |
 | --- | --- |
@@ -40,11 +37,57 @@ Una domanda di teoria sul linguaggio: che cosa fa un'istruzione, che differenza 
 !!! tip "Come rispondere"
     Una definizione in una frase, poi un esempio di due o tre righe di codice con quello che stampa. Un esempio corretto vale più di una definizione lunga.
 
+1. Che cosa stampa questo codice?
+
+    ```python
+    a = [1, 2, 3]
+    b = a
+    b.append(4)
+    print(a)
+    ```
+
+    ??? question "Soluzione"
+        `[1, 2, 3, 4]`. L'assegnazione `b = a` non copia la lista: `a` e `b` sono due nomi per la **stessa** lista, quindi l'`append` fatto attraverso `b` si vede anche da `a`. Per una copia indipendente serve `b = list(a)` o `b = a[:]` ([cap. 20, §3](20-liste.md#3-riferimenti)).
+
+2. Quanto valgono `17 / 5`, `17 // 5`, `17 % 5` e `-17 // 5`?
+
+    ??? question "Soluzione"
+        `3.4`, `3`, `2` e `-4`. La divisione `/` dà sempre un float; `//` arrotonda verso il basso, quindi con i negativi va verso $-\infty$ e non verso lo zero ([cap. 10, §4.3](10-variabili-e-aritmetica.md#43-divisione-intera-e-resto)).
+
+3. Perché questo codice si ferma con un errore? Come si ottiene `"Ciao"`?
+
+    ```python
+    s = "ciao"
+    s[0] = "C"
+    ```
+
+    ??? question "Soluzione"
+        Le stringhe sono **immutabili**: non si può cambiare un loro carattere, e Python solleva un `TypeError`. Si costruisce una stringa nuova e la si assegna alla variabile: `s = "C" + s[1:]`, oppure `s = s.capitalize()` ([cap. 11, §3.1](11-stringhe.md#31-le-stringhe-sono-immutabili)).
+
+4. Che cosa stampa questo programma, e perché?
+
+    ```python
+    def raddoppia(x):
+        x = x * 2
+
+    n = 5
+    raddoppia(n)
+    print(n)
+    ```
+
+    ??? question "Soluzione"
+        `5`. Il parametro `x` è una variabile locale della funzione: assegnarle un nuovo valore non cambia `n`. In più la funzione non ha `return`, quindi restituisce `None`. Per avere 10 serve `return x * 2` e, fuori, `n = raddoppia(n)` ([cap. 19, §1](19-parametri-visibilita-e-moduli.md#1-il-passaggio-dei-parametri)).
+
+5. Dare un esempio di errore di sintassi, uno di errore durante l'esecuzione e uno di errore logico.
+
+    ??? question "Soluzione"
+        Sintassi: `print("ciao"` (manca la parentesi): il programma non parte nemmeno. Esecuzione: `print(10 / 0)` è scritto correttamente ma si ferma con `ZeroDivisionError`. Logico: `media = a + b / 2` gira senza errori ma dà il risultato sbagliato, perché la divisione ha la precedenza sulla somma; serve `(a + b) / 2` ([cap. 9, §5](09-primo-programma-in-python.md#5-errori)).
+
 ---
 
-## 2. La domanda di architettura
+## 2. Domande di architettura
 
-Una domanda su come è fatto e come lavora un calcolatore. Gli argomenti sono tutti nei [capitoli 6](06-processore-e-ciclo-di-istruzione.md) e [7](07-memoria-bus-e-sistema-operativo.md):
+Domande su come è fatto e come lavora un calcolatore. Gli argomenti sono tutti nei [capitoli 6](06-processore-e-ciclo-di-istruzione.md) e [7](07-memoria-bus-e-sistema-operativo.md):
 
 - i blocchi di un calcolatore e come sono collegati ([cap. 6, §1](06-processore-e-ciclo-di-istruzione.md#1-i-blocchi-di-un-calcolatore));
 - il processore: ALU, registri, unità di controllo ([cap. 6, §2](06-processore-e-ciclo-di-istruzione.md#2-il-microprocessore));
@@ -52,17 +95,37 @@ Una domanda su come è fatto e come lavora un calcolatore. Gli argomenti sono tu
 - clock e tempo di esecuzione, con il calcolo ([cap. 6, §4](06-processore-e-ciclo-di-istruzione.md#4-il-clock-e-i-tempi-di-esecuzione));
 - memoria: indirizzi, parallelismo, accesso casuale e sequenziale ([cap. 7, §1](07-memoria-bus-e-sistema-operativo.md#1-che-cosa-fa-la-memoria));
 - la gerarchia di memoria, dai registri al disco ([cap. 7, §2](07-memoria-bus-e-sistema-operativo.md#2-la-gerarchia-di-memoria));
-- il bus e quanta memoria si può indirizzare con $k$ bit di indirizzo ([cap. 7, §3](07-memoria-bus-e-sistema-operativo.md#3-il-bus));
+- il bus e quanta memoria si può indirizzare ([cap. 7, §3](07-memoria-bus-e-sistema-operativo.md#3-il-bus));
 - i compiti del sistema operativo ([cap. 7, §4](07-memoria-bus-e-sistema-operativo.md#4-il-sistema-operativo)).
 
 !!! tip "Come rispondere"
     Quando la domanda chiede di descrivere un meccanismo (il ciclo di istruzione, un accesso in memoria), conviene seguirlo passo per passo, nominando i registri e i bus coinvolti in ogni passo. Uno schema a blocchi disegnato in fretta aiuta.
 
+1. Descrivere le tre fasi del ciclo di istruzione. Che ruolo hanno il PC e l'IR?
+
+    ??? question "Soluzione"
+        **Fetch**: l'istruzione che sta in memoria all'indirizzo contenuto nel PC viene copiata nell'IR, e il PC viene incrementato. **Decode**: la logica di controllo interpreta l'istruzione nell'IR e decide quali unità attivare. **Execute**: le unità coinvolte (ALU, memoria, I/O) eseguono l'operazione. Il PC dice dove si trova la prossima istruzione, l'IR contiene quella in corso. Un salto cambia il PC durante l'esecuzione ([cap. 6, §3](06-processore-e-ciclo-di-istruzione.md#3-il-ciclo-di-istruzione)).
+
+2. Un calcolatore ha un bus indirizzi da 20 linee e un bus dati da 8. Quanta memoria può indirizzare al massimo?
+
+    ??? question "Soluzione"
+        $2^{20} = 1\,048\,576$ celle da 8 bit, cioè 1 MiB ([cap. 7, §3.2](07-memoria-bus-e-sistema-operativo.md#32-quanta-memoria-si-puo-indirizzare)).
+
+3. Un processore a 1 GHz esegue $2 \cdot 10^9$ istruzioni con una media di 3 cicli per istruzione. Quanto dura l'esecuzione? E se la frequenza raddoppia?
+
+    ??? question "Soluzione"
+        $T = 1$ ns, quindi $2 \cdot 10^9 \times 3 \times 1\ \text{ns} = 6$ s. A 2 GHz il periodo si dimezza e il tempo diventa 3 s ([cap. 6, §4](06-processore-e-ciclo-di-istruzione.md#4-il-clock-e-i-tempi-di-esecuzione)).
+
+4. Perché fra il processore e la memoria principale c'è una cache? Perché non fare tutta la memoria con la tecnologia della cache?
+
+    ??? question "Soluzione"
+        La cache è piccola ma molto più veloce della RAM, e tiene una copia dei dati e delle istruzioni usati di recente e di quelli vicini: siccome i programmi tendono a riusarli (cicli, elenchi scorsi in ordine), la maggior parte degli accessi trova il dato in cache. Fare tutta la memoria così costerebbe troppo per byte: per questo si usa una gerarchia ([cap. 7, §2](07-memoria-bus-e-sistema-operativo.md#2-la-gerarchia-di-memoria)).
+
 ---
 
-## 3. La somma in complemento a due o in modulo e segno
+## 3. Somme in complemento a due e in modulo e segno
 
-Un esercizio di calcolo: dati due numeri decimali e un numero di bit, scriverli in complemento a due (CA2) o in modulo e segno (MS), sommarli e dire se c'è overflow. Si ripassa nei [capitoli 2](02-numeri-interi-in-binario.md) e [3](03-numeri-con-segno.md).
+Esercizi di calcolo: dati due numeri decimali e un numero di bit, scriverli in complemento a due (CA2) o in modulo e segno (MS), sommarli e dire se c'è overflow. Si ripassa nei [capitoli 2](02-numeri-interi-in-binario.md) e [3](03-numeri-con-segno.md).
 
 !!! tip "La procedura"
     1. Controllare che i due numeri stiano nell'intervallo della codifica su $N$ bit: in CA2 da $-2^{N-1}$ a $2^{N-1} - 1$, in MS da $-(2^{N-1} - 1)$ a $2^{N-1} - 1$.
@@ -110,13 +173,9 @@ Un esercizio di calcolo: dati due numeri decimali e un numero di bit, scriverli 
 
 ---
 
-## 4. Gli esercizi bonus
+## 4. Trovare la riga mancante
 
-Tre esercizi su brevi programmi Python. Non si scrive codice da zero: si legge un programma già quasi pronto e lo si completa o lo si rimette in ordine. Servono soprattutto i capitoli sui [cicli](16-ciclo-for-e-algoritmi-con-cicli.md#3-algoritmi-di-base-con-i-cicli), sulle [funzioni](18-funzioni.md), sulle [liste](21-algoritmi-sulle-liste.md) e sui [dizionari](27-dizionari.md), e l'abitudine a [tracciare un programma a mano](15-ciclo-while.md#2-tracciare-un-ciclo-a-mano).
-
-### 4.1 Trovare la riga mancante
-
-Il programma ha una riga vuota: bisogna scrivere quella che lo fa funzionare.
+Un breve programma Python ha una riga vuota: bisogna scrivere quella che lo fa funzionare. Non si scrive codice da zero, ma bisogna saper leggere quello degli altri: servono soprattutto i capitoli sui [cicli](16-ciclo-for-e-algoritmi-con-cicli.md#3-algoritmi-di-base-con-i-cicli), sulle [funzioni](18-funzioni.md), sulle [liste](21-algoritmi-sulle-liste.md) e sui [dizionari](27-dizionari.md), e l'abitudine a [tracciare un programma a mano](15-ciclo-while.md#2-tracciare-un-ciclo-a-mano).
 
 !!! tip "Come si fa"
     1. Capire che cosa deve fare il programma: dal testo, dal nome della funzione, dall'output atteso.
@@ -169,7 +228,9 @@ Esercizi: scrivere la riga al posto di `________`.
     ??? question "Soluzione"
         `eta = int(input("Età: "))`. Senza rileggere il dato dentro il ciclo, la condizione resta sempre vera e il ciclo non finisce più ([cap. 15, §3.1](15-ciclo-while.md#31-il-ciclo-infinito)).
 
-### 4.2 Rimettere in ordine le righe
+---
+
+## 5. Rimettere in ordine le righe
 
 Le righe di un programma corretto sono date in disordine: bisogna ricostruire il programma, con la giusta indentazione.
 

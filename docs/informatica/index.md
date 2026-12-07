@@ -55,6 +55,6 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 - [28. Scegliere il contenitore](28-scegliere-il-contenitore.md): strutture annidate, ordinare con `key` e `lambda`, come scegliere la struttura dati.
 - [29. Esercizi di riepilogo](29-esercizi-di-riepilogo.md): problemi completi con file, strutture dati e ordinamenti, con soluzione.
 
-## Prepararsi alla prova intermedia
+## Quiz
 
-- [La prova intermedia](prova-intermedia.md): com'è fatta la prova (teoria e bonus, punti, tempo), che cosa ripassare per ogni domanda, esercizi dello stesso tipo con soluzione.
+- [Quiz](quiz.md): domande brevi su Python e sull'architettura, somme in complemento a due e in modulo e segno, programmi da completare o da rimettere in ordine, con soluzione.
