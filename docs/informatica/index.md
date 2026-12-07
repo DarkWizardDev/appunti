@@ -54,3 +54,7 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 - [27. Dizionari](27-dizionari.md): chiavi e valori, scorrere un dizionario, contare, raggruppare, tabelle di conversione.
 - [28. Scegliere il contenitore](28-scegliere-il-contenitore.md): strutture annidate, ordinare con `key` e `lambda`, come scegliere la struttura dati.
 - [29. Esercizi di riepilogo](29-esercizi-di-riepilogo.md): problemi completi con file, strutture dati e ordinamenti, con soluzione.
+
+## Quiz
+
+- [Quiz](quiz.md): domande brevi su Python e sull'architettura, somme in complemento a due e in modulo e segno, programmi da completare o da rimettere in ordine, con soluzione.

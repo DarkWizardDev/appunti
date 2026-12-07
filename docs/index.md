@@ -46,6 +46,12 @@ hide:
 
 </div>
 
+## Novità
+
+<!-- novita -->
+
+[:octicons-arrow-right-24: Leggi le novità](novita.md)
+
 ---
 
 Testi rilasciati con licenza [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): si possono copiare e modificare citando la fonte, ma non vendere.

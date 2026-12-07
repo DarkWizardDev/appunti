@@ -1,0 +1,39 @@
+---
+hide:
+  - toc
+---
+
+# Novità
+
+Le ultime cinque modifiche al sito, dalla più recente.
+
+<!--
+Per aggiungere una novità: scriverla qui sotto, in cima, con un titolo «## giorno mese anno · titolo».
+Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spariscono da sole
+e si possono cancellare anche da questo file.
+-->
+
+## 7 dicembre 2026 · Quiz di informatica
+
+- Nuova pagina [Quiz](informatica/quiz.md) in fondo a Informatica: domande su Python e sull'architettura, somme in complemento a due e in modulo e segno, programmi da completare o da rimettere in ordine, tutto con soluzione.
+- Informatica, [capitolo 3](informatica/03-numeri-con-segno.md#somma-in-modulo-e-segno): spiegata la somma in modulo e segno, con esempi.
+- Analisi, [capitolo 1](analisi/01-logica.md): esempio più chiaro della differenza fra «o» inclusiva ed esclusiva.
+
+## 3 dicembre 2026 · Il sito è online
+
+Gli appunti si leggono direttamente dal browser, senza scaricare nulla. Ogni modifica pubblicata aggiorna il sito da sola in un paio di minuti.
+
+## 2 dicembre 2026 · Nuovo aspetto
+
+- Tema scuro nero e oro e tema chiaro «carta», da scegliere con il pulsante in alto.
+- Il sito non contatta più servizi esterni: font e formule sono serviti dal sito stesso, e non ci sono cookie.
+- Informatica: capitoli 1, 8 e 9 riscritti con esempi nuovi.
+
+## 1 dicembre 2026 · Informatica
+
+[Ventinove capitoli](informatica/index.md), da come un calcolatore rappresenta i dati alla programmazione in Python, con codice eseguito ed esercizi risolti.
+
+## 30 novembre 2026 · Chimica e analisi
+
+- [Chimica](chimica/index.md): trenta capitoli di chimica generale, dalla nomenclatura all'elettrochimica.
+- [Analisi](analisi/index.md): venti capitoli di analisi in una variabile, dalla logica agli integrali impropri, con le dimostrazioni.
