@@ -74,6 +74,9 @@ extra_javascript:
   # MathJax 3.2.2 copiato nella repo (con i suoi font), così le formule non passano da un CDN.
   - javascripts/mathjax/tex-mml-chtml.js
 
+hooks:
+  - hooks/novita.py
+
 nav:
   - Home: index.md
   - Chimica:
@@ -162,3 +165,4 @@ nav:
       - "28. Scegliere il contenitore": informatica/28-scegliere-il-contenitore.md
       - "29. Esercizi di riepilogo": informatica/29-esercizi-di-riepilogo.md
       - "Quiz": informatica/quiz.md
+  - Novità: novita.md
