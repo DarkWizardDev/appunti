@@ -67,6 +67,7 @@ L'idea è tenere il numero **interamente posizionale**, come per i naturali, e m
 
 !!! tip "Da ricordare"
     Nella codifica in **complemento a due** (C2) su $N$ bit, l'MSB ha peso **negativo** $-2^{N-1}$; tutti gli altri bit hanno il solito peso positivo $2^i$.
+
     $$
     x = -a_{N-1}\, 2^{N-1} + \sum_{i=0}^{N-2} a_i \, 2^i
     $$

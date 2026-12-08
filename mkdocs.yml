@@ -76,6 +76,8 @@ extra_javascript:
 
 hooks:
   - hooks/novita.py
+  # Fa fallire la build se una formula resta testo grezzo invece di essere disegnata.
+  - hooks/formule.py
 
 nav:
   - Home: index.md
