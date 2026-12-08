@@ -24,6 +24,7 @@ Un sistema posizionale è definito dalla sua **base** $B$:
 
 !!! tip "Da ricordare"
     Un numero di $N$ cifre $a_{N-1} \dots a_1 a_0$ in base $B$ vale
+
     $$
     A = \sum_{i=0}^{N-1} a_i \, B^i = a_{N-1}B^{N-1} + \dots + a_1 B + a_0 .
     $$
@@ -93,6 +94,7 @@ Con 1 bit si scrivono 2 numeri (0, 1); con 2 bit 4 numeri (00, 01, 10, 11); ogni
 
 !!! tip "Da ricordare"
     Con $N$ bit si hanno $2^N$ combinazioni diverse. Usate per i naturali, rappresentano i valori
+
     $$
     0 \le x \le 2^N - 1 .
     $$

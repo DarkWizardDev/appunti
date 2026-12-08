@@ -13,6 +13,11 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 8 dicembre 2026 · Formule sistemate
+
+- Informatica: alcune formule nei riquadri «Da ricordare» comparivano come testo grezzo invece di essere disegnate. Corrette nei capitoli [2](informatica/02-numeri-interi-in-binario.md), [3](informatica/03-numeri-con-segno.md), [6](informatica/06-processore-e-ciclo-di-istruzione.md) e [14](informatica/14-condizioni-booleane-e-validazione.md).
+- Ogni pubblicazione ora controlla tutte le pagine: se una formula non viene disegnata, il sito non viene aggiornato finché non è corretta.
+
 ## 7 dicembre 2026 · Quiz di informatica
 
 - Nuova pagina [Quiz](informatica/quiz.md) in fondo a Informatica: domande su Python e sull'architettura, somme in complemento a due e in modulo e segno, programmi da completare o da rimettere in ordine, tutto con soluzione.
@@ -32,8 +37,3 @@ Gli appunti si leggono direttamente dal browser, senza scaricare nulla. Ogni mod
 ## 1 dicembre 2026 · Informatica
 
 [Ventinove capitoli](informatica/index.md), da come un calcolatore rappresenta i dati alla programmazione in Python, con codice eseguito ed esercizi risolti.
-
-## 30 novembre 2026 · Chimica e analisi
-
-- [Chimica](chimica/index.md): trenta capitoli di chimica generale, dalla nomenclatura all'elettrochimica.
-- [Analisi](analisi/index.md): venti capitoli di analisi in una variabile, dalla logica agli integrali impropri, con le dimostrazioni.

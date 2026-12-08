@@ -92,10 +92,13 @@ Il processore ripete all'infinito lo stesso ciclo in tre fasi.
 
 !!! tip "Da ricordare"
     1. **Fetch** (prelievo): copia nell'IR l'istruzione che si trova in memoria all'indirizzo contenuto nel PC, poi incrementa il PC.
-    $$
-    \text{IR} \leftarrow M[\text{PC}], \qquad \text{PC} \leftarrow \text{PC} + 1
-    $$
+
+        $$
+        \text{IR} \leftarrow M[\text{PC}], \qquad \text{PC} \leftarrow \text{PC} + 1
+        $$
+
     2. **Decode** (decodifica): la logica di controllo interpreta l'istruzione nell'IR e stabilisce quali unità attivare.
+
     3. **Execute** (esecuzione): le unità coinvolte eseguono l'operazione.
 
 Incrementare il PC durante il fetch fa sì che, di norma, le istruzioni vengano eseguite in fila. Un'istruzione di **salto** modifica il PC durante l'esecuzione, e il fetch successivo preleva l'istruzione dal nuovo indirizzo: così si realizzano scelte e ripetizioni.
@@ -154,6 +157,7 @@ Un'operazione elementare dura un **ciclo macchina**, che è un numero intero di 
     $$
     \text{tempo di esecuzione} = \text{numero di istruzioni} \times \text{cicli medi per istruzione} \times T
     $$
+
     I cicli medi per istruzione dipendono dal **mix** di istruzioni del programma.
 
 ### 4.1 Esempio di calcolo

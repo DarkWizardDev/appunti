@@ -124,9 +124,11 @@ Negare una condizione composta richiede attenzione. Le leggi di De Morgan dicono
     $$
     \texttt{not (a and b)} \iff \texttt{(not a) or (not b)}
     $$
+
     $$
     \texttt{not (a or b)} \iff \texttt{(not a) and (not b)}
     $$
+
     Negando, `and` diventa `or` e viceversa, e ogni condizione si nega.
 
 Esempio: la spedizione è gratuita se l'ordine supera i 49 € **e** la destinazione è in Italia. Quando si paga?
