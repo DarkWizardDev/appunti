@@ -13,6 +13,10 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 14 dicembre 2026 · Equazioni differenziali
+
+Tre nuovi capitoli in fondo ad Analisi: [introduzione alle equazioni differenziali](analisi/21-equazioni-differenziali.md) e problema di Cauchy, [equazioni a variabili separabili](analisi/22-equazioni-a-variabili-separabili.md) ed [equazioni lineari del primo ordine](analisi/23-equazioni-lineari-del-primo-ordine.md), con grafici, esempi svolti ed esercizi risolti.
+
 ## 8 dicembre 2026 · Formule sistemate
 
 - Informatica: alcune formule nei riquadri «Da ricordare» comparivano come testo grezzo invece di essere disegnate. Corrette nei capitoli [2](informatica/02-numeri-interi-in-binario.md), [3](informatica/03-numeri-con-segno.md), [6](informatica/06-processore-e-ciclo-di-istruzione.md) e [14](informatica/14-condizioni-booleane-e-validazione.md).

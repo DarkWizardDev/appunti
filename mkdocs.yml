@@ -135,6 +135,9 @@ nav:
       - "18. Integrazione delle funzioni razionali": analisi/18-integrazione-funzioni-razionali.md
       - "19. Integrale di Riemann e teorema fondamentale": analisi/19-integrale-definito.md
       - "20. Integrali impropri": analisi/20-integrali-impropri.md
+      - "21. Equazioni differenziali: introduzione": analisi/21-equazioni-differenziali.md
+      - "22. Equazioni a variabili separabili": analisi/22-equazioni-a-variabili-separabili.md
+      - "23. Equazioni lineari del primo ordine": analisi/23-equazioni-lineari-del-primo-ordine.md
   - Informatica:
       - informatica/index.md
       - "1. Calcolatori e programmi": informatica/01-calcolatori-e-programmi.md
