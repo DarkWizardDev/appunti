@@ -1,0 +1,20 @@
+name: Lascia un parere
+description: Cosa ti è stato utile, cosa no, cosa cambieresti nel sito o negli appunti.
+title: "Parere: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per il tempo! Anche un parere breve aiuta.
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina
+      description: La pagina di cui parli (se arrivi dal sito è già compilato). Lascia vuoto se il parere è sul sito in generale.
+  - type: textarea
+    id: parere
+    attributes:
+      label: Il tuo parere
+    validations:
+      required: true

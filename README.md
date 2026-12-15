@@ -37,9 +37,15 @@ mkdocs serve
 
 Poi apri <http://127.0.0.1:8000> nel browser.
 
-## Segnalare un errore
+## Correzioni, aggiunte e pareri
 
-Se trovi un errore o un passaggio poco chiaro, apri una issue indicando il file e la sezione. Le correzioni proposte con una pull request sono benvenute.
+Ogni contributo è benvenuto. Il modo più semplice è aprire una issue con uno dei moduli già pronti:
+
+- [Segnala un errore](https://github.com/DarkWizardDev/appunti/issues/new?template=correzione.yml): calcoli, formule, refusi, passaggi poco chiari;
+- [Proponi un'aggiunta](https://github.com/DarkWizardDev/appunti/issues/new?template=aggiunta.yml): un argomento che manca, un esempio, un esercizio;
+- [Lascia un parere](https://github.com/DarkWizardDev/appunti/issues/new?template=parere.yml): cosa ti è stato utile e cosa cambieresti.
+
+Sul sito gli stessi pulsanti sono in fondo a ogni pagina, con la pagina già indicata. Chi conosce Git può anche proporre la modifica direttamente con una pull request: vedi [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Autore e licenza
 

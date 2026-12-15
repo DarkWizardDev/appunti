@@ -545,3 +545,57 @@ html .md-typeset details > summary:hover::after { background-color: var(--nk-tex
   width: 1px !important;
   height: 1px !important;
 }
+
+/* ═══════════════ Correzioni e proposte ═══════════════ */
+
+/* Riquadro in fondo a ogni pagina (overrides/partials/contribuisci.html) e sezione in home */
+.md-typeset .nk-contribuisci {
+  margin: 3rem 0 1rem;
+  padding: 1.1rem 1.3rem 1.2rem;
+  border-radius: 14px;
+  background: var(--nk-glass);
+  box-shadow: var(--nk-glass-edge);
+}
+.md-typeset .nk-contribuisci p { margin: 0; }
+.md-typeset .nk-contribuisci__titolo {
+  font-family: var(--nk-serif);
+  font-size: 1.05rem;
+  color: var(--nk-text-1);
+}
+.md-typeset .nk-contribuisci__testo {
+  margin-top: .3rem !important;
+  font-size: .72rem;
+  color: var(--nk-text-2);
+}
+.md-typeset .nk-contribuisci__azioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .9rem !important;
+}
+.md-typeset .nk-contribuisci__azioni a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 .9rem;
+  border-radius: 999px;
+  background: var(--nk-chip);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), inset 0 0 0 1px var(--nk-rule-strong);
+  color: var(--nk-text-1);
+  font-size: .7rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 120ms var(--nk-ease);
+}
+.md-typeset .nk-contribuisci__azioni a:hover { background: var(--nk-chip-hi); }
+/* Il primo pulsante, «Segnala un errore», prende la luce d'oro */
+.md-typeset .nk-contribuisci__azioni a:first-child {
+  background: var(--nk-amber-tint);
+  box-shadow: inset 0 0 0 1px var(--nk-gold-2);
+  color: var(--nk-gold-text);
+}
+.md-typeset h2 + .nk-contribuisci { margin-top: 1rem; }
+
+/* Link alla repository in alto: la riga «Correzioni e proposte» al posto di stelle e fork, senza icona */
+.md-source__fact::before { display: none; }
+.md-source__fact { color: var(--nk-text-2); }
