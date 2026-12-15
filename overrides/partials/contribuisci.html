@@ -1,0 +1,20 @@
+{#-
+  Riquadro in fondo a ogni pagina (non in home): segnalare un errore, proporre
+  un'aggiunta, lasciare un parere o modificare la pagina su GitHub.
+  I link aprono i moduli in .github/ISSUE_TEMPLATE con la pagina già indicata.
+-#}
+{% set nuova = config.repo_url ~ "/issues/new?template=" %}
+{% set pagina = page.canonical_url | urlencode %}
+{% set titolo = page.title | d(config.site_name, true) | striptags %}
+<aside class="nk-contribuisci" aria-label="Correzioni e proposte">
+  <p class="nk-contribuisci__titolo">Hai trovato un errore o manca qualcosa?</p>
+  <p class="nk-contribuisci__testo">Gli appunti migliorano con le segnalazioni di chi li legge. Serve un account GitHub, gratuito.</p>
+  <p class="nk-contribuisci__azioni">
+    <a href="{{ nuova }}correzione.yml&amp;pagina={{ pagina }}&amp;title={{ ('Errore in «' ~ titolo ~ '»') | urlencode }}">Segnala un errore</a>
+    <a href="{{ nuova }}aggiunta.yml&amp;pagina={{ pagina }}&amp;title={{ ('Aggiunta a «' ~ titolo ~ '»') | urlencode }}">Proponi un'aggiunta</a>
+    <a href="{{ nuova }}parere.yml&amp;pagina={{ pagina }}&amp;title={{ ('Parere su «' ~ titolo ~ '»') | urlencode }}">Lascia un parere</a>
+    {% if page.edit_url %}
+      <a href="{{ page.edit_url }}">Modifica questa pagina</a>
+    {% endif %}
+  </p>
+</aside>

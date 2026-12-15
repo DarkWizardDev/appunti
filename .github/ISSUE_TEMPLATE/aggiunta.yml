@@ -1,0 +1,27 @@
+name: Proponi un'aggiunta
+description: Un argomento che manca, un esempio in più, un esercizio, un grafico o una spiegazione alternativa.
+title: "Aggiunta: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Gli appunti sono rilasciati con licenza CC BY-NC-SA 4.0: quello che proponi deve essere scritto da te,
+        non copiato da libri, slide o dispense di altri.
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina
+      description: Dove andrebbe l'aggiunta (se arrivi dal sito è già compilato). Se è un argomento nuovo, scrivi la materia.
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Cosa aggiungere
+      description: Descrivi l'aggiunta o scrivila direttamente. Le formule si possono scrivere in LaTeX tra dollari, come $x^2$.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Perché serve
+      description: Per esempio, un argomento richiesto all'esame o un passaggio che hai trovato difficile.

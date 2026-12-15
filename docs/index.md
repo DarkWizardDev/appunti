@@ -52,6 +52,23 @@ hide:
 
 [:octicons-arrow-right-24: Leggi le novità](novita.md)
 
+## Correzioni e proposte
+
+<div class="nk-contribuisci" markdown>
+
+<p class="nk-contribuisci__titolo">Gli appunti sono aperti a tutti</p>
+
+<p class="nk-contribuisci__testo">Se trovi un errore, pensi che manchi qualcosa o vuoi dire cosa ne pensi, scrivilo nella repository su GitHub (serve un account, gratuito). In fondo a ogni capitolo ci sono gli stessi pulsanti, con la pagina già indicata.</p>
+
+<p class="nk-contribuisci__azioni">
+<a href="https://github.com/DarkWizardDev/appunti/issues/new?template=correzione.yml">Segnala un errore</a>
+<a href="https://github.com/DarkWizardDev/appunti/issues/new?template=aggiunta.yml">Proponi un'aggiunta</a>
+<a href="https://github.com/DarkWizardDev/appunti/issues/new?template=parere.yml">Lascia un parere</a>
+<a href="https://github.com/DarkWizardDev/appunti">Apri la repository</a>
+</p>
+
+</div>
+
 ---
 
 Testi rilasciati con licenza [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): si possono copiare e modificare citando la fonte, ma non vendere.

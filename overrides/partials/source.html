@@ -1,0 +1,18 @@
+{#-
+  Link alla repository nell'intestazione.
+  Rispetto al partial di Material manca data-md-component="source": così il browser
+  non chiede a api.github.com stelle e fork (il sito non fa richieste a terzi).
+  Al posto dei numeri c'è una riga fissa che dice a cosa serve il link.
+-#}
+<a href="{{ config.repo_url }}" title="Correzioni, aggiunte e pareri: apri la repository su GitHub" class="md-source">
+  <div class="md-source__icon md-icon">
+    {% set icon = config.theme.icon.repo or "fontawesome/brands/git-alt" %}
+    {% include ".icons/" ~ icon ~ ".svg" %}
+  </div>
+  <div class="md-source__repository">
+    {{ config.repo_name }}
+    <ul class="md-source__facts">
+      <li class="md-source__fact">Correzioni e proposte</li>
+    </ul>
+  </div>
+</a>

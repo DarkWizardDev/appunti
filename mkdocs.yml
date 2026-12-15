@@ -1,6 +1,12 @@
 site_name: Appunti
 site_description: Appunti universitari liberi per il primo anno di Ingegneria
 site_url: https://darkwizarddev.github.io/appunti/
+# Link alla repository: in alto a destra (overrides/partials/source.html, senza chiamate ad
+# api.github.com), la matita «Modifica» su ogni pagina e il riquadro in fondo
+# (overrides/partials/contribuisci.html) che apre i moduli in .github/ISSUE_TEMPLATE.
+repo_url: https://github.com/DarkWizardDev/appunti
+repo_name: GitHub
+edit_uri: edit/main/docs/
 copyright: Testi rilasciati con licenza CC BY-NC-SA 4.0
 
 theme:
@@ -30,6 +36,8 @@ theme:
     code: Fira Code
   icon:
     logo: appunti/logo
+    repo: fontawesome/brands/github
+    edit: material/pencil-outline
   favicon: assets/favicon.svg
   features:
     - navigation.tabs
@@ -40,6 +48,7 @@ theme:
     - search.suggest
     - search.highlight
     - toc.follow
+    - content.action.edit
 
 # Il plugin privacy scarica font, script e fogli di stile esterni durante la build
 # e li serve dal sito stesso: chi legge non contatta Google Fonts né i CDN.

@@ -13,6 +13,11 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 15 dicembre 2026 · Correzioni e proposte
+
+- In fondo a ogni pagina ci sono i pulsanti per segnalare un errore, proporre un'aggiunta o lasciare un parere: aprono un modulo su GitHub con la pagina già indicata.
+- In alto a destra c'è il link alla repository, e su ogni pagina la matita per proporre direttamente una modifica al testo.
+
 ## 15 dicembre 2026 · Stato solido e chimica organica
 
 - Chimica, [nuovo capitolo 31](chimica/31-chimica-organica.md): idrocarburi e loro reazioni, isomeria, composti aromatici, gruppi funzionali (alcoli, fenoli, eteri, aldeidi, chetoni, acidi carbossilici, esteri, ammine, ammidi) e polimeri, con esercizi risolti.

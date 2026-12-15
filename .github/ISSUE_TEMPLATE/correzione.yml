@@ -1,0 +1,35 @@
+name: Segnala un errore
+description: Un errore di calcolo, una formula sbagliata, un passaggio poco chiaro o un refuso.
+title: "Errore: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Più la segnalazione è precisa, più è veloce correggerla.
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina
+      description: Il link alla pagina del sito (se arrivi dal sito è già compilato).
+      placeholder: https://darkwizarddev.github.io/appunti/...
+    validations:
+      required: true
+  - type: input
+    id: sezione
+    attributes:
+      label: Sezione o esercizio
+      description: Il titolo del paragrafo, il numero dell'esempio o dell'esercizio.
+      placeholder: "Es. 3.2 Esempio svolto, oppure Esercizio 4"
+  - type: textarea
+    id: errore
+    attributes:
+      label: Cosa c'è che non va
+      description: Copia la frase o la formula sbagliata, se puoi.
+    validations:
+      required: true
+  - type: textarea
+    id: correzione
+    attributes:
+      label: Come dovrebbe essere
+      description: La versione corretta, con il ragionamento se serve. Le formule si possono scrivere in LaTeX tra dollari, come $x^2$.
