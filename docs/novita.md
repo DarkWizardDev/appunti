@@ -13,6 +13,12 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 15 dicembre 2026 · Stato solido e chimica organica
+
+- Chimica, [nuovo capitolo 31](chimica/31-chimica-organica.md): idrocarburi e loro reazioni, isomeria, composti aromatici, gruppi funzionali (alcoli, fenoli, eteri, aldeidi, chetoni, acidi carbossilici, esteri, ammine, ammidi) e polimeri, con esercizi risolti.
+- Chimica, [capitolo 14](chimica/14-legame-metallico-e-solidi.md#7-reticolo-cristallino-e-cella-elementare) molto ampliato sullo stato solido: allotropia e polimorfismo, sistemi cristallini, spazio occupato nelle celle cubiche, strutture dei solidi ionici, crescita dei monocristalli, raggi X, indici di Miller e legge di Bragg, vetri metallici e quasicristalli.
+- Nuova pagina [Tabelle di dati](chimica/tabelle-dati.md) con potenziali standard di riduzione ed entalpie di formazione.
+
 ## 15 dicembre 2026 · Equazioni differenziali
 
 - Tre nuovi capitoli in fondo ad Analisi: [introduzione alle equazioni differenziali](analisi/21-equazioni-differenziali.md) e problema di Cauchy, [equazioni a variabili separabili](analisi/22-equazioni-a-variabili-separabili.md) ed [equazioni lineari del primo ordine](analisi/23-equazioni-lineari-del-primo-ordine.md), con grafici, esempi svolti ed esercizi risolti.
@@ -38,7 +44,3 @@ Gli appunti si leggono direttamente dal browser, senza scaricare nulla. Ogni mod
 - Tema scuro nero e oro e tema chiaro «carta», da scegliere con il pulsante in alto.
 - Il sito non contatta più servizi esterni: font e formule sono serviti dal sito stesso, e non ci sono cookie.
 - Informatica: capitoli 1, 8 e 9 riscritti con esempi nuovi.
-
-## 1 dicembre 2026 · Informatica
-
-[Ventinove capitoli](informatica/index.md), da come un calcolatore rappresenta i dati alla programmazione in Python, con codice eseguito ed esercizi risolti.

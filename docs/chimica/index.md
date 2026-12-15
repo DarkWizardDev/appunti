@@ -1,6 +1,6 @@
 # Chimica
 
-Appunti di chimica generale, dalla nomenclatura all'elettrochimica, in trenta capitoli. Ogni capitolo tratta un solo argomento, parte dalle definizioni, arriva ai calcoli con esempi svolti e si chiude con esercizi risolti. L'ordine segue la logica della materia: ogni capitolo usa solo concetti dei capitoli precedenti, indicati all'inizio nel riquadro «Prerequisiti».
+Appunti di chimica generale, dalla nomenclatura all'elettrochimica e alla chimica organica, in trentuno capitoli, più una pagina di tabelle di dati. Ogni capitolo tratta un solo argomento, parte dalle definizioni, arriva ai calcoli con esempi svolti e si chiude con esercizi risolti. L'ordine segue la logica della materia: ogni capitolo usa solo concetti dei capitoli precedenti, indicati all'inizio nel riquadro «Prerequisiti».
 
 ## Come leggere gli appunti
 
@@ -38,7 +38,7 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 - [11. Geometria molecolare e ibridazione](11-geometria-e-ibridazione.md): VSEPR, legame di valenza, orbitali ibridi, polarità delle molecole.
 - [12. Legami multipli e idrocarburi](12-legami-multipli-e-idrocarburi.md): legami σ e π, alcani, etilene e acetilene, reazioni di addizione, idrocarburi ciclici.
 - [13. Orbitali molecolari e bande](13-orbitali-molecolari-e-bande.md): orbitali molecolari, ordine di legame, magnetismo, teoria delle bande.
-- [14. Legame metallico e solidi](14-legame-metallico-e-solidi.md): metalli e leghe, solidi ionici, covalenti e molecolari.
+- [14. Legame metallico e solidi](14-legame-metallico-e-solidi.md): metalli e leghe, tipi di solidi, allotropia, celle elementari, strutture ioniche, raggi X e legge di Bragg.
 
 ## Stati della materia
 
@@ -67,3 +67,11 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 - [28. Celle galvaniche](28-celle-galvaniche.md): pila Daniell, forza elettromotrice, potenziali standard, equazione di Nernst.
 - [29. Pile e batterie](29-pile-e-batterie.md): verso delle reazioni redox, metalli e acidi, batterie di uso comune, celle a combustibile.
 - [30. Elettrolisi](30-elettrolisi.md): celle elettrolitiche, elettrolisi di sali fusi e soluzioni, leggi di Faraday, corrosione.
+
+## Chimica organica
+
+- [31. Chimica organica](31-chimica-organica.md): idrocarburi e loro reazioni, isomeria, aromatici, gruppi funzionali (alcoli, eteri, aldeidi, chetoni, acidi, esteri, ammine, ammidi), polimeri.
+
+## Dati
+
+- [Tabelle di dati](tabelle-dati.md): potenziali standard di riduzione ed entalpie standard di formazione.

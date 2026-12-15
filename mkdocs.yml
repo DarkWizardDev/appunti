@@ -113,6 +113,8 @@ nav:
       - "28. Celle galvaniche": chimica/28-celle-galvaniche.md
       - "29. Pile e batterie": chimica/29-pile-e-batterie.md
       - "30. Elettrolisi": chimica/30-elettrolisi.md
+      - "31. Chimica organica": chimica/31-chimica-organica.md
+      - "Tabelle di dati": chimica/tabelle-dati.md
   - Analisi:
       - analisi/index.md
       - "1. Logica e linguaggio matematico": analisi/01-logica.md
