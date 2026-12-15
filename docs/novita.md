@@ -18,6 +18,7 @@ e si possono cancellare anche da questo file.
 - Chimica, [nuovo capitolo 31](chimica/31-chimica-organica.md): idrocarburi e loro reazioni, isomeria, composti aromatici, gruppi funzionali (alcoli, fenoli, eteri, aldeidi, chetoni, acidi carbossilici, esteri, ammine, ammidi) e polimeri, con esercizi risolti.
 - Chimica, [capitolo 14](chimica/14-legame-metallico-e-solidi.md#7-reticolo-cristallino-e-cella-elementare) molto ampliato sullo stato solido: allotropia e polimorfismo, sistemi cristallini, spazio occupato nelle celle cubiche, strutture dei solidi ionici, crescita dei monocristalli, raggi X, indici di Miller e legge di Bragg, vetri metallici e quasicristalli.
 - Nuova pagina [Tabelle di dati](chimica/tabelle-dati.md) con potenziali standard di riduzione ed entalpie di formazione.
+- Chimica, [capitolo 31](chimica/31-chimica-organica.md#141-lesterificazione): schema grafico dell'esterificazione, con le parti che si staccano e il nuovo legame, e i passaggi per scrivere un estere e dargli il nome.
 
 ## 15 dicembre 2026 · Equazioni differenziali
 

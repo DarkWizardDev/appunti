@@ -468,6 +468,70 @@ Un acido carbossilico e un alcol, scaldati con un po' di acido solforico come ca
 
 **CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O**
 
+<figure>
+<svg viewBox="0 0 660 215" width="660" role="img" aria-label="Esterificazione: l'ossidrile dell'acido acetico e l'idrogeno dell'ossidrile dell'etanolo si staccano e formano acqua; il carbonio del carbossile si lega all'ossigeno dell'alcol e si forma l'acetato di etile" style="max-width:100%;height:auto">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <line x1="54" y1="115" x2="74" y2="115"/>
+    <line x1="80" y1="100" x2="80" y2="78"/>
+    <line x1="86" y1="100" x2="86" y2="78"/>
+    <line x1="92" y1="115" x2="112" y2="115"/>
+    <line x1="131" y1="115" x2="145" y2="115"/>
+    <line x1="213" y1="115" x2="229" y2="115"/>
+    <line x1="245" y1="115" x2="261" y2="115"/>
+    <rect x="111" y="97" width="52" height="26" rx="5" stroke-dasharray="4 3"/>
+    <rect x="195" y="97" width="20" height="26" rx="5" stroke-dasharray="4 3"/>
+    <line x1="140" y1="124" x2="160" y2="150" stroke-dasharray="2 3"/>
+    <line x1="205" y1="124" x2="185" y2="150" stroke-dasharray="2 3"/>
+    <line x1="335" y1="110" x2="375" y2="110"/>
+    <polyline points="368,105 375,110"/>
+    <line x1="375" y1="118" x2="335" y2="118"/>
+    <polyline points="342,123 335,118"/>
+    <line x1="424" y1="115" x2="444" y2="115"/>
+    <line x1="450" y1="100" x2="450" y2="78"/>
+    <line x1="456" y1="100" x2="456" y2="78"/>
+    <line x1="462" y1="115" x2="482" y2="115" stroke-width="4"/>
+    <line x1="501" y1="115" x2="517" y2="115"/>
+    <line x1="472" y1="122" x2="472" y2="140" stroke-dasharray="2 3"/>
+  </g>
+  <g fill="currentColor" font-size="16" font-family="sans-serif">
+    <text x="20" y="120">CH₃</text>
+    <text x="78" y="120">C</text>
+    <text x="77" y="72">O</text>
+    <text x="116" y="120">O</text>
+    <text x="148" y="120">H</text>
+    <text x="174" y="120">+</text>
+    <text x="200" y="120">H</text>
+    <text x="232" y="120">O</text>
+    <text x="264" y="120">CH₂CH₃</text>
+    <text x="390" y="120">CH₃</text>
+    <text x="448" y="120">C</text>
+    <text x="447" y="72">O</text>
+    <text x="486" y="120">O</text>
+    <text x="520" y="120">CH₂CH₃</text>
+    <text x="590" y="120">+</text>
+    <text x="606" y="120">H₂O</text>
+  </g>
+  <g fill="currentColor" font-size="12" font-family="sans-serif">
+    <text x="345" y="98">H⁺</text>
+    <text x="92" y="166">l'OH dell'acido e l'H dell'alcol</text>
+    <text x="118" y="181">si staccano: H₂O</text>
+    <text x="422" y="155">nuovo legame C–O</text>
+    <text x="34" y="208">acido acetico</text>
+    <text x="236" y="208">etanolo</text>
+    <text x="430" y="208">acetato di etile</text>
+    <text x="606" y="208">acqua</text>
+  </g>
+</svg>
+<figcaption>L'esterificazione vista sulle formule di struttura. Le parti nei riquadri tratteggiati, l'–OH dell'acido e l'H dell'alcol, escono come acqua; il carbonio del carbossile si lega all'ossigeno dell'alcol (legame in grassetto). La doppia freccia ricorda che è un equilibrio, catalizzato da H⁺.</figcaption>
+</figure>
+
+!!! tip "Da ricordare: come si scrive un estere"
+    1. Scrivi l'acido con il gruppo –OH ben visibile: R–CO**–OH**.
+    2. Scrivi l'alcol con l'idrogeno dell'ossidrile in evidenza: **H–**O–R′.
+    3. Togli –OH dall'acido e H dall'alcol: insieme formano H₂O.
+    4. Unisci quello che resta: R–CO–O–R′. La parte R–CO– viene dall'acido, la parte –O–R′ dall'alcol.
+    5. Il nome segue lo stesso ordine: «-ato» dall'acido, «-ile» dall'alcol. Acido acetico + etanolo → acetato di etile; acido metanoico + metanolo → metanoato di metile.
+
 È una reazione di **condensazione**, in cui due molecole si uniscono perdendone una piccola, qui l'acqua. Esperimenti con ossigeno marcato (l'isotopo ¹⁸O nell'alcol) mostrano che l'ossigeno che finisce nell'acqua viene dall'ossidrile dell'**acido**, non dall'alcol: si stacca l'–OH dell'acido e l'H dell'alcol.
 
 La reazione è un [equilibrio](../chimica/23-equilibrio-chimico.md), con costante vicina a 4 per acido acetico ed etanolo: partendo da quantità equimolari di acido e alcol, solo due terzi si trasformano in estere. Per spostare l'equilibrio a destra si usa un eccesso di alcol, o si allontana l'acqua man mano che si forma.
