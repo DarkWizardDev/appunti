@@ -24,7 +24,7 @@ hide:
 
     ---
 
-    Trenta capitoli di chimica generale, dalla nomenclatura all'elettrochimica.
+    Trentuno capitoli, dalla nomenclatura all'elettrochimica e alla chimica organica.
 
     [:octicons-arrow-right-24: Apri chimica](chimica/index.md)
 
