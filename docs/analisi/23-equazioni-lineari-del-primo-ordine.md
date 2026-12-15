@@ -117,7 +117,10 @@ $$
 
     ha **una e una sola** soluzione, ed è definita su **tutto** $I$.
 
-La differenza con le equazioni a variabili separabili è la parola *tutto*: lì la soluzione poteva smettere di esistere prima (per esempio andando all'infinito), qui l'intervallo massimale è sempre l'intero $I$. Per trovarlo basta guardare dove $p$ e $q$ sono continue e prendere l'intervallo che contiene $x_0$; l'esistenza su quell'intervallo segue dalla formula risolutiva, in cui tutte le funzioni sono definite su $I$.
+La differenza con le equazioni a variabili separabili è la parola *tutto*: lì la soluzione poteva smettere di esistere prima (per esempio andando all'infinito), qui l'intervallo massimale è sempre l'intero $I$. Per trovarlo si guarda dove $p$ e $q$ sono continue **entrambe** e si prende l'intervallo che contiene $x_0$; l'esistenza su quell'intervallo segue dalla formula risolutiva, in cui tutte le funzioni sono definite su $I$.
+
+!!! warning "Attenzione"
+    Se $p$ e $q$ hanno domini diversi conta l'intersezione. Per esempio con $p(x) = \frac{3x^2}{1 + x^3}$, continua per $x \neq -1$, e $q(x) = \frac{1}{x - 2}$, continua per $x \neq 2$, i punti da escludere sono $-1$ e $2$: con $x_0 = 0$ si lavora su $I = (-1, 2)$, con $x_0 = 5$ su $I = (2, +\infty)$. L'intervallo non si sceglie a piacere: è quello in cui cade $x_0$.
 
 !!! info "Approfondimento"
     Scegliendo come primitive quelle che si annullano in $x_0$, cioè $P(x) = \int_{x_0}^x p(t)\,dt$, la soluzione del problema di Cauchy si scrive direttamente:

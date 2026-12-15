@@ -118,6 +118,26 @@ In pratica si cerca un asintotico di $f$ della forma $\tfrac{c}{x^\alpha}$ e si 
 
 **4.** $\displaystyle\int_1^{+\infty}\frac{\sin x}{x^2}\,dx$: la funzione cambia segno, ma $\left|\dfrac{\sin x}{x^2}\right| \leq \dfrac{1}{x^2}$, che è integrabile. Converge assolutamente, quindi **converge**.
 
+
+!!! info "Approfondimento: integrali campione con il logaritmo"
+    Un caso che compare spesso nei confronti è
+
+    $$
+    \int \frac{dx}{x^p\,|\ln x|^q}, \qquad p, q \in \mathbb{R},
+    $$
+
+    con tre punti delicati: $0^+$, $1$ (dove $\ln x = 0$) e $+\infty$. Va studiato separatamente vicino a ciascuno.
+
+    | Vicino a | Converge se | Diverge se |
+    | --- | --- | --- |
+    | $0^+$ | $p < 1$ (per ogni $q$), oppure $p = 1$ e $q > 1$ | $p > 1$, oppure $p = 1$ e $q \leq 1$ |
+    | $1$ | $q < 1$ (per ogni $p$) | $q \geq 1$ |
+    | $+\infty$ | $p > 1$ (per ogni $q$), oppure $p = 1$ e $q > 1$ | $p < 1$, oppure $p = 1$ e $q \leq 1$ |
+
+    *Perché.* Vicino a $1$ vale $\ln x \sim x - 1$ e $x^p \to 1$, quindi la funzione è $\sim \frac{1}{|x - 1|^q}$: conta solo $q$. Per $p = 1$ la sostituzione $t = \ln x$ trasforma $\frac{dx}{x\,|\ln x|^q}$ in $\frac{dt}{|t|^q}$, con $t \to \pm\infty$: converge per $q > 1$. Per $p \neq 1$ il logaritmo, che cresce più lentamente di qualsiasi potenza, non cambia il verdetto della potenza $x^p$: per esempio all'infinito con $p > 1$ si sceglie $1 < s < p$ e si usa $\frac{1}{x^p|\ln x|^q} \leq \frac{1}{x^s}$ per $x$ abbastanza grande.
+
+    Sull'intervallo $(0, +\infty)$ intero l'integrale non converge **mai**: per i due estremi servirebbe $p = 1$ e $q > 1$, ma vicino a $1$ serve $q < 1$.
+
 ---
 
 ## Esercizi
