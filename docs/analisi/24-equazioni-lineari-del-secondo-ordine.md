@@ -515,6 +515,63 @@ Qui $\mu + i\nu = 2i$ **è** radice (semplice): si prova $y_p = x\,(A\cos 2x + B
 !!! info "Approfondimento"
     Per la molla, un termine forzante $\cos(\omega_e t)$ è una forza esterna periodica. Se la sua pulsazione $\omega_e$ coincide con quella propria $\omega = \sqrt{k/m}$, la soluzione particolare contiene il fattore $t$, come nell'esempio 5: l'ampiezza cresce senza limite nel tempo. È il fenomeno fisico della **risonanza**, da cui il nome.
 
+### 5.3 Polinomio per esponenziale: i tre casi e una scorciatoia
+
+È il caso che si incontra più spesso, e conviene averlo chiaro per esteso. Sia $g(x) = P_n(x)\,e^{\mu x}$ con $P_n$ polinomio di grado $n$ (con $\mu = 0$ si ritrova il caso del polinomio puro).
+
+!!! tip "Da ricordare"
+    - **$\chi(\mu) \neq 0$** ($\mu$ non è radice, nessuna risonanza): $\;y_p = Q_n(x)\,e^{\mu x}$.
+    - **$\chi(\mu) = 0$ e $\Delta > 0$** ($\mu$ radice semplice, **risonanza semplice**): $\;y_p = x\,Q_n(x)\,e^{\mu x}$.
+    - **$\chi(\mu) = 0$ e $\Delta = 0$** ($\mu$ radice doppia, **risonanza doppia**): $\;y_p = x^2\,Q_n(x)\,e^{\mu x}$.
+
+    In tutti e tre i casi $Q_n$ è un polinomio completo di grado $n$, lo stesso di $P_n$.
+
+Derivare due volte prodotti di polinomi ed esponenziali è lungo e facile da sbagliare. Si risparmia lavoro scrivendo $y_p = R(x)\,e^{\mu x}$, dove $R$ è il polinomio di prova (già moltiplicato per $x$ o $x^2$ se c'è risonanza). Allora
+
+$$
+y_p' = e^{\mu x}\big(R' + \mu R\big), \qquad y_p'' = e^{\mu x}\big(R'' + 2\mu R' + \mu^2 R\big),
+$$
+
+e sostituendo nell'equazione l'esponenziale si semplifica:
+
+$$
+y_p'' + a\,y_p' + b\,y_p = e^{\mu x}\Big(R'' + (2\mu + a)\,R' + (\mu^2 + a\mu + b)\,R\Big).
+$$
+
+!!! tip "Da ricordare"
+    Con $y_p = R(x)\,e^{\mu x}$, l'equazione $y'' + a\,y' + b\,y = P(x)\,e^{\mu x}$ diventa un'uguaglianza fra **polinomi**:
+
+    $$
+    R'' + \chi'(\mu)\,R' + \chi(\mu)\,R = P(x),
+    $$
+
+    con $\chi'(\mu) = 2\mu + a$ e $\chi(\mu) = \mu^2 + a\mu + b$. Si deriva solo il polinomio, e si confrontano i coefficienti.
+
+Si vede anche da qui perché serve il fattore $x$: se $\chi(\mu) = 0$ il termine in $R$ sparisce, a sinistra il grado scende di uno e un $R$ di grado $n$ non può più dare un $P$ di grado $n$. Se anche $\chi'(\mu) = 0$ (radice doppia) resta solo $R''$, e il grado scende di due.
+
+### Esempio svolto
+
+**Testo.** Trovare l'integrale generale di $y'' - 5y' + 6y = (2x + 1)\,e^{2x}$.
+
+**Svolgimento.**
+
+1. **Omogenea.** $\chi(\lambda) = \lambda^2 - 5\lambda + 6 = (\lambda - 2)(\lambda - 3)$, radici $2$ e $3$: $y_0 = c_1 e^{2x} + c_2 e^{3x}$.
+2. **Forma di $y_p$.** $\mu = 2$, $P(x) = 2x + 1$ di grado $1$. $\mu = 2$ è radice semplice: risonanza semplice, quindi $y_p = x\,(Ax + B)\,e^{2x}$, cioè $R(x) = Ax^2 + Bx$.
+3. **Scorciatoia.** $\chi(2) = 0$ e $\chi'(2) = 2\cdot 2 - 5 = -1$, quindi l'equazione per $R$ è $R'' - R' = 2x + 1$. Con $R' = 2Ax + B$ e $R'' = 2A$:
+
+    $$
+    2A - 2Ax - B = 2x + 1 \quad\Longrightarrow\quad \begin{cases} -2A = 2 \\ 2A - B = 1 \end{cases} \quad\Longrightarrow\quad A = -1,\ B = -3.
+    $$
+
+**Risultato.** $y_p = -(x^2 + 3x)\,e^{2x}$ e
+
+$$
+y = c_1 e^{2x} + c_2 e^{3x} - (x^2 + 3x)\,e^{2x}, \qquad c_1, c_2 \in \mathbb{R}.
+$$
+
+!!! warning "Attenzione"
+    In questo esempio l'omogenea contiene $e^{2x}$ **e** $e^{3x}$: scrivere $y_0 = c_1 e^{2x} + c_2 e^{2x}$ (con lo stesso esponente due volte) è un errore che fa perdere una soluzione. Ogni radice dà il suo esponenziale. Allo stesso modo, con una radice nulla la soluzione corrispondente è $e^{0x} = 1$, una costante.
+
 ---
 
 ## 6. Il problema di Cauchy
@@ -612,6 +669,30 @@ Come per le lineari del primo ordine, l'intervallo è quello dove $g$ è continu
 
     ??? question "Soluzione"
         $\omega = \sqrt{18/2} = 3$ rad/s, $x(t) = c_1\cos 3t + c_2\sin 3t$. $x(0) = c_1 = 0{,}1$ e $x'(0) = 3c_2 = 0$. Quindi $x(t) = 0{,}1\cos(3t)$ m, con periodo $T = \frac{2\pi}{3} \approx 2{,}09$ s.
+
+10. Trovare una soluzione particolare di $y'' + 3y' = x\,e^{x}$.
+
+    ??? question "Soluzione"
+        Radici $0$ e $-3$; $\mu = 1$ non è radice. Con la scorciatoia: $\chi(1) = 4$, $\chi'(1) = 5$, $R = Ax + B$, e $R'' + 5R' + 4R = 5A + 4Ax + 4B = x$. Quindi $A = \frac{1}{4}$ e $5A + 4B = 0$, $B = -\frac{5}{16}$: $y_p = \left(\dfrac{x}{4} - \dfrac{5}{16}\right)e^x$.
+
+11. Trovare l'integrale generale di $y'' - 9y = 6\,e^{-3x}$.
+
+    ??? question "Soluzione"
+        Radici $\pm 3$: $y_0 = c_1 e^{3x} + c_2 e^{-3x}$. $\mu = -3$ è radice semplice: $R = Ax$. $\chi(-3) = 0$, $\chi'(-3) = -6$, quindi $R'' - 6R' = -6A = 6$, $A = -1$. Risultato: $y = c_1 e^{3x} + c_2 e^{-3x} - x\,e^{-3x}$.
+
+12. Trovare l'integrale generale di $y'' - 4y' = 6x - 12x^2$.
+
+    ??? question "Soluzione"
+        Radici $0$ e $4$: $y_0 = c_1 + c_2 e^{4x}$. Il termine noto è un polinomio di grado $2$ ($\mu = 0$) e $0$ è radice semplice: $R = x\,(Ax^2 + Bx + C)$. Con $\chi'(0) = -4$: $R'' - 4R' = 6Ax + 2B - 12Ax^2 - 8Bx - 4C = 6x - 12x^2$. Dai coefficienti: $A = 1$, $6A - 8B = 6$ quindi $B = 0$, $2B - 4C = 0$ quindi $C = 0$. Risultato: $y = c_1 + c_2 e^{4x} + x^3$.
+
+13. Trovare l'integrale generale di $y'' = (x + 1)\,e^{x}$, in due modi.
+
+    ??? question "Soluzione"
+        *Con il metodo di somiglianza.* $\chi(\lambda) = \lambda^2$, radice doppia $0$: $y_0 = c_1 + c_2 x$. $\mu = 1$ non è radice, $\chi(1) = 1$, $\chi'(1) = 2$: con $R = Ax + B$, $R'' + 2R' + R = 2A + Ax + B = x + 1$, quindi $A = 1$, $B = -1$ e $y_p = (x - 1)\,e^x$.
+
+        *Integrando due volte.* $y' = \int (x + 1)e^x\,dx = x\,e^x + c_2$ (per parti), $y = \int (x\,e^x + c_2)\,dx = (x - 1)\,e^x + c_2 x + c_1$.
+
+        In entrambi i casi $y = c_1 + c_2 x + (x - 1)\,e^x$.
 
 ---
 

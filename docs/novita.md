@@ -15,7 +15,7 @@ e si possono cancellare anche da questo file.
 
 ## 17 dicembre 2026 · Equazioni del secondo ordine
 
-- Analisi, [nuovo capitolo 24](analisi/24-equazioni-lineari-del-secondo-ordine.md): equazioni lineari del secondo ordine a coefficienti costanti. Principio di sovrapposizione, polinomio caratteristico nei tre casi, oscillatore armonico e oscillazioni smorzate, metodo di somiglianza con la risonanza, problema di Cauchy, con grafici ed esercizi risolti.
+- Analisi, [nuovo capitolo 24](analisi/24-equazioni-lineari-del-secondo-ordine.md): equazioni lineari del secondo ordine a coefficienti costanti. Principio di sovrapposizione, polinomio caratteristico nei tre casi, oscillatore armonico e oscillazioni smorzate, metodo di somiglianza con la risonanza (e una scorciatoia per i termini noti del tipo polinomio per esponenziale), problema di Cauchy, con grafici ed esercizi risolti.
 - Analisi, [capitolo 21](analisi/21-equazioni-differenziali.md#12-dove-si-collocano): dove si collocano le equazioni differenziali fra gli altri tipi di equazioni, e la notazione usata in fisica.
 
 ## 15 dicembre 2026 · Correzioni e proposte
