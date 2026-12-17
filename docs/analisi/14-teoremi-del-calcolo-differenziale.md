@@ -26,12 +26,14 @@ Un massimo assoluto è anche relativo; il viceversa è falso. Una funzione può 
 !!! tip "Teorema di Fermat"
     Se $x_0$ è un punto di massimo o di minimo relativo **interno** al dominio e $f$ è derivabile in $x_0$, allora $f'(x_0) = 0$.
 
-**Dimostrazione (massimo).** Per $h$ piccolo, $f(x_0 + h) - f(x_0) \leq 0$. Quindi il rapporto incrementale $\dfrac{f(x_0 + h) - f(x_0)}{h}$ è:
+**Dimostrazione (massimo).** Si studia il segno del rapporto incrementale $\dfrac{f(x_0 + h) - f(x_0)}{h}$ separatamente per $h > 0$ e per $h < 0$.
 
-- $\leq 0$ per $h > 0$: al limite $f'_+(x_0) \leq 0$;
-- $\geq 0$ per $h < 0$: al limite $f'_-(x_0) \geq 0$.
+1. **Il numeratore.** $x_0$ è un massimo relativo, quindi $f(x_0 + h) \leq f(x_0)$ per $h$ abbastanza piccolo. Poiché $x_0$ è **interno**, questo vale sia per $h > 0$ sia per $h < 0$ (i punti $x_0 + h$ sono nel dominio da entrambi i lati). Quindi il numeratore $f(x_0 + h) - f(x_0)$ è sempre $\leq 0$.
+2. **Caso $h > 0$.** Numeratore $\leq 0$ e denominatore $> 0$: il rapporto è $\leq 0$. Una funzione $\leq 0$ non può avere limite positivo (permanenza del segno nella forma contronominale), quindi la derivata destra è $f'_+(x_0) \leq 0$.
+3. **Caso $h < 0$.** Numeratore $\leq 0$ e denominatore $< 0$: il rapporto è $\geq 0$. Allo stesso modo la derivata sinistra è $f'_-(x_0) \geq 0$.
+4. **Conclusione.** $f$ è derivabile in $x_0$, quindi le due derivate laterali coincidono con $f'(x_0)$. Questo numero è insieme $\leq 0$ (punto 2) e $\geq 0$ (punto 3): vale $0$.
 
-Poiché $f$ è derivabile, $f'_+(x_0) = f'_-(x_0) = f'(x_0)$, che è insieme $\leq 0$ e $\geq 0$: vale $0$. (Si usa la permanenza del segno nella forma del confronto.)
+Per un minimo il ragionamento è lo stesso con i segni rovesciati.
 
 !!! warning "Attenzione"
     - Il viceversa è falso: $f(x) = x^3$ ha $f'(0) = 0$ ma $0$ non è né massimo né minimo.
@@ -94,10 +96,12 @@ Poiché $f$ è derivabile, $f'_+(x_0) = f'_-(x_0) = f'(x_0)$, che è insieme $\l
 !!! tip "Teorema di Rolle"
     Sia $f$ continua su $[a, b]$, derivabile su $(a, b)$, con $f(a) = f(b)$. Allora esiste $c \in (a, b)$ con $f'(c) = 0$.
 
-**Dimostrazione.** Per Weierstrass $f$ ha su $[a, b]$ massimo $M$ e minimo $m$.
+**Dimostrazione.** L'obiettivo è trovare un massimo o un minimo **interno**, per poter usare Fermat.
 
-- Se $M = m$, $f$ è costante e $f' = 0$ in ogni punto.
-- Se $M > m$, almeno uno dei due è diverso dal valore comune $f(a) = f(b)$, quindi è assunto in un punto $c$ **interno**. Per il teorema di Fermat, $f'(c) = 0$.
+1. $f$ è continua sull'intervallo chiuso e limitato $[a, b]$: per Weierstrass ha un massimo $M$ e un minimo $m$.
+2. **Caso $M = m$.** Tutti i valori di $f$ stanno fra $m$ e $M$, che coincidono: $f$ è costante, e $f'(c) = 0$ per ogni $c \in (a, b)$.
+3. **Caso $M > m$.** Chiamiamo $k = f(a) = f(b)$ il valore agli estremi. I due numeri $m$ e $M$ sono diversi, quindi non possono essere entrambi uguali a $k$: almeno uno dei due è diverso da $k$. Supponiamo sia $M$ (per $m$ è lo stesso). Il massimo $M$ è assunto in un punto $c$; poiché $f(c) = M \neq k$, il punto $c$ non è né $a$ né $b$, quindi è interno.
+4. In $c$ c'è un massimo (assoluto, quindi anche relativo), $c$ è interno e $f$ è derivabile in $c$: per il teorema di Fermat, $f'(c) = 0$.
 
 !!! tip "Corollario"
     Se $f$ è derivabile su un intervallo, fra due zeri di $f$ c'è almeno uno zero di $f'$.
@@ -152,19 +156,23 @@ Poiché $f$ è derivabile, $f'_+(x_0) = f'_-(x_0) = f'(x_0)$, che è insieme $\l
 
 Geometricamente: c'è un punto in cui la tangente è **parallela alla corda** che unisce gli estremi del grafico. In termini di moto: se in 2 ore si percorrono 200 km, in almeno un istante la velocità è stata esattamente 100 km/h.
 
-**Dimostrazione.** Sia $m = \dfrac{f(b) - f(a)}{b - a}$ la pendenza della corda. La funzione ausiliaria
+**Dimostrazione.** L'idea è «raddrizzare» la corda: togliendo a $f$ una retta parallela alla corda si ottiene una funzione con valori uguali agli estremi, a cui si applica Rolle.
 
-$$
-g(x) = f(x) - m(x - a)
-$$
+1. Sia $m = \dfrac{f(b) - f(a)}{b - a}$ la pendenza della corda, e sia
 
-(la differenza fra $f$ e una retta parallela alla corda) è continua su $[a, b]$ e derivabile su $(a, b)$, e
+    $$
+    g(x) = f(x) - m(x - a).
+    $$
 
-$$
-g(a) = f(a), \qquad g(b) = f(b) - \big(f(b) - f(a)\big) = f(a).
-$$
+    È la differenza fra $f$ e la retta $y = m(x - a)$, che ha la stessa pendenza della corda.
+2. **Ipotesi di Rolle.** $g$ è continua su $[a, b]$ e derivabile su $(a, b)$, perché lo sono $f$ e la retta. Agli estremi:
 
-Per Rolle esiste $c$ con $g'(c) = f'(c) - m = 0$.
+    $$
+    g(a) = f(a) - m \cdot 0 = f(a), \qquad g(b) = f(b) - m(b - a) = f(b) - \big(f(b) - f(a)\big) = f(a),
+    $$
+
+    dove si è usato $m(b - a) = f(b) - f(a)$, che è la definizione di $m$. Quindi $g(a) = g(b)$.
+3. **Applicazione.** Per Rolle esiste $c \in (a, b)$ con $g'(c) = 0$. Poiché $g'(x) = f'(x) - m$, questo vuol dire $f'(c) = m$, che è la tesi.
 
 Rolle è il caso particolare di Lagrange in cui la corda è orizzontale.
 
@@ -175,7 +183,13 @@ Rolle è il caso particolare di Lagrange in cui la corda è orizzontale.
 !!! tip "Teorema (derivata nulla)"
     Se $f$ è derivabile su un **intervallo** $I$ e $f'(x) = 0$ per ogni $x \in I$, allora $f$ è costante su $I$.
 
-**Dimostrazione.** Presi $x_1 < x_2$ in $I$, per Lagrange su $[x_1, x_2]$ esiste $c$ con $f(x_2) - f(x_1) = f'(c)(x_2 - x_1) = 0$.
+**Dimostrazione.** Costante vuol dire che due punti qualsiasi hanno lo stesso valore. Presi due punti qualsiasi $x_1 < x_2$ in $I$:
+
+1. l'intervallo $[x_1, x_2]$ è contenuto in $I$ (qui serve che $I$ sia un intervallo), quindi $f$ è continua su $[x_1, x_2]$ e derivabile su $(x_1, x_2)$;
+2. per Lagrange esiste $c \in (x_1, x_2)$ con $f(x_2) - f(x_1) = f'(c)(x_2 - x_1)$;
+3. per ipotesi $f'(c) = 0$, quindi $f(x_2) - f(x_1) = 0$, cioè $f(x_1) = f(x_2)$.
+
+Poiché $x_1$ e $x_2$ erano qualsiasi, $f$ è costante su $I$.
 
 Di conseguenza, due funzioni con la stessa derivata su un intervallo differiscono per una costante. Questo fatto è la base del calcolo delle [primitive](17-primitive.md).
 
@@ -189,9 +203,22 @@ Di conseguenza, due funzioni con la stessa derivata su un intervallo differiscon
     - $f$ è decrescente su $I$ $\iff$ $f'(x) \leq 0$ per ogni $x \in I$;
     - se $f'(x) > 0$ per ogni $x \in I$, $f$ è **strettamente** crescente (e analogamente per $<$).
 
-**Dimostrazione.** ($\Leftarrow$) Presi $x_1 < x_2$ in $I$, per Lagrange $f(x_2) - f(x_1) = f'(c)(x_2 - x_1)$ con $c \in (x_1, x_2)$: se $f' \geq 0$, la differenza è $\geq 0$; se $f' > 0$, è $> 0$.
+**Dimostrazione (crescente; il caso decrescente è simmetrico).**
 
-($\Rightarrow$) Se $f$ è crescente, il rapporto incrementale $\dfrac{f(x + h) - f(x)}{h}$ è $\geq 0$ per ogni $h$ (numeratore e denominatore hanno lo stesso segno); passando al limite, $f'(x) \geq 0$.
+($\Leftarrow$) Sia $f' \geq 0$ su $I$. Presi $x_1 < x_2$ in $I$, per Lagrange su $[x_1, x_2]$ esiste $c \in (x_1, x_2)$ con
+
+$$
+f(x_2) - f(x_1) = f'(c)\,(x_2 - x_1).
+$$
+
+Il secondo fattore è $> 0$ perché $x_1 < x_2$. Se $f'(c) \geq 0$ il prodotto è $\geq 0$, cioè $f(x_1) \leq f(x_2)$: $f$ è crescente. Se $f' > 0$ su tutto $I$, il prodotto è $> 0$ e $f(x_1) < f(x_2)$: $f$ è strettamente crescente.
+
+($\Rightarrow$) Sia $f$ crescente e $x \in I$. Si guarda il segno del rapporto incrementale $\dfrac{f(x + h) - f(x)}{h}$:
+
+- per $h > 0$, $x + h > x$ e quindi $f(x + h) \geq f(x)$: numeratore $\geq 0$, denominatore $> 0$, rapporto $\geq 0$;
+- per $h < 0$, $x + h < x$ e quindi $f(x + h) \leq f(x)$: numeratore $\leq 0$, denominatore $< 0$, rapporto $\geq 0$.
+
+Il rapporto è $\geq 0$ in entrambi i casi, quindi il suo limite, $f'(x)$, non può essere negativo: $f'(x) \geq 0$.
 
 !!! warning "Attenzione"
     L'ultimo punto non si inverte: $x^3$ è strettamente crescente su $\mathbb{R}$ ma $f'(0) = 0$. Una funzione può essere strettamente crescente con derivata nulla in punti isolati.
@@ -223,13 +250,34 @@ Il teorema di Lagrange ha una versione per due funzioni, da cui segue un metodo 
     \frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(c)}{g'(c)}.
     $$
 
-**Dimostrazione.** Se fosse $g(a) = g(b)$, per Rolle $g'$ si annullerebbe in un punto di $(a, b)$, contro l'ipotesi: quindi $g(b) \neq g(a)$. Consideriamo
+**Dimostrazione.**
 
-$$
-h(x) = f(x)\big(g(b) - g(a)\big) - g(x)\big(f(b) - f(a)\big).
-$$
+1. **$g(b) \neq g(a)$.** Se fosse $g(a) = g(b)$, la funzione $g$ soddisferebbe le ipotesi di Rolle e $g'$ si annullerebbe in un punto di $(a, b)$, contro l'ipotesi $g' \neq 0$. Quindi $g(b) - g(a) \neq 0$, e il primo membro della tesi ha senso.
+2. **Funzione ausiliaria.** Come per Lagrange, si costruisce una funzione con valori uguali agli estremi:
 
-È continua su $[a, b]$ e derivabile su $(a, b)$. Svolgendo i conti, $h(a) = f(a)g(b) - g(a)f(b) = h(b)$. Per Rolle esiste $c \in (a, b)$ con $h'(c) = 0$, cioè $f'(c)\big(g(b) - g(a)\big) = g'(c)\big(f(b) - f(a)\big)$. Dividendo per $g'(c)\big(g(b) - g(a)\big) \neq 0$ si ottiene la tesi.
+    $$
+    h(x) = f(x)\big(g(b) - g(a)\big) - g(x)\big(f(b) - f(a)\big).
+    $$
+
+    Le parentesi sono numeri fissi, quindi $h$ è continua su $[a, b]$ e derivabile su $(a, b)$.
+3. **Valori agli estremi.** Sviluppando i prodotti:
+
+    $$
+    h(a) = f(a)g(b) - f(a)g(a) - g(a)f(b) + g(a)f(a) = f(a)g(b) - g(a)f(b),
+    $$
+
+    $$
+    h(b) = f(b)g(b) - f(b)g(a) - g(b)f(b) + g(b)f(a) = f(a)g(b) - g(a)f(b).
+    $$
+
+    Quindi $h(a) = h(b)$.
+4. **Rolle.** Esiste $c \in (a, b)$ con $h'(c) = 0$. Poiché $h'(x) = f'(x)\big(g(b) - g(a)\big) - g'(x)\big(f(b) - f(a)\big)$, questo vuol dire
+
+    $$
+    f'(c)\big(g(b) - g(a)\big) = g'(c)\big(f(b) - f(a)\big).
+    $$
+
+5. Si divide per $g'(c)\big(g(b) - g(a)\big)$, che è diverso da 0 per l'ipotesi e per il punto 1, e si ottiene la tesi.
 
 Con $g(x) = x$ il teorema di Cauchy diventa il teorema di Lagrange.
 
@@ -268,13 +316,19 @@ Gli altri casi si riconducono a questo:
     Q(x) = \frac{f(x) - f(y)}{g(x) - g(y)} = \frac{f'(\xi)}{g'(\xi)}, \quad \xi \in (x, y), \qquad \text{quindi} \quad |Q(x) - L| < \varepsilon.
     $$
 
-    Si verifica direttamente l'identità
+    Vale l'identità
 
     $$
     \frac{f(x)}{g(x)} = \frac{f(y)}{g(x)} + \left(1 - \frac{g(y)}{g(x)}\right) Q(x).
     $$
 
-    Con $y$ fissato e $x \to x_0^+$, si ha $\dfrac{f(y)}{g(x)} \to 0$ e $\dfrac{g(y)}{g(x)} \to 0$ perché $|g(x)| \to +\infty$. Allora, per $x$ abbastanza vicino a $x_0$,
+    Per verificarla: $1 - \frac{g(y)}{g(x)} = \frac{g(x) - g(y)}{g(x)}$, e moltiplicando per $Q(x)$ il fattore $g(x) - g(y)$ si semplifica, lasciando $\frac{f(x) - f(y)}{g(x)}$; aggiungendo $\frac{f(y)}{g(x)}$ resta $\frac{f(x)}{g(x)}$. Sottraendo $L$ a entrambi i membri e scrivendo $Q(x) = \big(Q(x) - L\big) + L$:
+
+    $$
+    \frac{f(x)}{g(x)} - L = \frac{f(y)}{g(x)} + \left(1 - \frac{g(y)}{g(x)}\right)\big(Q(x) - L\big) - \frac{g(y)}{g(x)}\,L.
+    $$
+
+    Con $y$ fissato e $x \to x_0^+$, si ha $\dfrac{f(y)}{g(x)} \to 0$ e $\dfrac{g(y)}{g(x)} \to 0$, perché i numeratori sono numeri fissi e $|g(x)| \to +\infty$. Quindi, per $x$ abbastanza vicino a $x_0$: $\left|\frac{f(y)}{g(x)}\right| < \varepsilon$, $\ \left|\frac{g(y)}{g(x)}\right|\,|L| < \varepsilon$ e $\left|\frac{g(y)}{g(x)}\right| < 1$, da cui $\left|1 - \frac{g(y)}{g(x)}\right| < 2$. Con la disuguaglianza triangolare,
 
     $$
     \left|\frac{f(x)}{g(x)} - L\right| \leq \left|\frac{f(y)}{g(x)}\right| + \left|1 - \frac{g(y)}{g(x)}\right|\,|Q(x) - L| + \left|\frac{g(y)}{g(x)}\right|\,|L| < \varepsilon + 2\varepsilon + \varepsilon = 4\varepsilon.

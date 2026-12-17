@@ -139,13 +139,20 @@ Le proprietà delle operazioni discendono da quelle dei connettivi.
     \complement (A \cap B) = \complement A \cup \complement B
     $$
 
-Dimostrazione della prima. Per ogni $x \in U$:
+**Dimostrazione della prima.** Due insiemi sono uguali quando hanno gli stessi elementi. Si prende quindi un elemento qualsiasi $x \in U$ e si traduce l'appartenenza a ciascun membro in un enunciato logico, un passaggio alla volta:
+
+1. $x \in \complement(A \cup B)$ vuol dire, per definizione di complementare, che $x$ **non** sta in $A \cup B$: $\ \lnot(x \in A \cup B)$.
+2. Per definizione di unione, $x \in A \cup B$ vuol dire $x \in A \lor x \in B$. Quindi il punto 1 è $\lnot(x \in A \lor x \in B)$.
+3. Per la legge di De Morgan della [logica](01-logica.md#43-leggi-di-de-morgan), la negazione di un «o» è l'«e» delle negazioni: $(x \notin A) \land (x \notin B)$.
+4. $x \notin A$ vuol dire $x \in \complement A$, e $x \notin B$ vuol dire $x \in \complement B$. L'«e» delle due è, per definizione di intersezione, $x \in \complement A \cap \complement B$.
+
+In formule:
 
 $$
-x \in \complement(A \cup B) \iff \lnot(x \in A \lor x \in B) \iff (x \notin A) \land (x \notin B) \iff x \in \complement A \cap \complement B,
+x \in \complement(A \cup B) \iff \lnot(x \in A \lor x \in B) \iff (x \notin A) \land (x \notin B) \iff x \in \complement A \cap \complement B.
 $$
 
-dove il passaggio centrale è la legge di De Morgan della [logica](01-logica.md#43-leggi-di-de-morgan). Le due inclusioni sono dimostrate insieme, perché ogni passaggio è un «se e solo se».
+Ogni passaggio è un «se e solo se», quindi la catena si legge in entrambi i versi: da sinistra a destra dà $\complement(A \cup B) \subseteq \complement A \cap \complement B$, da destra a sinistra l'inclusione opposta. Le due inclusioni insieme sono l'uguaglianza. $\square$
 
 ---
 

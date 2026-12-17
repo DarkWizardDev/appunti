@@ -22,7 +22,7 @@ Geometricamente $|x|$ è la **distanza** di $x$ da $0$ sulla retta, e $|x - y|$ 
 
 ### 1.1 Proprietà
 
-Per ogni $x, y \in \mathbb{R}$ e $k > 0$:
+Per ogni $x, y \in \mathbb{R}$ e $k \geq 0$:
 
 1. $|x| \geq 0$, e $|x| = 0$ se e solo se $x = 0$;
 2. $-|x| \leq x \leq |x|$;
@@ -39,15 +39,76 @@ La 4 dice che i punti a distanza al più $k$ da 0 formano l'intervallo $[-k, k]$
     |x + y| \leq |x| + |y| \qquad\qquad \big|\,|x| - |y|\,\big| \leq |x - y|
     $$
 
-**Dimostrazione della prima.** Dalla proprietà 2: $-|x| \leq x \leq |x|$ e $-|y| \leq y \leq |y|$. Sommando membro a membro:
+Il nome viene dalla geometria: in un triangolo un lato non supera la somma degli altri due. Sulla retta, $|x + y| = |x| + |y|$ quando $x$ e $y$ hanno lo stesso segno (o uno dei due è nullo); quando hanno segni opposti si compensano in parte e $|x + y|$ è strettamente più piccolo. Per esempio $|3 + (-5)| = 2$, mentre $|3| + |-5| = 8$.
+
+Le dimostrazioni usano solo le proprietà 2 e 4. Conviene prima vedere perché queste due sono vere.
+
+**Perché vale la proprietà 2.** Si separano i due casi della definizione.
+
+- Se $x \geq 0$, allora $|x| = x$. La disuguaglianza $x \leq |x|$ diventa $x \leq x$, che è vera. Inoltre $-|x| = -x \leq 0 \leq x$, quindi anche $-|x| \leq x$.
+- Se $x < 0$, allora $|x| = -x$, cioè $-|x| = x$. La disuguaglianza $-|x| \leq x$ diventa $x \leq x$, che è vera. Inoltre $x < 0 < -x = |x|$, quindi anche $x \leq |x|$.
+
+In parole: $x$ coincide con uno dei due numeri $|x|$ e $-|x|$, e quindi sta sempre fra i due.
+
+**Perché vale la proprietà 4.** Si dimostrano le due frecce separatamente.
+
+- ($\Rightarrow$) Sia $|x| \leq k$. Per la proprietà 2, $x \leq |x|$, e quindi $x \leq k$. Sempre per la proprietà 2, $x \geq -|x|$; e da $|x| \leq k$, cambiando segno a entrambi i membri (il verso si rovescia), si ha $-|x| \geq -k$. Quindi $x \geq -k$.
+- ($\Leftarrow$) Sia $-k \leq x \leq k$. Se $x \geq 0$, allora $|x| = x \leq k$. Se $x < 0$, allora $|x| = -x$; da $-k \leq x$, cambiando segno, si ha $-x \leq k$, cioè $|x| \leq k$.
+
+**Dimostrazione della prima disuguaglianza.**
+
+1. Si scrive la proprietà 2 per $x$ e per $y$:
+
+    $$
+    -|x| \leq x \leq |x|, \qquad\qquad -|y| \leq y \leq |y|.
+    $$
+
+2. Due disuguaglianze con lo stesso verso si possono sommare membro a membro: se $a \leq b$ e $c \leq d$, allora $a + c \leq b + d$. Si sommano fra loro le parti di sinistra, quelle centrali e quelle di destra:
+
+    $$
+    -|x| - |y| \leq x + y \leq |x| + |y|, \qquad\text{cioè}\qquad -\big(|x| + |y|\big) \leq x + y \leq |x| + |y|.
+    $$
+
+3. Questa è la forma $-k \leq t \leq k$ della proprietà 4, con $t = x + y$ e $k = |x| + |y|$ (che è $\geq 0$). La proprietà 4 dice che equivale a $|t| \leq k$, cioè
+
+    $$
+    |x + y| \leq |x| + |y|. \qquad\square
+    $$
+
+**Dimostrazione della seconda disuguaglianza.** La tesi $\big|\,|x| - |y|\,\big| \leq |x - y|$ ha la forma $|t| \leq k$, con $t = |x| - |y|$ e $k = |x - y|$. Per la proprietà 4 equivale a una coppia di disuguaglianze:
 
 $$
--(|x| + |y|) \leq x + y \leq |x| + |y|,
+\text{(a)}\ \ |x| - |y| \leq |x - y| \qquad\text{e}\qquad \text{(b)}\ \ -|x - y| \leq |x| - |y|.
 $$
 
-che per la proprietà 4 (con $k = |x| + |y|$) è proprio $|x + y| \leq |x| + |y|$.
+Si dimostrano una alla volta, usando la prima disuguaglianza.
 
-**Dimostrazione della seconda.** Si scrive $x = (x - y) + y$ e si applica la prima: $|x| \leq |x - y| + |y|$, cioè $|x| - |y| \leq |x - y|$. Scambiando i ruoli di $x$ e $y$, e usando $|y - x| = |x - y|$, si ha anche $|y| - |x| \leq |x - y|$. Le due disuguaglianze insieme danno $-|x - y| \leq |x| - |y| \leq |x - y|$, che è la tesi.
+1. *Disuguaglianza (a).* Il trucco è scrivere $x$ come somma di due numeri: $x = (x - y) + y$. Applicando la prima disuguaglianza ai due numeri $x - y$ e $y$:
+
+    $$
+    |x| = \big|(x - y) + y\big| \leq |x - y| + |y|.
+    $$
+
+    Sottraendo $|y|$ a entrambi i membri si ottiene $|x| - |y| \leq |x - y|$, che è la (a).
+
+2. *Disuguaglianza (b).* Si ripete lo stesso ragionamento scambiando i ruoli di $x$ e $y$. Da $y = (y - x) + x$:
+
+    $$
+    |y| = \big|(y - x) + x\big| \leq |y - x| + |x|, \qquad\text{cioè}\qquad |y| - |x| \leq |y - x|.
+    $$
+
+    Ora $|y - x| = |x - y|$, perché $y - x = -(x - y)$ e per la proprietà 3 $|-(x - y)| = |-1|\,|x - y| = |x - y|$. Quindi $|y| - |x| \leq |x - y|$. Cambiando segno a entrambi i membri (il verso si rovescia) si ottiene $|x| - |y| \geq -|x - y|$, che è la (b).
+
+3. Le due disuguaglianze insieme dicono che $-|x - y| \leq |x| - |y| \leq |x - y|$, e per la proprietà 4 questo è proprio $\big|\,|x| - |y|\,\big| \leq |x - y|$. $\square$
+
+!!! info "Approfondimento"
+    La prima disuguaglianza si può dimostrare anche con i quadrati. I due membri sono non negativi, quindi stanno nello stesso ordine dei loro quadrati (lo stesso fatto usato nel [paragrafo 4.2](#42-confronto-fra-due-valori-assoluti)). Usando $|a|^2 = a^2$:
+
+    $$
+    |x + y|^2 = x^2 + 2xy + y^2, \qquad \big(|x| + |y|\big)^2 = x^2 + 2|x|\,|y| + y^2.
+    $$
+
+    La differenza fra il secondo e il primo è $2\big(|xy| - xy\big)$, che è $\geq 0$ per la proprietà 2 applicata al numero $xy$. Si vede anche quando vale l'uguaglianza: esattamente quando $xy = |xy|$, cioè quando $xy \geq 0$, ossia $x$ e $y$ hanno lo stesso segno.
 
 ---
 

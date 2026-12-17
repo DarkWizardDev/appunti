@@ -68,21 +68,54 @@ Basta quindi studiare la convessità: la concavità è la stessa cosa per $-f$. 
     1. $f$ è convessa su $I$ $\iff$ $f'$ è crescente su $I$;
     2. se $f'$ è strettamente crescente, $f$ è strettamente convessa.
 
-**Dimostrazione di $(\Rightarrow)$ nel punto 1.** Siano $x_1 < x_2$ in $I$. Scrivendo la disuguaglianza della tangente in $x_1$ (valutata in $x_2$) e quella della tangente in $x_2$ (valutata in $x_1$):
+**Dimostrazione di $(\Rightarrow)$ nel punto 1.** Sia $f$ convessa e siano $x_1 < x_2$ in $I$. Bisogna mostrare che $f'(x_1) \leq f'(x_2)$. Si usa la definizione due volte, scambiando i ruoli dei due punti.
+
+1. **Tangente in $x_1$, calcolata in $x_2$** (definizione con $x_0 = x_1$ e $x = x_2$):
+
+    $$
+    f(x_2) \geq f(x_1) + f'(x_1)(x_2 - x_1).
+    $$
+
+    Portando $f(x_1)$ a sinistra e dividendo per $x_2 - x_1 > 0$ (il verso resta):
+
+    $$
+    \frac{f(x_2) - f(x_1)}{x_2 - x_1} \geq f'(x_1).
+    $$
+
+2. **Tangente in $x_2$, calcolata in $x_1$** (definizione con $x_0 = x_2$ e $x = x_1$):
+
+    $$
+    f(x_1) \geq f(x_2) + f'(x_2)(x_1 - x_2).
+    $$
+
+    Portando $f(x_2)$ a sinistra si ha $f(x_1) - f(x_2) \geq -f'(x_2)(x_2 - x_1)$; cambiando segno (il verso si rovescia), $f(x_2) - f(x_1) \leq f'(x_2)(x_2 - x_1)$; dividendo per $x_2 - x_1 > 0$:
+
+    $$
+    \frac{f(x_2) - f(x_1)}{x_2 - x_1} \leq f'(x_2).
+    $$
+
+3. **Si uniscono le due.** La pendenza della corda sta fra le pendenze delle due tangenti:
+
+    $$
+    f'(x_1) \leq \frac{f(x_2) - f(x_1)}{x_2 - x_1} \leq f'(x_2).
+    $$
+
+    In particolare $f'(x_1) \leq f'(x_2)$: $f'$ è crescente.
+
+**Dimostrazione di $(\Leftarrow)$ nel punto 1.** Sia $f'$ crescente. Fissati $x_0, x \in I$, bisogna mostrare $f(x) \geq f(x_0) + f'(x_0)(x - x_0)$, cioè
 
 $$
-f(x_2) \geq f(x_1) + f'(x_1)(x_2 - x_1), \qquad f(x_1) \geq f(x_2) + f'(x_2)(x_1 - x_2).
+f(x) - f(x_0) \geq f'(x_0)(x - x_0).
 $$
 
-Dividendo per $x_2 - x_1 > 0$ e riordinando:
+Se $x = x_0$ i due membri sono 0. Altrimenti, per Lagrange sull'intervallo di estremi $x_0$ e $x$, esiste $c$ strettamente compreso fra $x_0$ e $x$ con $f(x) - f(x_0) = f'(c)(x - x_0)$. Basta quindi mostrare che $f'(c)(x - x_0) \geq f'(x_0)(x - x_0)$. Si separano due casi.
 
-$$
-f'(x_1) \leq \frac{f(x_2) - f(x_1)}{x_2 - x_1} \leq f'(x_2).
-$$
+- **$x > x_0$.** Allora $c > x_0$ e, poiché $f'$ è crescente, $f'(c) \geq f'(x_0)$. Moltiplicando per $x - x_0 > 0$ il verso resta: $f'(c)(x - x_0) \geq f'(x_0)(x - x_0)$.
+- **$x < x_0$.** Allora $c < x_0$ e $f'(c) \leq f'(x_0)$. Moltiplicando per $x - x_0 < 0$ il verso si rovescia: $f'(c)(x - x_0) \geq f'(x_0)(x - x_0)$.
 
-La pendenza della corda sta fra le due pendenze delle tangenti; in particolare $f'(x_1) \leq f'(x_2)$.
+In entrambi i casi vale la disuguaglianza della tangente.
 
-**Dimostrazione di $(\Leftarrow)$ nel punto 1.** Fissato $x_0 \in I$, per Lagrange $f(x) - f(x_0) = f'(c)(x - x_0)$ con $c$ fra $x_0$ e $x$. Se $x > x_0$, allora $c > x_0$ e $f'(c) \geq f'(x_0)$; se $x < x_0$, allora $f'(c) \leq f'(x_0)$ ma $x - x_0 < 0$. In entrambi i casi $f'(c)(x - x_0) \geq f'(x_0)(x - x_0)$, che è la disuguaglianza della tangente.
+**Dimostrazione del punto 2.** È lo stesso ragionamento: se $f'$ è strettamente crescente, nei due casi si ha $f'(c) > f'(x_0)$ oppure $f'(c) < f'(x_0)$, e le disuguaglianze diventano strette per $x \neq x_0$.
 
 Unendo il teorema con il [test di monotonia](14-teoremi-del-calcolo-differenziale.md#5-conseguenze-derivata-e-monotonia) applicato a $f'$:
 

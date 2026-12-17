@@ -104,12 +104,23 @@ In questa sezione $c \in \overline{\mathbb{R}}$ e le disuguaglianze valgono in u
 !!! tip "Teorema (unicità del limite)"
     Se $\lim_{x \to c} f(x)$ esiste, è unico.
 
-**Dimostrazione (limiti finiti, $c = x_0$).** Per assurdo $f \to l_1$ e $f \to l_2$ con $l_1 \neq l_2$. Si sceglie $\varepsilon = \tfrac{|l_1 - l_2|}{3}$: gli intervalli $(l_1 - \varepsilon, l_1 + \varepsilon)$ e $(l_2 - \varepsilon, l_2 + \varepsilon)$ sono disgiunti. Esistono $\delta_1$, $\delta_2$ tali che $f(x)$ sta nel primo per $0 < |x - x_0| < \delta_1$ e nel secondo per $0 < |x - x_0| < \delta_2$. Con $\delta = \min\{\delta_1, \delta_2\}$, per $0 < |x - x_0| < \delta$ il valore $f(x)$ starebbe in entrambi: impossibile.
+**Dimostrazione (limiti finiti, $c = x_0$).** Per assurdo, supponiamo che $f \to l_1$ e $f \to l_2$ con $l_1 \neq l_2$.
+
+1. Si sceglie $\varepsilon = \tfrac{|l_1 - l_2|}{3} > 0$. Gli intervalli $(l_1 - \varepsilon, l_1 + \varepsilon)$ e $(l_2 - \varepsilon, l_2 + \varepsilon)$ sono disgiunti: i centri distano $|l_1 - l_2| = 3\varepsilon$, mentre per sovrapporsi dovrebbero distare meno di $\varepsilon + \varepsilon = 2\varepsilon$.
+2. Poiché $f \to l_1$, esiste $\delta_1 > 0$ tale che $f(x) \in (l_1 - \varepsilon, l_1 + \varepsilon)$ per $0 < |x - x_0| < \delta_1$.
+3. Poiché $f \to l_2$, esiste $\delta_2 > 0$ tale che $f(x) \in (l_2 - \varepsilon, l_2 + \varepsilon)$ per $0 < |x - x_0| < \delta_2$.
+4. Con $\delta = \min\{\delta_1, \delta_2\}$, un punto $x$ del dominio con $0 < |x - x_0| < \delta$ (esiste, perché $x_0$ è avvicinabile dal dominio) soddisfa entrambe le condizioni: $f(x)$ starebbe in due intervalli disgiunti, il che è impossibile. Quindi $l_1 = l_2$.
 
 !!! tip "Teorema (permanenza del segno)"
     Se $\lim_{x\to c} f(x) = l > 0$ (oppure $+\infty$), allora $f(x) > 0$ in un intorno bucato di $c$. Analogamente per $l < 0$.
 
-**Dimostrazione ($l$ finito).** Con $\varepsilon = \tfrac{l}{2}$ esiste un intorno bucato in cui $|f(x) - l| < \tfrac{l}{2}$, cioè $\tfrac{l}{2} < f(x) < \tfrac{3l}{2}$; in particolare $f(x) > 0$.
+**Dimostrazione ($l$ finito).** Nella definizione di limite si può scegliere qualunque $\varepsilon > 0$; conviene prenderlo abbastanza piccolo da tenere l'intervallo $(l - \varepsilon, l + \varepsilon)$ tutto a destra di 0. Con $\varepsilon = \tfrac{l}{2}$ (positivo perché $l > 0$) esiste un intorno bucato di $c$ in cui $|f(x) - l| < \tfrac{l}{2}$, cioè
+
+$$
+l - \frac{l}{2} < f(x) < l + \frac{l}{2}, \qquad\text{ossia}\qquad \frac{l}{2} < f(x) < \frac{3l}{2}.
+$$
+
+In particolare $f(x) > \tfrac{l}{2} > 0$ in quell'intorno. (Se $l = +\infty$ basta la definizione con $A = 0$: vicino a $c$ si ha $f(x) > 0$.)
 
 La forma contronominale è altrettanto utile: se $f(x) \geq 0$ in un intorno bucato di $c$ ed esiste $\lim_{x \to c} f(x) = l$, allora $l \geq 0$.
 
@@ -130,7 +141,7 @@ cioè $|f(x) - l| < \varepsilon$.
 !!! tip "Teorema (limitatezza locale)"
     Se $\lim_{x \to c} f(x) = l \in \mathbb{R}$, allora $f$ è limitata in un intorno bucato di $c$.
 
-**Dimostrazione.** Con $\varepsilon = 1$ nella definizione di limite esiste un intorno bucato di $c$ in cui $l - 1 < f(x) < l + 1$: in quell'intorno $f$ ha minorante $l - 1$ e maggiorante $l + 1$.
+**Dimostrazione.** Nella definizione di limite si sceglie $\varepsilon = 1$: esiste un intorno bucato di $c$ in cui $|f(x) - l| < 1$, cioè $l - 1 < f(x) < l + 1$. In quell'intorno $f$ ha il minorante $l - 1$ e il maggiorante $l + 1$, quindi è limitata.
 
 ### 3.1 Infinitesimi, infiniti e funzioni limitate
 
@@ -158,13 +169,27 @@ $$
 
 Con i limiti infiniti valgono le stesse convenzioni e le stesse forme indeterminate viste per le [successioni](09-successioni.md#51-algebra-dei-limiti).
 
-**Dimostrazione del prodotto.** Per la limitatezza locale $|g(x)| \leq K$ vicino a $c$. Allora
+**Dimostrazione del prodotto.** Bisogna mostrare che $|f(x)g(x) - lm|$ diventa piccolo quanto si vuole vicino a $c$. Le informazioni che abbiamo riguardano $|f - l|$ e $|g - m|$: il trucco è far comparire queste due quantità.
 
-$$
-|f g - l m| = |f g - l g + l g - l m| \leq |g|\,|f - l| + |l|\,|g - m| \leq K|f - l| + |l|\,|g - m|,
-$$
+1. Si aggiunge e si toglie $l\,g$, poi si raccoglie:
 
-e i due addendi si rendono piccoli quanto si vuole avvicinandosi a $c$.
+    $$
+    f g - l m = f g - l g + l g - l m = g\,(f - l) + l\,(g - m).
+    $$
+
+2. Per la disuguaglianza triangolare e la proprietà $|ab| = |a|\,|b|$:
+
+    $$
+    |f g - l m| \leq |g|\,|f - l| + |l|\,|g - m|.
+    $$
+
+3. Il fattore $|g|$ non è costante, ma è controllato: per la limitatezza locale esiste $K > 0$ con $|g(x)| \leq K$ in un intorno bucato di $c$. Quindi lì
+
+    $$
+    |f g - l m| \leq K\,|f - l| + |l|\,|g - m|.
+    $$
+
+4. Fissato $\varepsilon > 0$, vicino a $c$ si ha sia $|f - l| < \varepsilon$ sia $|g - m| < \varepsilon$ (si prende l'intorno più piccolo fra i due). Lì $|f g - l m| < (K + |l|)\,\varepsilon$. Poiché $K + |l|$ è una costante fissa e $\varepsilon$ è arbitrario, la quantità $(K + |l|)\varepsilon$ è piccola quanto si vuole: $f g \to l m$.
 
 ### 3.3 Limite della funzione composta
 
@@ -214,19 +239,33 @@ e i due addendi si rendono piccoli quanto si vuole avvicinandosi a $c$.
     \lim_{x\to 0}\frac{\sin x}{x} = 1.
     $$
 
-**Dimostrazione.** Per $0 < x < \tfrac{\pi}{2}$, sulla circonferenza di raggio 1 si confrontano tre aree (figura):
+**Dimostrazione.** Si calcola prima il limite destro, poi si ricava il sinistro.
 
-$$
-\underbrace{\frac{\sin x}{2}}_{\text{triangolo } OAB} < \underbrace{\frac{x}{2}}_{\text{settore}} < \underbrace{\frac{\tan x}{2}}_{\text{triangolo } OAC}.
-$$
+1. **Tre aree.** Sia $0 < x < \tfrac{\pi}{2}$. Sulla circonferenza di raggio 1 (figura) $A = (1, 0)$, $B$ è il punto della circonferenza ad angolo $x$ e $C$ è il punto in cui la semiretta $OB$ incontra la retta tangente in $A$. Le tre figure sono una dentro l'altra:
+    - il triangolo $OAB$ ha base $OA = 1$ e altezza $\sin x$ (l'ordinata di $B$): area $\frac{\sin x}{2}$;
+    - il settore circolare $OAB$ ha angolo $x$ in radianti e raggio 1: area $\frac{x}{2}$;
+    - il triangolo $OAC$ ha base $OA = 1$ e altezza $AC = \tan x$: area $\frac{\tan x}{2}$.
 
-Moltiplicando per $\tfrac{2}{\sin x} > 0$: $1 < \dfrac{x}{\sin x} < \dfrac{1}{\cos x}$, e passando ai reciproci
+    Poiché ogni figura contiene la precedente,
 
-$$
-\cos x < \frac{\sin x}{x} < 1.
-$$
+    $$
+    \frac{\sin x}{2} < \frac{x}{2} < \frac{\tan x}{2}.
+    $$
 
-Per $x \to 0^+$, $\cos x \to 1$: per i carabinieri il limite destro è 1. La funzione $\tfrac{\sin x}{x}$ è pari, quindi anche il limite sinistro è 1.
+2. **Si isola $\frac{\sin x}{x}$.** Si moltiplica tutto per $\frac{2}{\sin x}$, che è positivo per $0 < x < \frac{\pi}{2}$ (quindi i versi restano gli stessi). Ricordando $\tan x = \frac{\sin x}{\cos x}$:
+
+    $$
+    1 < \frac{x}{\sin x} < \frac{1}{\cos x}.
+    $$
+
+    Sono tutti numeri positivi, e passando ai reciproci i versi si rovesciano:
+
+    $$
+    \cos x < \frac{\sin x}{x} < 1.
+    $$
+
+3. **Carabinieri.** Per $x \to 0^+$ si ha $\cos x \to 1$, e la costante 1 tende a 1. La funzione $\frac{\sin x}{x}$ è stretta fra due funzioni che tendono a 1, quindi $\lim_{x \to 0^+} \frac{\sin x}{x} = 1$.
+4. **Limite sinistro.** La funzione è pari: $\frac{\sin(-x)}{-x} = \frac{-\sin x}{-x} = \frac{\sin x}{x}$. Il suo grafico è simmetrico rispetto all'asse $y$, quindi il limite per $x \to 0^-$ è uguale a quello per $x \to 0^+$, cioè 1. I due limiti laterali coincidono, e il limite vale 1.
 
 Dagli altri limiti fondamentali, $\lim_{n}\left(1 + \frac{1}{n}\right)^n = e$ e la continuità di esponenziale e logaritmo, si ricava l'intera tabella.
 

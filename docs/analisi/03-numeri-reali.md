@@ -71,9 +71,9 @@ $$
 \frac{m^2}{n^2} = 2 \quad \Longrightarrow \quad m^2 = 2n^2.
 $$
 
-1. $m^2$ è pari, quindi $m$ è pari (lo si è dimostrato nel capitolo di [logica](01-logica.md#6-come-si-dimostra-unimplicazione)): $m = 2k$.
-2. Sostituendo: $4k^2 = 2n^2$, cioè $n^2 = 2k^2$. Quindi anche $n^2$ è pari, e $n$ è pari.
-3. $m$ e $n$ sono entrambi pari: hanno il divisore comune 2, contro l'ipotesi che fossero primi fra loro.
+1. $m^2 = 2n^2$ è il doppio di un intero, quindi $m^2$ è pari. Se $m^2$ è pari anche $m$ è pari (lo si è dimostrato nel capitolo di [logica](01-logica.md#6-come-si-dimostra-unimplicazione)). Quindi $m = 2k$ per qualche intero $k$.
+2. Si sostituisce $m = 2k$ in $m^2 = 2n^2$: $(2k)^2 = 4k^2 = 2n^2$. Dividendo per 2, $n^2 = 2k^2$. Quindi anche $n^2$ è il doppio di un intero, cioè è pari, e per lo stesso motivo del punto 1 anche $n$ è pari.
+3. $m$ e $n$ sono entrambi pari, quindi hanno il divisore comune 2. Ma avevamo scelto la frazione ridotta ai minimi termini, con $m$ e $n$ senza divisori comuni: contraddizione.
 
 La contraddizione mostra che l'ipotesi è falsa: $\sqrt{2} \notin \mathbb{Q}$. $\square$
 

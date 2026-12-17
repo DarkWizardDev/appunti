@@ -133,7 +133,7 @@ La monotonia è una proprietà **relativa a un insieme**: $x^2$ è strettamente 
 !!! tip "Da ricordare"
     Una funzione **strettamente monotona** è **iniettiva**. Il viceversa è falso.
 
-**Dimostrazione.** Sia $f$ strettamente crescente e siano $x_1 \neq x_2$; per esempio $x_1 < x_2$. Allora $f(x_1) < f(x_2)$, quindi $f(x_1) \neq f(x_2)$. Il caso decrescente è identico.
+**Dimostrazione.** Iniettiva vuol dire: punti diversi hanno immagini diverse. Sia $f$ strettamente crescente e siano $x_1 \neq x_2$ due punti del dominio. Due numeri diversi sono uno più piccolo dell'altro; chiamiamo $x_1$ il più piccolo, così $x_1 < x_2$ (i nomi si possono sempre scambiare). Per la stretta crescenza $f(x_1) < f(x_2)$, e in particolare $f(x_1) \neq f(x_2)$. Se $f$ è strettamente decrescente il ragionamento è lo stesso, con $f(x_1) > f(x_2)$.
 
 Il viceversa è falso: $1/x$ è iniettiva su $\mathbb{R} \setminus \{0\}$ ma non monotona. (Sugli intervalli, per le funzioni continue, il viceversa vale: si veda il capitolo sulla [continuità](11-continuita.md).)
 
