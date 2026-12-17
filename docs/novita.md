@@ -13,6 +13,11 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 17 dicembre 2026 · Definizioni anche a parole
+
+- Analisi, capitoli sulle [funzioni](analisi/06-funzioni.md#3-iniettivita-e-suriettivita) e su [composizione e inversa](analisi/07-composizione-e-inversa.md#2-funzione-inversa): accanto a ogni definizione scritta con i simboli logici c'è la stessa definizione detta a parole, con un esempio. Immagine, controimmagine, iniettività, suriettività e biiettività hanno anche una tabella riassuntiva e un disegno a frecce.
+- Analisi, capitoli [4](analisi/04-estremo-superiore.md), [9](analisi/09-successioni.md#3-le-definizioni-di-limite), [10](analisi/10-limiti-di-funzioni.md#11-per-x-che-tende-a-un-punto-finito) e [11](analisi/11-continuita.md): le definizioni con ε, δ e i quantificatori (intervallo, insieme illimitato, limite, continuità) lette un pezzo alla volta.
+
 ## 17 dicembre 2026 · Dimostrazioni più chiare
 
 - Analisi, [capitolo 5](analisi/05-valore-assoluto-e-disequazioni.md#12-disuguaglianza-triangolare): la disuguaglianza triangolare è dimostrata passo per passo, con il perché di ogni passaggio, le proprietà del valore assoluto che usa e una seconda dimostrazione con i quadrati.

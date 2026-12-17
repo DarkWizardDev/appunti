@@ -55,7 +55,21 @@ Una successione può comportarsi in quattro modi.
 
     Nei primi tre casi la successione si dice **regolare**.
 
-In parole: $a_n \to l$ se, comunque si fissi una striscia attorno a $l$ di semiampiezza $\varepsilon$, i termini **definitivamente** cadono nella striscia. Più piccolo è $\varepsilon$, più grande serve in genere $n_\varepsilon$.
+!!! note "A parole"
+    La definizione di convergenza si legge un pezzo alla volta:
+
+    | Simboli | Si legge |
+    | --- | --- |
+    | $\forall \varepsilon > 0$ | qualunque tolleranza $\varepsilon$ si fissi, anche piccolissima |
+    | $\exists n_\varepsilon$ | c'è un indice $n_\varepsilon$ (che dipende da $\varepsilon$) |
+    | $n > n_\varepsilon \Rightarrow$ | tale che, da quell'indice in poi, |
+    | $\lvert a_n - l\rvert < \varepsilon$ | i termini distano da $l$ meno di $\varepsilon$ |
+
+    Cioè: $a_n \to l$ se, comunque si fissi una striscia attorno a $l$ di semiampiezza $\varepsilon$, i termini **definitivamente** cadono nella striscia. Più piccolo è $\varepsilon$, più grande serve in genere $n_\varepsilon$: per stare più vicini a $l$ bisogna andare più avanti nella successione.
+
+    Si può pensare a una sfida. Uno sceglie la tolleranza $\varepsilon$, l'altro deve rispondere con un indice $n_\varepsilon$ oltre il quale tutti i termini rispettano la tolleranza. La successione converge a $l$ se chi risponde vince **qualunque** $\varepsilon$ gli venga proposto.
+
+    Per la divergenza a $+\infty$ la sfida è con una soglia: comunque si fissi un numero $A$, anche enorme, **da un certo indice in poi tutti i termini stanno sopra $A$**. Per $-\infty$, sotto $A$. Non basta che qualche termine superi la soglia: devono superarla tutti, da un certo punto in poi.
 
 <figure>
 <svg viewBox="0 0 440 230" width="440" role="img" aria-label="Termini della successione arcotangente di n con la striscia di ampiezza epsilon attorno a pi mezzi" style="max-width:100%;height:auto">
