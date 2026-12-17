@@ -32,7 +32,7 @@ hide:
 
     ---
 
-    Ventitré capitoli di analisi in una variabile, dalla logica alle equazioni differenziali.
+    Ventiquattro capitoli di analisi in una variabile, dalla logica alle equazioni differenziali.
 
     [:octicons-arrow-right-24: Apri analisi](analisi/index.md)
 

@@ -215,4 +215,4 @@ Verifica: $y' = \dfrac{x\,e^x - e^x + e^{-1}}{x^2}$ e $\dfrac{y}{x} = \dfrac{e^x
 ---
 
 !!! note "Vedi anche"
-    [Equazioni a variabili separabili](22-equazioni-a-variabili-separabili.md) — il confronto fra esistenza locale e globale.
+    [Equazioni a variabili separabili](22-equazioni-a-variabili-separabili.md) — il confronto fra esistenza locale e globale. · [Equazioni lineari del secondo ordine](24-equazioni-lineari-del-secondo-ordine.md) — la stessa struttura «omogenea + particolare» un ordine più su.

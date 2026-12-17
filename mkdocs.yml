@@ -149,6 +149,7 @@ nav:
       - "21. Equazioni differenziali: introduzione": analisi/21-equazioni-differenziali.md
       - "22. Equazioni a variabili separabili": analisi/22-equazioni-a-variabili-separabili.md
       - "23. Equazioni lineari del primo ordine": analisi/23-equazioni-lineari-del-primo-ordine.md
+      - "24. Equazioni lineari del secondo ordine": analisi/24-equazioni-lineari-del-secondo-ordine.md
   - Informatica:
       - informatica/index.md
       - "1. Calcolatori e programmi": informatica/01-calcolatori-e-programmi.md

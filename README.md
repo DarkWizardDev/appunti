@@ -15,7 +15,7 @@ Il modo più comodo per leggerli è il **sito**: formule ben impaginate, ricerca
 | Materia | Contenuto | Sul sito | Sorgente |
 | --- | --- | --- | --- |
 | Chimica | 31 capitoli, dalla nomenclatura alla chimica organica | [Leggi →](https://darkwizarddev.github.io/appunti/chimica/) | [Markdown](docs/chimica/) |
-| Analisi | 23 capitoli, dalla logica alle equazioni differenziali | [Leggi →](https://darkwizarddev.github.io/appunti/analisi/) | [Markdown](docs/analisi/) |
+| Analisi | 24 capitoli, dalla logica alle equazioni differenziali | [Leggi →](https://darkwizarddev.github.io/appunti/analisi/) | [Markdown](docs/analisi/) |
 | Informatica | 29 capitoli, dal codice binario ai dizionari in Python | [Leggi →](https://darkwizarddev.github.io/appunti/informatica/) | [Markdown](docs/informatica/) |
 
 ### Come navigare il sito
