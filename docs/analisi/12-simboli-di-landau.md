@@ -91,11 +91,21 @@ Per $x \to 0$ e $h, k > 0$:
 
     Per $x \to \pm\infty$ la regola 6 si rovescia: $o(x^h) + o(x^k) = o(x^{\max\{h, k\}})$.
 
-Dimostrazioni di due regole. Per la 3, se $f = o(x^h)$: $\dfrac{x^k f}{x^{h+k}} = \dfrac{f}{x^h} \to 0$. Per la 6 con $h < k$: se $f = o(x^h)$ e $g = o(x^k)$,
+Dimostrazioni di due regole. Ogni regola dice che una certa funzione è $o(x^p)$; per definizione bisogna mostrare che il suo rapporto con $x^p$ tende a 0.
 
-$$
-\frac{f + g}{x^h} = \frac{f}{x^h} + \frac{g}{x^k}\cdot x^{k - h} \to 0 + 0 \cdot 0 = 0.
-$$
+- **Regola 3.** Sia $f = o(x^h)$, cioè $\frac{f}{x^h} \to 0$. Bisogna mostrare che $x^k f = o(x^{h+k})$. Il rapporto con $x^{h+k}$ si semplifica:
+
+    $$
+    \frac{x^k f}{x^{h+k}} = \frac{x^k}{x^k}\cdot\frac{f}{x^h} = \frac{f}{x^h} \to 0.
+    $$
+
+- **Regola 6** (con $h < k$, quindi $\min\{h, k\} = h$). Siano $f = o(x^h)$ e $g = o(x^k)$. Bisogna mostrare che $f + g = o(x^h)$. Si divide per $x^h$ e, nel secondo addendo, si moltiplica e si divide per $x^k$ per far comparire il rapporto che conosciamo:
+
+    $$
+    \frac{f + g}{x^h} = \frac{f}{x^h} + \frac{g}{x^k}\cdot\frac{x^k}{x^h} = \frac{f}{x^h} + \frac{g}{x^k}\cdot x^{k - h} \to 0 + 0 \cdot 0 = 0.
+    $$
+
+    Qui $x^{k-h} \to 0$ perché $k - h > 0$ e $x \to 0$.
 
 Il senso della 6: vicino a 0, $x^2$ è molto più piccolo di $x$; quindi $o(x^2)$ è a maggior ragione $o(x)$. All'infinito succede il contrario.
 
@@ -118,7 +128,22 @@ Il senso della 6: vicino a 0, $x^2$ è molto più piccolo di $x$; quindi $o(x^2)
         \lim \frac{f_1 + f_2}{g_1 + g_2} = \lim\frac{f_1}{g_1}.
         $$
 
-**Dimostrazione della 1.** Per il quoziente, $\dfrac{f_1}{g_1} = \dfrac{f_1}{f_2}\cdot\dfrac{f_2}{g_2}\cdot\dfrac{g_2}{g_1}$, e il primo e il terzo fattore tendono a 1. Per il prodotto, $f_1 g_1 = \dfrac{f_1}{f_2}\cdot\dfrac{g_1}{g_2}\cdot f_2 g_2$, e di nuovo i primi due fattori tendono a 1.
+**Dimostrazione della 1.** Per ipotesi $\frac{f_1}{f_2} \to 1$ e $\frac{g_1}{g_2} \to 1$ (definizione di $\sim$); quindi anche i reciproci tendono a 1, in particolare $\frac{g_2}{g_1} \to 1$.
+
+- *Quoziente.* Si moltiplica e si divide per $f_2$ e per $g_2$, in modo da far comparire $\frac{f_2}{g_2}$:
+
+    $$
+    \frac{f_1}{g_1} = \frac{f_1}{f_2}\cdot\frac{f_2}{g_2}\cdot\frac{g_2}{g_1}.
+    $$
+
+    (Semplificando $f_2$ e $g_2$ si ritrova il primo membro.) Il primo e il terzo fattore tendono a 1. Se $\frac{f_2}{g_2} \to L$, per l'algebra dei limiti $\frac{f_1}{g_1} \to 1 \cdot L \cdot 1 = L$. Viceversa, se esiste il limite di $\frac{f_1}{g_1}$, lo stesso ragionamento a ruoli scambiati dà quello di $\frac{f_2}{g_2}$.
+- *Prodotto.* Allo stesso modo
+
+    $$
+    f_1 g_1 = \frac{f_1}{f_2}\cdot\frac{g_1}{g_2}\cdot f_2 g_2,
+    $$
+
+    e i primi due fattori tendono a 1, quindi $f_1 g_1$ e $f_2 g_2$ hanno lo stesso limite.
 
 **Dimostrazione della 2.** Si raccolgono $f_1$ al numeratore e $g_1$ al denominatore:
 
@@ -126,7 +151,7 @@ $$
 \frac{f_1 + f_2}{g_1 + g_2} = \frac{f_1}{g_1}\cdot\frac{1 + \frac{f_2}{f_1}}{1 + \frac{g_2}{g_1}}.
 $$
 
-Poiché $\dfrac{f_2}{f_1} \to 0$ e $\dfrac{g_2}{g_1} \to 0$, il secondo fattore tende a $1$, quindi i due limiti coincidono.
+(Per verificarlo basta moltiplicare: $f_1\left(1 + \frac{f_2}{f_1}\right) = f_1 + f_2$, e lo stesso al denominatore.) Per ipotesi $f_2 = o(f_1)$, cioè $\dfrac{f_2}{f_1} \to 0$, e $\dfrac{g_2}{g_1} \to 0$. Quindi il secondo fattore tende a $\frac{1 + 0}{1 + 0} = 1$, e per l'algebra dei limiti $\frac{f_1 + f_2}{g_1 + g_2}$ e $\frac{f_1}{g_1}$ hanno lo stesso limite.
 
 In pratica: in un **prodotto** o in un **quoziente** ogni fattore si può sostituire con un suo asintotico; in una **somma** si possono buttare via i termini trascurabili rispetto agli altri.
 

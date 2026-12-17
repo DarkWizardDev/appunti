@@ -137,14 +137,18 @@ $(a_n)$ è **crescente** se $a_{n+1} \geq a_n$ per ogni $n$, **strettamente cres
 
     Analogamente, una successione decrescente tende a $\inf\{a_n\}$ (finito o $-\infty$).
 
-**Dimostrazione (crescente e limitata).** Per la [completezza](04-estremo-superiore.md#4-la-completezza-di-r) esiste $l = \sup\{a_n\} \in \mathbb{R}$. Fissato $\varepsilon > 0$, per la caratterizzazione del sup:
+**Dimostrazione (crescente e limitata superiormente).**
 
-1. $a_n \leq l$ per ogni $n$;
-2. esiste un indice $n_\varepsilon$ con $a_{n_\varepsilon} > l - \varepsilon$.
+1. L'insieme dei valori $\{a_n\}$ non è vuoto ed è limitato superiormente. Per la [completezza](04-estremo-superiore.md#4-la-completezza-di-r) ha un estremo superiore finito: $l = \sup\{a_n\} \in \mathbb{R}$.
+2. Bisogna mostrare che $a_n \to l$, cioè che per ogni $\varepsilon > 0$ si ha definitivamente $l - \varepsilon < a_n < l + \varepsilon$. Si fissa $\varepsilon > 0$ e si usano le due proprietà che caratterizzano il sup:
+    - $l$ è un maggiorante: $a_n \leq l$ per ogni $n$, quindi a maggior ragione $a_n < l + \varepsilon$ per ogni $n$;
+    - $l$ è il **più piccolo** dei maggioranti, quindi $l - \varepsilon$ non è un maggiorante: esiste un indice $n_\varepsilon$ con $a_{n_\varepsilon} > l - \varepsilon$.
+3. Qui serve la crescenza: per ogni $n > n_\varepsilon$ si ha $a_n \geq a_{n_\varepsilon}$, quindi anche $a_n > l - \varepsilon$. Un solo termine sopra $l - \varepsilon$ trascina sopra $l - \varepsilon$ tutti quelli successivi.
+4. Mettendo insieme i punti 2 e 3, per ogni $n > n_\varepsilon$ vale $l - \varepsilon < a_n \leq l < l + \varepsilon$, cioè $|a_n - l| < \varepsilon$. Poiché $\varepsilon$ era arbitrario, $a_n \to l$.
 
-Poiché la successione è crescente, per $n > n_\varepsilon$ si ha $a_n \geq a_{n_\varepsilon} > l - \varepsilon$. Quindi $l - \varepsilon < a_n \leq l$, cioè $|a_n - l| < \varepsilon$, definitivamente.
+**Caso non limitato superiormente.** Bisogna mostrare che per ogni $A$ si ha definitivamente $a_n > A$. «Non limitata superiormente» vuol dire che nessun numero è un maggiorante: per ogni $A$ esiste un termine $a_{n_A} > A$. Per la crescenza, per ogni $n > n_A$ si ha $a_n \geq a_{n_A} > A$. Quindi $a_n \to +\infty$.
 
-**Caso non limitato.** Per ogni $A$ esiste un termine $a_{n_A} > A$; per la crescenza $a_n \geq a_{n_A} > A$ per ogni $n > n_A$.
+Il caso decrescente è lo stesso, con l'estremo inferiore al posto del superiore e le disuguaglianze rovesciate.
 
 ### 4.1 Il numero di Nepero
 
@@ -161,7 +165,22 @@ e = \lim_{n\to\infty}\left(1 + \frac{1}{n}\right)^n \approx 2{,}71828.
 $$
 
 !!! info "Approfondimento"
-    La crescenza e la limitazione si dimostrano sviluppando con il binomio di Newton: $a_n = \sum_{k=0}^{n} \binom{n}{k}\frac{1}{n^k}$, e ogni addendo $\binom{n}{k}\frac{1}{n^k} = \frac{1}{k!}\left(1 - \frac{1}{n}\right)\cdots\left(1 - \frac{k-1}{n}\right)$ cresce con $n$ ed è al più $\frac{1}{k!} \leq \frac{1}{2^{k-1}}$. Sommando, $a_n \leq 1 + \left(1 + \frac{1}{2} + \frac{1}{4} + \dots\right) = 3$, con disuguaglianza stretta perché per $n \geq 2$ alcuni fattori $\left(1 - \frac{j}{n}\right)$ sono minori di 1.
+    La crescenza e la limitazione si dimostrano sviluppando con il binomio di Newton.
+
+    1. Per il binomio, $a_n = \displaystyle\sum_{k=0}^{n} \binom{n}{k}\frac{1}{n^k}$. Scrivendo $\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{k!}$ e dividendo ciascuno dei $k$ fattori del numeratore per uno degli $n$ del denominatore:
+
+        $$
+        \binom{n}{k}\frac{1}{n^k} = \frac{1}{k!}\cdot\frac{n}{n}\cdot\frac{n-1}{n}\cdots\frac{n-k+1}{n} = \frac{1}{k!}\left(1 - \frac{1}{n}\right)\left(1 - \frac{2}{n}\right)\cdots\left(1 - \frac{k-1}{n}\right).
+        $$
+
+    2. **Crescenza.** Passando da $n$ a $n + 1$, ogni fattore $\left(1 - \frac{j}{n}\right)$ diventa $\left(1 - \frac{j}{n+1}\right)$, che è più grande: ogni addendo cresce. In più $a_{n+1}$ ha un addendo positivo in più ($k = n + 1$). Quindi $a_{n+1} > a_n$.
+    3. **Limitazione.** Ogni fattore $\left(1 - \frac{j}{n}\right)$ è al più 1, quindi l'addendo $k$-esimo è al più $\frac{1}{k!}$. Inoltre $k! = 1 \cdot 2 \cdot 3 \cdots k \geq 1 \cdot 2 \cdot 2 \cdots 2 = 2^{k-1}$, cioè $\frac{1}{k!} \leq \frac{1}{2^{k-1}}$. Sommando (l'addendo $k = 0$ vale 1):
+
+        $$
+        a_n \leq 1 + \left(1 + \frac{1}{2} + \frac{1}{4} + \dots + \frac{1}{2^{n-1}}\right) < 1 + 2 = 3,
+        $$
+
+        perché la somma fra parentesi è $2 - \frac{1}{2^{n-1}} < 2$.
 
 ---
 
@@ -175,11 +194,17 @@ L'idea: se $a_n$ tendesse a $l_1 \neq l_2$, prendendo $\varepsilon = \tfrac{|l_1
 !!! tip "Teorema (limitatezza)"
     Una successione convergente è limitata.
 
-**Dimostrazione.** Sia $a_n \to l$. Con $\varepsilon = 1$ esiste $n_1$ tale che $l - 1 < a_n < l + 1$ per $n > n_1$. I termini restanti $a_0, \dots, a_{n_1}$ sono in numero finito. Quindi
+**Dimostrazione.** Sia $a_n \to l$. L'idea è dividere i termini in due gruppi: da un certo punto in poi stanno vicino a $l$; prima di quel punto sono in numero finito.
 
-$$
-m = \min\{a_0, \dots, a_{n_1}, l - 1\} \leq a_n \leq \max\{a_0, \dots, a_{n_1}, l + 1\} = M \quad \text{per ogni } n.
-$$
+1. Nella definizione di limite si sceglie $\varepsilon = 1$: esiste $n_1$ tale che $l - 1 < a_n < l + 1$ per ogni $n > n_1$. I termini di questo gruppo stanno fra $l - 1$ e $l + 1$.
+2. Restano i termini $a_0, a_1, \dots, a_{n_1}$. Sono in numero finito, quindi fra loro ce n'è uno più piccolo e uno più grande.
+3. Come minorante si prende il più piccolo fra questi termini e $l - 1$; come maggiorante il più grande fra questi termini e $l + 1$:
+
+    $$
+    m = \min\{a_0, \dots, a_{n_1}, l - 1\}, \qquad M = \max\{a_0, \dots, a_{n_1}, l + 1\}.
+    $$
+
+    Ogni termine appartiene a uno dei due gruppi, e in entrambi i casi è compreso fra $m$ e $M$. Quindi $m \leq a_n \leq M$ per ogni $n$.
 
 !!! warning "Attenzione"
     Il viceversa è falso: $(-1)^n$ è limitata ma non converge.
@@ -193,12 +218,27 @@ $$
 !!! tip "Teorema dei carabinieri"
     Se $a_n \leq b_n \leq c_n$ definitivamente e $a_n \to l$, $c_n \to l$, allora anche $b_n \to l$.
 
-**Dimostrazione.** Fissato $\varepsilon$, definitivamente $l - \varepsilon < a_n$ e $c_n < l + \varepsilon$. Quindi definitivamente $l - \varepsilon < a_n \leq b_n \leq c_n < l + \varepsilon$.
+**Dimostrazione.** Fissato $\varepsilon > 0$, bisogna mostrare che definitivamente $l - \varepsilon < b_n < l + \varepsilon$.
+
+1. Poiché $a_n \to l$, esiste $n_1$ tale che $l - \varepsilon < a_n$ per ogni $n > n_1$.
+2. Poiché $c_n \to l$, esiste $n_2$ tale che $c_n < l + \varepsilon$ per ogni $n > n_2$.
+3. Per ipotesi esiste $n_3$ tale che $a_n \leq b_n \leq c_n$ per ogni $n > n_3$.
+4. Per $n > \max\{n_1, n_2, n_3\}$ valgono tutte e tre le cose insieme, e si possono concatenare:
+
+    $$
+    l - \varepsilon < a_n \leq b_n \leq c_n < l + \varepsilon.
+    $$
+
+    Quindi $|b_n - l| < \varepsilon$ definitivamente. Poiché $\varepsilon$ era arbitrario, $b_n \to l$.
 
 !!! tip "Corollario"
     Il prodotto di una successione **infinitesima** (che tende a 0) per una successione **limitata** è infinitesimo.
 
-Infatti se $|b_n| \leq K$ e $a_n \to 0$, si ha $-K|a_n| \leq a_n b_n \leq K|a_n|$ e si applicano i carabinieri.
+**Dimostrazione.** Sia $|b_n| \leq K$ per ogni $n$ e $a_n \to 0$.
+
+1. $|a_n b_n| = |a_n|\,|b_n| \leq K|a_n|$. Per la proprietà 4 del [valore assoluto](05-valore-assoluto-e-disequazioni.md#11-proprieta) questo vuol dire $-K|a_n| \leq a_n b_n \leq K|a_n|$.
+2. Le due successioni esterne tendono a 0: $|a_n| \to 0$ (la distanza di $|a_n|$ da 0 è la stessa di $a_n$), quindi $\pm K|a_n| \to 0$.
+3. Per i carabinieri anche la successione in mezzo tende a 0: $a_n b_n \to 0$.
 
 **Esempio.** $\dfrac{\sin n \cos n}{n^2 + 1} \to 0$: il numeratore è $\tfrac{1}{2}\sin 2n \in [-\tfrac{1}{2}, \tfrac{1}{2}]$, limitato, e $\tfrac{1}{n^2 + 1} \to 0$.
 
@@ -243,6 +283,20 @@ Esempi: $\left(\tfrac{2}{5}\right)^n \to 0$, $\ 3^n \to +\infty$, $\ (-2)^n$ osc
 
 L'idea: se il rapporto fra termini consecutivi è definitivamente minore di un numero $q < 1$, la successione decresce almeno come la geometrica $q^n$.
 
+**Dimostrazione (caso $l < 1$).**
+
+1. Il rapporto $\frac{a_{n+1}}{a_n}$ è positivo, quindi $l \geq 0$. Si sceglie un numero $q$ strettamente fra $l$ e 1, per esempio $q = \frac{l + 1}{2}$. Così $0 < q < 1$.
+2. Nella definizione di limite si prende $\varepsilon = q - l > 0$: esiste $N$ tale che $\frac{a_{n+1}}{a_n} < l + \varepsilon = q$ per ogni $n \geq N$. Moltiplicando per $a_n > 0$: $a_{n+1} < q\,a_n$.
+3. Si applica la disuguaglianza un passo alla volta a partire da $N$:
+
+    $$
+    a_{N+1} < q\,a_N, \qquad a_{N+2} < q\,a_{N+1} < q^2 a_N, \qquad \dots, \qquad a_{N+k} < q^k a_N.
+    $$
+
+4. Quindi $0 < a_{N+k} < a_N\,q^k$. Poiché $0 < q < 1$, si ha $q^k \to 0$, e per i carabinieri $a_n \to 0$.
+
+**Caso $l > 1$.** Si sceglie $q$ con $1 < q < l$ (se $l = +\infty$ va bene qualunque $q > 1$). Come sopra, definitivamente $a_{n+1} > q\,a_n$, quindi $a_{N+k} > a_N\,q^k \to +\infty$, e per confronto $a_n \to +\infty$.
+
 !!! warning "Attenzione"
     Per $l = 1$ può succedere di tutto: $\tfrac{1}{n} \to 0$, $\ n \to +\infty$, $\ 5 \to 5$, e in tutti e tre i casi il rapporto tende a 1.
 
@@ -259,10 +313,22 @@ Le successioni che divergono a $+\infty$ non lo fanno tutte alla stessa velocit�
     \ln(\ln n) \ll \ln n \ll n^\alpha \ll q^n \ll n! \ll n^n.
     $$
 
-Dimostrazioni di due passaggi con il criterio del rapporto:
+Dimostrazioni di due passaggi con il criterio del rapporto. In entrambi i casi si chiama $a_n$ il quoziente da studiare e si calcola $\frac{a_{n+1}}{a_n}$:
 
-- $\dfrac{n^\alpha}{q^n} \to 0$: il rapporto fra termini consecutivi è $\left(\dfrac{n+1}{n}\right)^\alpha \cdot \dfrac{1}{q} \to \dfrac{1}{q} < 1$.
-- $\dfrac{n!}{n^n} \to 0$: il rapporto è $\dfrac{(n+1)!}{(n+1)^{n+1}} \cdot \dfrac{n^n}{n!} = \dfrac{(n+1)\, n^n}{(n+1)^{n+1}} = \left(\dfrac{n}{n+1}\right)^n = \dfrac{1}{\left(1 + \frac{1}{n}\right)^n} \to \dfrac{1}{e} < 1$.
+- $a_n = \dfrac{n^\alpha}{q^n}$. Dividere per $a_n$ vuol dire moltiplicare per il reciproco:
+
+    $$
+    \frac{a_{n+1}}{a_n} = \frac{(n+1)^\alpha}{q^{n+1}}\cdot\frac{q^n}{n^\alpha} = \left(\frac{n+1}{n}\right)^\alpha \cdot \frac{1}{q} \to 1 \cdot \frac{1}{q} = \frac{1}{q} < 1,
+    $$
+
+    perché $\frac{n+1}{n} = 1 + \frac{1}{n} \to 1$ e $q > 1$. Per il criterio, $a_n \to 0$.
+- $a_n = \dfrac{n!}{n^n}$. Usando $(n+1)! = (n+1)\,n!$:
+
+    $$
+    \frac{a_{n+1}}{a_n} = \frac{(n+1)!}{(n+1)^{n+1}} \cdot \frac{n^n}{n!} = \frac{(n+1)\, n^n}{(n+1)^{n+1}} = \frac{n^n}{(n+1)^n} = \left(\frac{n}{n+1}\right)^n = \frac{1}{\left(1 + \frac{1}{n}\right)^n} \to \frac{1}{e} < 1.
+    $$
+
+    Per il criterio, $a_n \to 0$.
 
 ### Esempio svolto
 

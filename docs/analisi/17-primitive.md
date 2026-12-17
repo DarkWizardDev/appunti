@@ -56,7 +56,10 @@ Esempi:
     1. per ogni costante $c$, anche $F + c$ è una primitiva di $f$ su $I$;
     2. ogni primitiva di $f$ su $I$ è di questa forma: se $G$ è un'altra primitiva, esiste $c$ con $G(x) = F(x) + c$ per ogni $x \in I$.
 
-**Dimostrazione.** 1) $(F + c)' = F' = f$. 2) $H = G - F$ è derivabile su $I$ con $H' = f - f = 0$. Su un intervallo una funzione con derivata nulla è [costante](14-teoremi-del-calcolo-differenziale.md#5-conseguenze-derivata-e-monotonia).
+**Dimostrazione.**
+
+1. La derivata di una costante è 0, quindi $(F + c)' = F' + 0 = f$: anche $F + c$ è una primitiva.
+2. Sia $G$ un'altra primitiva. Si considera la differenza $H = G - F$: è derivabile su $I$, con $H' = G' - F' = f - f = 0$. Su un **intervallo** una funzione con derivata nulla è [costante](14-teoremi-del-calcolo-differenziale.md#5-conseguenze-derivata-e-monotonia): $H(x) = c$ per ogni $x \in I$. Cioè $G(x) - F(x) = c$, ossia $G(x) = F(x) + c$.
 
 **Esempio.** $\arctan x$ e $-\operatorname{arccot} x$ sono entrambe primitive di $\dfrac{1}{1 + x^2}$ su $\mathbb{R}$. Infatti differiscono per una costante: $\arctan x - (-\operatorname{arccot} x) = \dfrac{\pi}{2}$.
 
@@ -136,7 +139,16 @@ $$
     \int f'(x)\,g(x)\,dx = f(x)\,g(x) - \int f(x)\,g'(x)\,dx.
     $$
 
-**Dimostrazione.** Dalla regola del prodotto $(fg)' = f'g + fg'$, cioè $f'g = (fg)' - fg'$. Prendendo le primitive di entrambi i membri: una primitiva di $(fg)'$ è $fg$, e resta $-\int fg'\,dx$.
+**Dimostrazione.**
+
+1. Dalla regola di derivazione del prodotto, $(fg)' = f'g + fg'$. Portando $fg'$ a sinistra:
+
+    $$
+    f'g = (fg)' - fg'.
+    $$
+
+2. Due funzioni uguali hanno le stesse primitive, e una primitiva di una differenza è la differenza delle primitive. Si prendono quindi le primitive di entrambi i membri.
+3. A sinistra si ottiene $\int f'g\,dx$. A destra, una primitiva di $(fg)'$ è $fg$ stessa (per definizione di primitiva), e resta $-\int fg'\,dx$. Le funzioni sono $C^1$, quindi tutte quelle coinvolte sono continue e hanno primitive. Si ottiene la formula.
 
 Nella notazione classica, con $u = g(x)$ e $dv = f'(x)\,dx$: $\ \int u\,dv = uv - \int v\,du$. Il fattore $u$ si chiama **fattore finito** (quello che si deriva), $dv$ **fattore differenziale** (quello che si integra). La scelta va fatta in modo che $\int v\,du$ sia più semplice di quello di partenza.
 

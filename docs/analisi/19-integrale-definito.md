@@ -202,13 +202,22 @@ La variabile di integrazione è «muta»: $\int_a^b f(x)\,dx = \int_a^b f(t)\,dt
 
 Il numero $\frac{1}{b - a}\int_a^b f$ si chiama **media integrale** di $f$ su $[a, b]$.
 
-**Dimostrazione.** Con la partizione banale $P = \{a, b\}$: $s(P) = m(b - a)$ e $S(P) = M(b - a)$. Poiché l'integrale sta fra ogni somma inferiore e ogni somma superiore,
+**Dimostrazione.**
 
-$$
-m(b - a) \leq \int_a^b f(x)\,dx \leq M(b - a),
-$$
+1. **Una somma inferiore e una superiore.** Si usa la partizione più semplice, $P = \{a, b\}$, con un solo intervallo. Su di esso l'inf di $f$ è $m$ e il sup è $M$, quindi
 
-e si divide per $b - a$. Se $f$ è continua, per Weierstrass $m$ e $M$ sono il minimo e il massimo, e per il [teorema dei valori intermedi](11-continuita.md#5-il-teorema-dei-valori-intermedi) $f$ assume ogni valore fra $m$ e $M$, in particolare la media.
+    $$
+    s(P) = m(b - a), \qquad S(P) = M(b - a).
+    $$
+
+2. **L'integrale sta in mezzo.** L'integrale è compreso fra ogni somma inferiore e ogni somma superiore, in particolare fra queste due:
+
+    $$
+    m(b - a) \leq \int_a^b f(x)\,dx \leq M(b - a).
+    $$
+
+    Dividendo per $b - a > 0$ si ottiene la prima tesi.
+3. **Caso continuo.** Sia $\mu = \frac{1}{b - a}\int_a^b f(x)\,dx$ la media, che per il punto 2 sta in $[m, M]$. Se $f$ è continua, per Weierstrass $m$ e $M$ sono il minimo e il massimo di $f$, e per il [teorema dei valori intermedi](11-continuita.md#5-il-teorema-dei-valori-intermedi) $f$ assume ogni valore fra $m$ e $M$. In particolare esiste $c \in [a, b]$ con $f(c) = \mu$; moltiplicando per $b - a$ si ha $\int_a^b f(x)\,dx = (b - a)\,f(c)$.
 
 Geometricamente, per $f \geq 0$: il rettangolo di base $[a, b]$ e altezza $f(c)$ ha la stessa area della regione sotto il grafico; le parti del sottografico che sporgono sopra il rettangolo compensano esattamente i vuoti sotto.
 
@@ -238,13 +247,21 @@ Per $f \geq 0$ e $x > x_0$, $F(x)$ è l'area sotto il grafico fra $x_0$ e $x$, c
 
     In altre parole, $F$ è una **primitiva** di $f$ su $I$.
 
-**Dimostrazione.** Fissato $x \in I$ e $h \neq 0$, per l'additività
+**Dimostrazione.** Fissato $x \in I$, bisogna mostrare che il rapporto incrementale $\frac{F(x + h) - F(x)}{h}$ tende a $f(x)$ per $h \to 0$ (con $h \neq 0$ e $x + h \in I$).
 
-$$
-\frac{F(x + h) - F(x)}{h} = \frac{1}{h}\left(\int_{x_0}^{x + h}f(t)\,dt - \int_{x_0}^{x}f(t)\,dt\right) = \frac{1}{h}\int_x^{x + h}f(t)\,dt.
-$$
+1. **Il numeratore è un integrale solo.** Per l'additività, $\int_{x_0}^{x + h} = \int_{x_0}^{x} + \int_{x}^{x + h}$ (con le convenzioni sugli estremi vale in qualunque ordine). Quindi
 
-Per il teorema della media ($f$ è continua) esiste $c_h$ compreso fra $x$ e $x + h$ con $\frac{1}{h}\int_x^{x+h}f(t)\,dt = f(c_h)$. Per $h \to 0$, $c_h \to x$ e, per la continuità di $f$, $f(c_h) \to f(x)$. Quindi il rapporto incrementale tende a $f(x)$.
+    $$
+    \frac{F(x + h) - F(x)}{h} = \frac{1}{h}\left(\int_{x_0}^{x + h}f(t)\,dt - \int_{x_0}^{x}f(t)\,dt\right) = \frac{1}{h}\int_x^{x + h}f(t)\,dt.
+    $$
+
+2. **Media integrale.** L'ultimo termine è la media di $f$ sull'intervallo di estremi $x$ e $x + h$. Per $h > 0$ è proprio la media su $[x, x + h]$, di lunghezza $h$. Per $h < 0$ l'intervallo è $[x + h, x]$, di lunghezza $-h$, e $\frac{1}{h}\int_x^{x+h} f = \frac{1}{-h}\int_{x+h}^{x} f$ (si cambia segno due volte): è di nuovo la media. Poiché $f$ è continua, per il teorema della media esiste $c_h$ nell'intervallo di estremi $x$ e $x + h$ con
+
+    $$
+    \frac{1}{h}\int_x^{x + h}f(t)\,dt = f(c_h).
+    $$
+
+3. **Limite.** $c_h$ sta fra $x$ e $x + h$, quindi $|c_h - x| \leq |h|$: per $h \to 0$ si ha $c_h \to x$. Per la continuità di $f$ in $x$, $f(c_h) \to f(x)$. Quindi il rapporto incrementale tende a $f(x)$, cioè $F'(x) = f(x)$.
 
 Conseguenze:
 

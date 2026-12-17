@@ -142,6 +142,14 @@ $$
 
 L'idea della dimostrazione è la stessa del teorema sulle [successioni monotone](09-successioni.md#4-successioni-monotone): l'insieme dei valori a sinistra di $x_0$ è limitato da $f(x_0)$ e il suo sup è il limite sinistro.
 
+**Dimostrazione (limite sinistro).** Sia $f$ crescente in $(x_0 - r, x_0 + r)$.
+
+1. Per ogni $x$ con $x_0 - r < x < x_0$ si ha $f(x) \leq f(x_0)$. Quindi l'insieme dei valori $\{f(x) : x_0 - r < x < x_0\}$ è limitato superiormente da $f(x_0)$, e per la completezza ha un sup finito $l^-$. Poiché $l^-$ è il più piccolo dei maggioranti e $f(x_0)$ è un maggiorante, $l^- \leq f(x_0)$.
+2. Fissato $\varepsilon > 0$, il numero $l^- - \varepsilon$ non è un maggiorante: esiste $x_1 < x_0$ (nell'intorno) con $f(x_1) > l^- - \varepsilon$.
+3. Per la crescenza, per ogni $x \in (x_1, x_0)$ si ha $f(x) \geq f(x_1) > l^- - \varepsilon$; e $f(x) \leq l^-$ perché $l^-$ è un maggiorante. Quindi $|f(x) - l^-| < \varepsilon$ per $x_0 - \delta < x < x_0$, con $\delta = x_0 - x_1$. Questo è $\lim_{x \to x_0^-} f(x) = l^-$.
+
+Il limite destro si tratta allo stesso modo con l'inf dei valori a destra di $x_0$, che è $\geq f(x_0)$. Avendo limiti laterali finiti, in $x_0$ la funzione o è continua o ha un salto: niente discontinuità di seconda specie.
+
 ---
 
 ## 3. Il teorema degli zeri
@@ -180,10 +188,12 @@ L'idea della dimostrazione è la stessa del teorema sulle [successioni monotone]
 
 1. Si considera il punto medio $m = \tfrac{a_0 + b_0}{2}$. Se $f(m) = 0$ abbiamo finito. Se $f(m) < 0$ si prende $[a_1, b_1] = [m, b_0]$, se $f(m) > 0$ si prende $[a_1, b_1] = [a_0, m]$. In ogni caso $f(a_1) < 0 < f(b_1)$.
 2. Ripetendo si costruiscono intervalli $[a_n, b_n]$ uno dentro l'altro, con $f(a_n) < 0 < f(b_n)$ e lunghezza $b_n - a_n = \dfrac{b - a}{2^n} \to 0$.
-3. $(a_n)$ è crescente e limitata da $b$, $(b_n)$ è decrescente e limitata da $a$: per il teorema sulle successioni monotone convergono. Poiché la loro differenza tende a 0, hanno lo stesso limite $c \in [a, b]$.
-4. Per la continuità, $f(a_n) \to f(c)$ e $f(b_n) \to f(c)$. Per la permanenza del segno (nella forma del confronto), da $f(a_n) < 0$ segue $f(c) \leq 0$ e da $f(b_n) > 0$ segue $f(c) \geq 0$. Quindi $f(c) = 0$.
+3. Gli estremi sinistri $a_n$ possono solo spostarsi a destra, quelli destri $b_n$ solo a sinistra: $(a_n)$ è crescente e limitata superiormente da $b$, $(b_n)$ è decrescente e limitata inferiormente da $a$. Per il teorema sulle [successioni monotone](09-successioni.md#4-successioni-monotone) convergono: $a_n \to \alpha$ e $b_n \to \beta$. Per l'algebra dei limiti $\beta - \alpha = \lim (b_n - a_n) = 0$, quindi $\alpha = \beta$; chiamiamo $c$ questo limite comune. Poiché $a \leq a_n \leq b$ per ogni $n$, anche $c \in [a, b]$.
+4. $f$ è continua in $c$ e $a_n \to c$, quindi $f(a_n) \to f(c)$ (collegamento fra limiti di funzioni e successioni). Ogni $f(a_n)$ è negativo, e una successione di numeri negativi non può avere limite positivo (permanenza del segno nella forma contronominale): $f(c) \leq 0$.
+5. Allo stesso modo $b_n \to c$, quindi $f(b_n) \to f(c)$; ogni $f(b_n)$ è positivo, quindi $f(c) \geq 0$.
+6. Da $f(c) \leq 0$ e $f(c) \geq 0$ segue $f(c) = 0$. Infine $c$ non è un estremo, perché $f(a) < 0$ e $f(b) > 0$: quindi $c \in (a, b)$.
 
-Se $f$ è strettamente monotona è iniettiva, quindi non può annullarsi due volte.
+**Unicità.** Se $f$ è strettamente monotona è [iniettiva](06-funzioni.md#41-monotonia-e-iniettivita): punti diversi hanno immagini diverse, quindi non possono esserci due punti in cui $f$ vale 0.
 
 !!! info "Approfondimento"
     La dimostrazione è anche un algoritmo: il metodo di bisezione. A ogni passo l'intervallo che contiene lo zero si dimezza, quindi dopo 10 passi la sua lunghezza è circa un millesimo di quella iniziale.
@@ -221,7 +231,14 @@ Ogni ipotesi è necessaria:
 !!! tip "Corollario"
     Se $f$ è continua su $(a, b)$ (anche con $a = -\infty$ o $b = +\infty$) e tende a $+\infty$ a entrambi gli estremi, allora $f$ ha minimo assoluto.
 
-L'idea: si sceglie un valore $f(x_1)$; vicino agli estremi la funzione supera $f(x_1)$, quindi il minimo va cercato in un intervallo chiuso e limitato $[\alpha, \beta]$ interno, dove si applica Weierstrass. Esempio: $x^2 + \dfrac{1}{x^2}$ su $(0, +\infty)$ ha minimo (vale 2, in $x = 1$).
+**Dimostrazione.** L'idea: vicino agli estremi la funzione è grande, quindi il minimo va cercato in un intervallo chiuso e limitato interno, dove si può usare Weierstrass.
+
+1. Si fissa un punto qualsiasi $x_1 \in (a, b)$.
+2. Poiché $f \to +\infty$ per $x \to a^+$, esiste $\alpha \in (a, x_1)$ tale che $f(x) > f(x_1)$ per ogni $x \in (a, \alpha)$. Allo stesso modo, poiché $f \to +\infty$ per $x \to b^-$, esiste $\beta \in (x_1, b)$ tale che $f(x) > f(x_1)$ per ogni $x \in (\beta, b)$.
+3. Su $[\alpha, \beta]$, chiuso e limitato, $f$ è continua: per Weierstrass ha un punto di minimo $x_m$. Poiché $x_1 \in [\alpha, \beta]$, si ha $f(x_m) \leq f(x_1)$.
+4. Fuori da $[\alpha, \beta]$ vale $f(x) > f(x_1) \geq f(x_m)$. Dentro vale $f(x) \geq f(x_m)$ per il punto 3. Quindi $f(x) \geq f(x_m)$ per ogni $x \in (a, b)$: $x_m$ è un punto di minimo assoluto.
+
+Esempio: $x^2 + \dfrac{1}{x^2}$ su $(0, +\infty)$ ha minimo (vale 2, in $x = 1$).
 
 ---
 
@@ -234,7 +251,12 @@ L'idea: si sceglie un valore $f(x_1)$; vicino agli estremi la funzione supera $f
     f([a, b]) = [m, M].
     $$
 
-**Dimostrazione.** Per Weierstrass esistono $x_1, x_2$ con $f(x_1) = m$ e $f(x_2) = M$. Dato $\lambda \in (m, M)$, la funzione $g(x) = f(x) - \lambda$ è continua sull'intervallo di estremi $x_1$ e $x_2$, con $g(x_1) < 0 < g(x_2)$. Per il teorema degli zeri esiste $c$ con $g(c) = 0$, cioè $f(c) = \lambda$.
+**Dimostrazione.** Bisogna mostrare due inclusioni: i valori di $f$ stanno in $[m, M]$, e ogni numero di $[m, M]$ è un valore di $f$.
+
+1. Per Weierstrass esistono $x_1, x_2 \in [a, b]$ con $f(x_1) = m$ (minimo) e $f(x_2) = M$ (massimo). Per definizione di minimo e massimo, $m \leq f(x) \leq M$ per ogni $x$: quindi $f([a, b]) \subseteq [m, M]$.
+2. Viceversa sia $\lambda \in [m, M]$. Se $\lambda = m$ o $\lambda = M$ è assunto in $x_1$ o in $x_2$. Resta il caso $m < \lambda < M$.
+3. Si sposta il problema su uno zero: la funzione $g(x) = f(x) - \lambda$ si annulla esattamente dove $f$ vale $\lambda$. È continua, e agli estremi dell'intervallo di estremi $x_1$ e $x_2$ (in qualunque ordine siano) vale $g(x_1) = m - \lambda < 0$ e $g(x_2) = M - \lambda > 0$.
+4. Per il teorema degli zeri esiste $c$ fra $x_1$ e $x_2$ con $g(c) = 0$, cioè $f(c) = \lambda$. Quindi $[m, M] \subseteq f([a, b])$.
 
 Più in generale:
 

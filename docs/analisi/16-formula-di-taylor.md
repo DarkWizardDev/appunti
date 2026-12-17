@@ -38,21 +38,34 @@ Ogni ipotesi in più migliora l'errore di un ordine. Se $f$ è derivabile due vo
     f(x) = T_{n, x_0}(x) + o\big((x - x_0)^n\big) \qquad (x \to x_0).
     $$
 
-**Dimostrazione.** Sia $R(x) = f(x) - T_{n, x_0}(x)$. Poiché $T_{n, x_0}$ ha in $x_0$ lo stesso valore e le stesse prime $n$ derivate di $f$,
+**Dimostrazione.**
 
-$$
-R(x_0) = R'(x_0) = \dots = R^{(n)}(x_0) = 0.
-$$
+1. **Il resto.** Sia $R(x) = f(x) - T_{n, x_0}(x)$, la differenza fra la funzione e il polinomio. Bisogna mostrare che $R(x) = o\big((x - x_0)^n\big)$, cioè che
 
-Dire che $f$ è derivabile $n$ volte in $x_0$ significa che $f^{(n-1)}$ esiste in un intorno di $x_0$; quindi anche $R, R', \dots, R^{(n-1)}$ esistono e sono continue in un intorno di $x_0$. Bisogna mostrare che $\dfrac{R(x)}{(x - x_0)^n} \to 0$.
+    $$
+    \lim_{x \to x_0}\frac{R(x)}{(x - x_0)^n} = 0.
+    $$
 
-È una forma $\tfrac{0}{0}$. Derivando $n - 1$ volte numeratore e denominatore (ogni volta si ottiene ancora $\tfrac{0}{0}$) si arriva a
+2. **Derivate del resto in $x_0$.** $T_{n, x_0}$ ha in $x_0$ lo stesso valore e le stesse prime $n$ derivate di $f$, quindi la differenza ha valore e derivate nulle:
 
-$$
-\frac{R^{(n-1)}(x)}{n!\,(x - x_0)} = \frac{1}{n!}\cdot\frac{R^{(n-1)}(x) - R^{(n-1)}(x_0)}{x - x_0} \to \frac{R^{(n)}(x_0)}{n!} = 0,
-$$
+    $$
+    R(x_0) = R'(x_0) = \dots = R^{(n)}(x_0) = 0.
+    $$
 
-per la definizione di derivata. Poiché quest'ultimo limite esiste, la [regola di de l'Hôpital](14-teoremi-del-calcolo-differenziale.md#6-la-regola-di-de-lhopital), applicata a ritroso $n - 1$ volte, garantisce che esistano e valgano $0$ anche i limiti precedenti, fino a $\dfrac{R(x)}{(x - x_0)^n} \to 0$.
+    Inoltre, dire che $f$ è derivabile $n$ volte in $x_0$ significa che $f^{(n-1)}$ esiste in un intorno di $x_0$; quindi anche $R, R', \dots, R^{(n-1)}$ esistono in un intorno di $x_0$, e (essendo derivabili) sono continue.
+3. **Catena di forme $\tfrac{0}{0}$.** Il limite del punto 1 è una forma $\tfrac{0}{0}$, perché $R(x_0) = 0$. Derivando numeratore e denominatore si ottiene $\dfrac{R'(x)}{n(x - x_0)^{n-1}}$, ancora $\tfrac{0}{0}$ perché $R'(x_0) = 0$. Continuando, dopo $n - 1$ derivazioni:
+
+    $$
+    \frac{R(x)}{(x - x_0)^n} \ \leadsto\ \frac{R'(x)}{n(x - x_0)^{n-1}} \ \leadsto\ \frac{R''(x)}{n(n-1)(x - x_0)^{n-2}} \ \leadsto\ \cdots \ \leadsto\ \frac{R^{(n-1)}(x)}{n!\,(x - x_0)}.
+    $$
+
+4. **L'ultimo limite.** Non si deriva ancora (non sappiamo se $R^{(n)}$ esiste vicino a $x_0$): si usa invece $R^{(n-1)}(x_0) = 0$ e la definizione di derivata:
+
+    $$
+    \frac{R^{(n-1)}(x)}{n!\,(x - x_0)} = \frac{1}{n!}\cdot\frac{R^{(n-1)}(x) - R^{(n-1)}(x_0)}{x - x_0} \to \frac{R^{(n)}(x_0)}{n!} = 0.
+    $$
+
+5. **Si torna indietro.** La [regola di de l'Hôpital](14-teoremi-del-calcolo-differenziale.md#6-la-regola-di-de-lhopital) dice: se il limite del rapporto delle derivate esiste, esiste anche quello del rapporto delle funzioni ed è uguale. L'ultimo limite della catena esiste e vale 0, quindi vale 0 anche il penultimo, e così via a ritroso fino al primo: $\dfrac{R(x)}{(x - x_0)^n} \to 0$.
 
 Per $n = 2$ la dimostrazione spiega da dove viene il coefficiente $\tfrac{f''(x_0)}{2}$: cercando $a$ con $f(x) - f(x_0) - f'(x_0)(x - x_0) - a(x - x_0)^2 = o\big((x - x_0)^2\big)$, de l'Hôpital dà
 
@@ -197,7 +210,12 @@ $$
 f(x) - f(x_0) = \frac{f^{(m)}(x_0)}{m!}(x - x_0)^m + o\big((x - x_0)^m\big) = (x - x_0)^m\left[\frac{f^{(m)}(x_0)}{m!} + o(1)\right].
 $$
 
-Per la permanenza del segno la parentesi quadra ha, vicino a $x_0$, il segno di $f^{(m)}(x_0)$. Se $m$ è pari, $(x - x_0)^m > 0$ da entrambi i lati: $f(x) - f(x_0)$ ha segno costante, cioè $x_0$ è un estremo. Se $m$ è dispari, $(x - x_0)^m$ cambia segno in $x_0$: $f$ sta sopra la tangente orizzontale da un lato e sotto dall'altro, cioè c'è un flesso.
+Nel secondo passaggio si è raccolto $(x - x_0)^m$: un $o\big((x - x_0)^m\big)$ diviso per $(x - x_0)^m$ è un $o(1)$, cioè una quantità che tende a 0.
+
+1. **Segno della parentesi.** La parentesi quadra tende a $\frac{f^{(m)}(x_0)}{m!} \neq 0$. Per la permanenza del segno, vicino a $x_0$ ha lo stesso segno di $f^{(m)}(x_0)$.
+2. **Segno di $(x - x_0)^m$.** Dipende dalla parità di $m$.
+    - **$m$ pari.** $(x - x_0)^m > 0$ sia a destra sia a sinistra di $x_0$. Quindi $f(x) - f(x_0)$ ha, da entrambi i lati, il segno di $f^{(m)}(x_0)$. Se $f^{(m)}(x_0) > 0$, vicino a $x_0$ si ha $f(x) > f(x_0)$: minimo relativo. Se $f^{(m)}(x_0) < 0$, $f(x) < f(x_0)$: massimo relativo.
+    - **$m$ dispari.** $(x - x_0)^m$ è negativo a sinistra di $x_0$ e positivo a destra. Quindi $f(x) - f(x_0)$ cambia segno attraversando $x_0$. Poiché $f'(x_0) = 0$, la tangente in $x_0$ è la retta orizzontale $y = f(x_0)$, e $f$ sta sotto di essa da un lato e sopra dall'altro: è un flesso a tangente orizzontale. Se $f^{(m)}(x_0) > 0$, $f$ sta sotto a sinistra e sopra a destra (ascendente); se $f^{(m)}(x_0) < 0$, il contrario (discendente).
 
 Il caso più comune è $m = 2$: se $f'(x_0) = 0$ e $f''(x_0) > 0$ c'è un minimo, se $f''(x_0) < 0$ un massimo.
 

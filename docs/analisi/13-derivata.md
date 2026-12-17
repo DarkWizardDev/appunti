@@ -100,13 +100,15 @@ La funzione è continua in 5 ma non derivabile; la tangente è la retta $x = 5$.
 !!! tip "Teorema"
     Se $f$ è derivabile in $x_0$, allora è continua in $x_0$.
 
-**Dimostrazione.** Per $x \neq x_0$:
+**Dimostrazione.** Continua in $x_0$ vuol dire $f(x) \to f(x_0)$, cioè $f(x) - f(x_0) \to 0$. L'unica informazione è che il rapporto incrementale ha limite finito; il trucco è farlo comparire moltiplicando e dividendo per $x - x_0$, che è diverso da 0 per $x \neq x_0$:
 
 $$
-f(x) - f(x_0) = \frac{f(x) - f(x_0)}{x - x_0}\cdot(x - x_0) \ \xrightarrow[x\to x_0]{}\ f'(x_0)\cdot 0 = 0.
+f(x) - f(x_0) = \frac{f(x) - f(x_0)}{x - x_0}\cdot(x - x_0).
 $$
 
-Quindi $f(x) \to f(x_0)$.
+Per $x \to x_0$ il primo fattore tende a $f'(x_0)$, che è un numero finito, e il secondo tende a 0. Per l'algebra dei limiti il prodotto tende a $f'(x_0) \cdot 0 = 0$. Quindi $f(x) \to f(x_0)$.
+
+Il fatto che $f'(x_0)$ sia **finito** è essenziale: con una tangente verticale il prodotto sarebbe una forma $\infty \cdot 0$.
 
 !!! warning "Attenzione"
     Il viceversa è falso: $|x|$ e $\sqrt[3]{x}$ sono continue in $0$ ma non derivabili.
@@ -182,21 +184,48 @@ $$
 
     (le ultime due dove $g \neq 0$).
 
-**Dimostrazione del prodotto.** Si aggiunge e si toglie $f(x + h)g(x)$:
+**Dimostrazione del prodotto.** Bisogna calcolare il limite del rapporto incrementale di $fg$. Nel numeratore cambiano insieme sia $f$ sia $g$; il trucco è farle cambiare una alla volta, aggiungendo e togliendo il termine «misto» $f(x + h)g(x)$:
+
+$$
+f(x + h)g(x + h) - f(x)g(x) = \underbrace{f(x + h)g(x + h) - f(x + h)g(x)}_{\text{cambia solo } g} + \underbrace{f(x + h)g(x) - f(x)g(x)}_{\text{cambia solo } f}.
+$$
+
+Raccogliendo $f(x + h)$ nel primo gruppo e $g(x)$ nel secondo, e dividendo per $h$:
 
 $$
 \frac{f(x + h)g(x + h) - f(x)g(x)}{h} = f(x + h)\,\frac{g(x + h) - g(x)}{h} + g(x)\,\frac{f(x + h) - f(x)}{h}.
 $$
 
-Per $h \to 0$: $f(x + h) \to f(x)$ (derivabile implica continua) e i rapporti incrementali tendono a $g'(x)$ e $f'(x)$. Quindi il limite è $f g' + f' g$.
+Per $h \to 0$:
 
-**Dimostrazione del reciproco.** Per la permanenza del segno, $g(x + h) \neq 0$ per $h$ piccolo, e
+- $f(x + h) \to f(x)$, perché $f$ è derivabile e quindi continua in $x$;
+- $\frac{g(x + h) - g(x)}{h} \to g'(x)$ e $\frac{f(x + h) - f(x)}{h} \to f'(x)$, per definizione di derivata;
+- $g(x)$ non dipende da $h$.
+
+Per l'algebra dei limiti il secondo membro tende a $f(x)g'(x) + g(x)f'(x)$.
+
+**Dimostrazione del reciproco.** Sia $g(x) \neq 0$.
+
+1. Perché $\frac{1}{g(x + h)}$ abbia senso serve $g(x + h) \neq 0$. Poiché $g$ è continua in $x$ e $g(x) \neq 0$, per la permanenza del segno $g(x + h)$ ha lo stesso segno di $g(x)$ per $h$ abbastanza piccolo: in particolare non è nullo.
+2. Si riduce allo stesso denominatore la differenza fra i due reciproci:
+
+    $$
+    \frac{1}{g(x + h)} - \frac{1}{g(x)} = \frac{g(x) - g(x + h)}{g(x + h)\,g(x)} = -\frac{g(x + h) - g(x)}{g(x + h)\,g(x)}.
+    $$
+
+3. Dividendo per $h$ compare il rapporto incrementale di $g$:
+
+    $$
+    \frac{1}{h}\left(\frac{1}{g(x + h)} - \frac{1}{g(x)}\right) = -\frac{g(x + h) - g(x)}{h}\cdot\frac{1}{g(x + h)\,g(x)}.
+    $$
+
+4. Per $h \to 0$ il rapporto incrementale tende a $g'(x)$ e, per la continuità, $g(x + h)\,g(x) \to g(x)^2$. Quindi il limite è $-\dfrac{g'(x)}{g(x)^2}$.
+
+**Quoziente.** Si scrive $\frac{f}{g} = f\cdot\frac{1}{g}$ e si applicano le due regole appena dimostrate:
 
 $$
-\frac{1}{h}\left(\frac{1}{g(x + h)} - \frac{1}{g(x)}\right) = -\frac{g(x + h) - g(x)}{h}\cdot\frac{1}{g(x + h)\,g(x)} \to -\frac{g'(x)}{g(x)^2}.
+\left(\frac{f}{g}\right)' = f'\cdot\frac{1}{g} + f\cdot\left(-\frac{g'}{g^2}\right) = \frac{f'g}{g^2} - \frac{fg'}{g^2} = \frac{f'g - fg'}{g^2}.
 $$
-
-Il quoziente segue scrivendo $\tfrac{f}{g} = f\cdot\tfrac{1}{g}$.
 
 Esempio: $D\tan x = D\dfrac{\sin x}{\cos x} = \dfrac{\cos^2 x + \sin^2 x}{\cos^2 x} = \dfrac{1}{\cos^2 x}$.
 

@@ -13,6 +13,11 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 17 dicembre 2026 · Dimostrazioni più chiare
+
+- Analisi, [capitolo 5](analisi/05-valore-assoluto-e-disequazioni.md#12-disuguaglianza-triangolare): la disuguaglianza triangolare è dimostrata passo per passo, con il perché di ogni passaggio, le proprietà del valore assoluto che usa e una seconda dimostrazione con i quadrati.
+- Analisi, capitoli 2, 3, 6, 9-17 e 19: tutte le dimostrazioni riscritte con i passaggi esplicitati, i casi separati e la motivazione di ogni passo. Nuove dimostrazioni per il criterio del rapporto, i limiti laterali delle funzioni monotone e il minimo delle funzioni che vanno all'infinito agli estremi.
+
 ## 17 dicembre 2026 · Equazioni del secondo ordine
 
 - Analisi, [nuovo capitolo 24](analisi/24-equazioni-lineari-del-secondo-ordine.md): equazioni lineari del secondo ordine a coefficienti costanti. Principio di sovrapposizione, polinomio caratteristico nei tre casi, oscillatore armonico e oscillazioni smorzate, metodo di somiglianza con la risonanza (e una scorciatoia per i termini noti del tipo polinomio per esponenziale), problema di Cauchy, con grafici ed esercizi risolti.
