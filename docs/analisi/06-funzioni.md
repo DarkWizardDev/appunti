@@ -20,6 +20,21 @@ Una **relazione** fra $A$ e $B$ è un qualunque sottoinsieme di $A \times B$ (il
 
     $X$ è il **dominio**, $Y$ il **codominio**; $y = f(x)$ è l'**immagine** di $x$, e $x$ è una **controimmagine** di $y$.
 
+!!! note "A parole"
+    La formula si legge un pezzo alla volta:
+
+    | Simboli | Si legge |
+    | --- | --- |
+    | $\forall x \in X$ | prendo un qualunque elemento $x$ del dominio |
+    | $\exists!\, y \in Y$ | c'è uno e un solo elemento $y$ del codominio |
+    | $y = f(x)$ | ed è quello che la funzione associa a $x$ |
+
+    Pensando la funzione come un insieme di frecce che vanno da $X$ a $Y$: **da ogni punto di $X$ parte esattamente una freccia**. Nessun $x$ può restare senza freccia («ogni») e nessun $x$ può averne due («uno solo»). Sul codominio invece la definizione non chiede niente: un $y$ può ricevere molte frecce, una sola o nessuna.
+
+    L'immagine di $x$ è il punto dove arriva la sua freccia. Una controimmagine di $y$ è un punto da cui parte una freccia che arriva in $y$: si dice «**una** controimmagine» perché possono essercene diverse, o anche nessuna.
+
+    **Esempio.** $X$ = gli studenti di una classe, $Y$ = i giorni dell'anno, $f$ = «giorno del compleanno». È una funzione: ognuno ha un compleanno, e uno solo. Che due studenti festeggino lo stesso giorno, o che molti giorni non siano il compleanno di nessuno, non conta. Invece «$x \mapsto$ un fratello di $x$» non è una funzione: c'è chi non ha fratelli e c'è chi ne ha più di uno.
+
 Quando $X, Y \subseteq \mathbb{R}$ si parla di **funzione reale di variabile reale**. Se il dominio non è indicato, si intende il **dominio naturale**: il più grande sottoinsieme di $\mathbb{R}$ in cui l'espressione ha senso. Per $f(x) = \dfrac{\sqrt{x + 3}}{x - 1}$ il dominio naturale è $[-3, 1) \cup (1, +\infty)$.
 
 La relazione $R$ dell'esempio non è una funzione da $\mathbb{R}$ a $\mathbb{R}$: a $x = 0$ corrispondono due valori di $y$. Lo stesso vale per la circonferenza $x^2 + y^2 = 1$: ogni $x \in (-1, 1)$ ha due $y$. Invece la semicirconferenza superiore $\{x^2 + y^2 = 1,\ y \geq 0\}$ è il grafico della funzione $f(x) = \sqrt{1 - x^2}$, con dominio $[-1, 1]$.
@@ -33,6 +48,8 @@ La relazione $R$ dell'esempio non è una funzione da $\mathbb{R}$ a $\mathbb{R}$
 
     Una curva del piano è il grafico di una funzione di $x$ se e solo se ogni retta verticale la incontra **al più una volta**.
 
+A parole: il grafico è il disegno della funzione, cioè l'insieme dei punti del piano che stanno, sopra ogni $x$ del dominio, all'altezza $f(x)$. Il criterio delle rette verticali è la definizione di funzione vista sul disegno: la retta verticale che passa per $x$ incontra il grafico nei punti di ascissa $x$, e la funzione deve dare un solo valore in $x$.
+
 ---
 
 ## 2. Immagine e controimmagine
@@ -41,6 +58,20 @@ La relazione $R$ dell'esempio non è una funzione da $\mathbb{R}$ a $\mathbb{R}$
     - L'**immagine** di $A \subseteq X$ è $f(A) = \{f(x) : x \in A\} = \{y \in Y : \exists x \in A,\ f(x) = y\}$.
     - L'**immagine di $f$** è $\operatorname{Im} f = f(X)$, l'insieme dei valori effettivamente assunti.
     - La **controimmagine** di $B \subseteq Y$ è $f^{-1}(B) = \{x \in X : f(x) \in B\}$.
+
+!!! note "A parole"
+    - **Immagine di $A$**: si prendono tutti i punti di $A$, si applica $f$ a ciascuno e si raccolgono i risultati. La seconda scrittura, $\{y \in Y : \exists x \in A,\ f(x) = y\}$, dice la stessa cosa dal punto di vista di $y$: un valore $y$ sta in $f(A)$ se **almeno un** punto di $A$ arriva in $y$.
+    - **Immagine di $f$**: tutti i valori che la funzione assume davvero. Il codominio $Y$ dice solo dove la funzione può arrivare, l'immagine dice dove arriva; l'immagine sta sempre dentro il codominio, ma può essere più piccola.
+    - **Controimmagine di $B$**: è la domanda al contrario. Si parte da un insieme $B$ di valori e ci si chiede: quali punti del dominio vanno a finire dentro $B$? Si raccolgono tutti, anche se sono molti; se nessuno ci finisce, la controimmagine è vuota.
+
+    In pratica: l'immagine si trova **calcolando** $f$, la controimmagine **risolvendo** un'equazione o una disequazione. $f^{-1}(B)$ è l'insieme delle soluzioni di $f(x) \in B$.
+
+    **Esempio con quattro punti.** $X = \{1, 2, 3, 4\}$, $Y = \{a, b, c\}$, con $f(1) = f(2) = a$ e $f(3) = f(4) = b$.
+
+    - $f(\{1, 2\}) = \{a\}$: i due punti finiscono nello stesso posto, e nell'immagine $a$ compare una volta sola.
+    - $\operatorname{Im} f = \{a, b\}$: la $c$ non viene mai raggiunta, quindi l'immagine è più piccola del codominio.
+    - $f^{-1}(\{a\}) = \{1, 2\}$: i punti che vanno in $a$ sono due.
+    - $f^{-1}(\{c\}) = \varnothing$: in $c$ non arriva nessuno.
 
 Esempio con $f(x) = 3^x$, $f: \mathbb{R} \to \mathbb{R}$:
 
@@ -61,7 +92,127 @@ Esempio con $f(x) = 3^x$, $f: \mathbb{R} \to \mathbb{R}$:
     - $f$ è **iniettiva** se a punti diversi corrispondono immagini diverse: $\ x_1 \neq x_2 \Rightarrow f(x_1) \neq f(x_2)$. Equivalentemente (contronominale): $f(x_1) = f(x_2) \Rightarrow x_1 = x_2$.
     - $f$ è **biiettiva** (o biunivoca) se è iniettiva e suriettiva: $\forall y \in Y \ \exists!\, x \in X: f(x) = y$.
 
-Graficamente: $f$ è iniettiva se ogni retta orizzontale incontra il grafico al più una volta; è suriettiva se ogni retta orizzontale $y = c$ con $c \in Y$ lo incontra almeno una volta.
+!!! note "A parole"
+    **Suriettiva.** La formula $\forall y \in Y \ \exists x \in X: f(x) = y$ si legge: «qualunque elemento $y$ del codominio io scelga, c'è almeno un $x$ nel dominio che la funzione manda in $y$». Cioè **ogni elemento del codominio viene raggiunto almeno una volta**: nessun valore di $Y$ resta scoperto, e l'immagine riempie tutto il codominio. Detto con le equazioni: per ogni $y \in Y$, l'equazione $f(x) = y$ ha **almeno una** soluzione.
+
+    **Iniettiva.** $x_1 \neq x_2 \Rightarrow f(x_1) \neq f(x_2)$ (sottinteso: per ogni coppia di punti $x_1, x_2$ del dominio) si legge: «se parto da due punti diversi, arrivo in due punti diversi». Cioè **due punti diversi non finiscono mai nello stesso posto**, e ogni elemento del codominio viene raggiunto **al più una volta**. Per ogni $y \in Y$ l'equazione $f(x) = y$ ha **al più una** soluzione (una o nessuna).
+
+    La forma contronominale dice la stessa cosa al contrario: «se due punti hanno la stessa immagine, allora erano lo stesso punto». È quella che si usa per dimostrare che una funzione è iniettiva: si suppone $f(x_1) = f(x_2)$ e si fanno i conti fino a ottenere $x_1 = x_2$. Per dimostrare che **non** lo è basta invece un controesempio: due punti diversi con la stessa immagine.
+
+    **Biiettiva.** $\forall y \in Y \ \exists!\, x \in X: f(x) = y$ si legge: «ogni elemento del codominio è raggiunto da **uno e un solo** punto del dominio». «Almeno uno» (suriettiva) più «al più uno» (iniettiva) fa «esattamente uno»: gli elementi di $X$ e di $Y$ si accoppiano a due a due, senza che ne avanzi nessuno da una parte o dall'altra. L'equazione $f(x) = y$ ha **una e una sola** soluzione per ogni $y \in Y$.
+
+Riassumendo, tutto dipende da **quante frecce arrivano** in ciascun punto del codominio, cioè da quante soluzioni ha l'equazione $f(x) = y$:
+
+| $f$ è | in ogni $y \in Y$ arrivano | l'equazione $f(x) = y$ ha |
+| --- | --- | --- |
+| una funzione qualunque | quante frecce si vuole, anche nessuna | un numero qualunque di soluzioni |
+| iniettiva | al più una freccia | al più una soluzione |
+| suriettiva | almeno una freccia | almeno una soluzione |
+| biiettiva | esattamente una freccia | esattamente una soluzione |
+
+<figure>
+<svg viewBox="0 0 510 410" width="510" role="img" aria-label="Quattro diagrammi a frecce fra due insiemi X e Y: una funzione né iniettiva né suriettiva, una iniettiva ma non suriettiva, una suriettiva ma non iniettiva e una biiettiva" style="max-width:100%;height:auto">
+  <g fill="none" stroke="currentColor">
+    <ellipse cx="70" cy="105" rx="34" ry="66" stroke-width="1.2"/>
+    <ellipse cx="180" cy="105" rx="34" ry="66" stroke-width="1.2"/>
+    <line x1="77.0" y1="69.0" x2="173.0" y2="69.0" stroke-width="1.3"/>
+    <path d="M 166.0 72.5 L 173.0 69.0 L 166.0 65.5" stroke-width="1.3"/>
+    <line x1="76.7" y1="102.8" x2="173.3" y2="71.2" stroke-width="1.3"/>
+    <path d="M 167.8 76.7 L 173.3 71.2 L 165.6 70.0" stroke-width="1.3"/>
+    <line x1="76.7" y1="138.8" x2="173.3" y2="107.2" stroke-width="1.3"/>
+    <path d="M 167.8 112.7 L 173.3 107.2 L 165.6 106.0" stroke-width="1.3"/>
+    <circle cx="70" cy="69.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="70" cy="105.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="70" cy="141.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="180" cy="69.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="180" cy="105.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="180" cy="141.0" r="3.5" fill="none" stroke-width="1.5"/>
+    <ellipse cx="330" cy="105" rx="34" ry="66" stroke-width="1.2"/>
+    <ellipse cx="440" cy="105" rx="34" ry="66" stroke-width="1.2"/>
+    <line x1="336.9" y1="85.9" x2="433.1" y2="70.1" stroke-width="1.3"/>
+    <path d="M 426.7 74.7 L 433.1 70.1 L 425.6 67.8" stroke-width="1.3"/>
+    <line x1="336.9" y1="124.1" x2="433.1" y2="139.9" stroke-width="1.3"/>
+    <path d="M 425.6 142.2 L 433.1 139.9 L 426.7 135.3" stroke-width="1.3"/>
+    <circle cx="330" cy="87.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="330" cy="123.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="440" cy="69.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="440" cy="105.0" r="3.5" fill="none" stroke-width="1.5"/>
+    <circle cx="440" cy="141.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <ellipse cx="70" cy="315" rx="34" ry="66" stroke-width="1.2"/>
+    <ellipse cx="180" cy="315" rx="34" ry="66" stroke-width="1.2"/>
+    <line x1="76.9" y1="280.1" x2="173.1" y2="295.9" stroke-width="1.3"/>
+    <path d="M 165.6 298.2 L 173.1 295.9 L 166.7 291.3" stroke-width="1.3"/>
+    <line x1="76.9" y1="313.9" x2="173.1" y2="298.1" stroke-width="1.3"/>
+    <path d="M 166.7 302.7 L 173.1 298.1 L 165.6 295.8" stroke-width="1.3"/>
+    <line x1="76.9" y1="349.9" x2="173.1" y2="334.1" stroke-width="1.3"/>
+    <path d="M 166.7 338.7 L 173.1 334.1 L 165.6 331.8" stroke-width="1.3"/>
+    <circle cx="70" cy="279.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="70" cy="315.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="70" cy="351.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="180" cy="297.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="180" cy="333.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <ellipse cx="330" cy="315" rx="34" ry="66" stroke-width="1.2"/>
+    <ellipse cx="440" cy="315" rx="34" ry="66" stroke-width="1.2"/>
+    <line x1="336.7" y1="281.2" x2="433.3" y2="312.8" stroke-width="1.3"/>
+    <path d="M 425.6 314.0 L 433.3 312.8 L 427.8 307.3" stroke-width="1.3"/>
+    <line x1="336.7" y1="312.8" x2="433.3" y2="281.2" stroke-width="1.3"/>
+    <path d="M 427.8 286.7 L 433.3 281.2 L 425.6 280.0" stroke-width="1.3"/>
+    <line x1="337.0" y1="351.0" x2="433.0" y2="351.0" stroke-width="1.3"/>
+    <path d="M 426.0 354.5 L 433.0 351.0 L 426.0 347.5" stroke-width="1.3"/>
+    <circle cx="330" cy="279.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="330" cy="315.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="330" cy="351.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="440" cy="279.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="440" cy="315.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+    <circle cx="440" cy="351.0" r="3.5" fill="currentColor" stroke-width="1.5"/>
+  </g>
+  <g fill="currentColor" font-size="12" font-family="sans-serif">
+    <text x="125" y="20" text-anchor="middle" font-weight="bold">né iniettiva né suriettiva</text>
+    <text x="70" y="191" text-anchor="middle" font-style="italic">X</text>
+    <text x="180" y="191" text-anchor="middle" font-style="italic">Y</text>
+    <text x="58" y="73.0" text-anchor="end">1</text>
+    <text x="58" y="109.0" text-anchor="end">2</text>
+    <text x="58" y="145.0" text-anchor="end">3</text>
+    <text x="192" y="73.0">a</text>
+    <text x="192" y="109.0">b</text>
+    <text x="192" y="145.0">c</text>
+    <text x="385" y="20" text-anchor="middle" font-weight="bold">iniettiva, non suriettiva</text>
+    <text x="330" y="191" text-anchor="middle" font-style="italic">X</text>
+    <text x="440" y="191" text-anchor="middle" font-style="italic">Y</text>
+    <text x="318" y="91.0" text-anchor="end">1</text>
+    <text x="318" y="127.0" text-anchor="end">2</text>
+    <text x="452" y="73.0">a</text>
+    <text x="452" y="109.0">b</text>
+    <text x="452" y="145.0">c</text>
+    <text x="125" y="230" text-anchor="middle" font-weight="bold">suriettiva, non iniettiva</text>
+    <text x="70" y="401" text-anchor="middle" font-style="italic">X</text>
+    <text x="180" y="401" text-anchor="middle" font-style="italic">Y</text>
+    <text x="58" y="283.0" text-anchor="end">1</text>
+    <text x="58" y="319.0" text-anchor="end">2</text>
+    <text x="58" y="355.0" text-anchor="end">3</text>
+    <text x="192" y="301.0">a</text>
+    <text x="192" y="337.0">b</text>
+    <text x="385" y="230" text-anchor="middle" font-weight="bold">biiettiva</text>
+    <text x="330" y="401" text-anchor="middle" font-style="italic">X</text>
+    <text x="440" y="401" text-anchor="middle" font-style="italic">Y</text>
+    <text x="318" y="283.0" text-anchor="end">1</text>
+    <text x="318" y="319.0" text-anchor="end">2</text>
+    <text x="318" y="355.0" text-anchor="end">3</text>
+    <text x="452" y="283.0">a</text>
+    <text x="452" y="319.0">b</text>
+    <text x="452" y="355.0">c</text>
+  </g>
+</svg>
+<figcaption>Da ogni punto di X parte sempre una e una sola freccia (sono tutte funzioni). Cambia quello che succede in Y: un punto vuoto non riceve frecce (la funzione non è suriettiva), un punto con due frecce in arrivo vuol dire che la funzione non è iniettiva.</figcaption>
+</figure>
+
+**Esempi.**
+
+- $f(x) = 2x + 1$, $f: \mathbb{R} \to \mathbb{R}$, è biiettiva. Suriettiva: dato un qualunque $y$, il punto $x = \tfrac{y - 1}{2}$ dà $f(x) = y$. Iniettiva: se $2x_1 + 1 = 2x_2 + 1$, togliendo 1 e dividendo per 2 si ottiene $x_1 = x_2$.
+- $f(x) = x^2$, $f: \mathbb{R} \to \mathbb{R}$, non è iniettiva, perché $-2 \neq 2$ ma $f(-2) = f(2) = 4$: nel 4 arrivano due frecce. Non è neanche suriettiva, perché $x^2 = -1$ non ha soluzioni: il $-1$ non è raggiunto da nessuna freccia.
+- In un'aula in cui ogni studente è seduto su una sedia diversa e non c'è nessuna sedia vuota, la funzione «studente $\mapsto$ sedia su cui siede» è biiettiva. Se restano sedie vuote è solo iniettiva; se due studenti condividono una sedia non è più iniettiva.
+
+Graficamente: $f$ è iniettiva se ogni retta orizzontale incontra il grafico al più una volta; è suriettiva se ogni retta orizzontale $y = c$ con $c \in Y$ lo incontra almeno una volta. È la tabella di sopra vista sul disegno: la retta orizzontale ad altezza $c$ incontra il grafico proprio nei punti in cui $f(x) = c$, quindi contare le intersezioni vuol dire contare le soluzioni dell'equazione.
 
 Le proprietà dipendono da dominio e codominio scelti:
 
@@ -90,6 +241,15 @@ Restringendo il dominio si può rendere iniettiva una funzione, restringendo il 
     | strettamente decrescente | $f(x_1) > f(x_2)$ |
 
     Una funzione con una di queste proprietà si dice **monotona** su $A$.
+
+!!! note "A parole"
+    Si confrontano due punti qualsiasi di $A$, uno a sinistra ($x_1$) e uno a destra ($x_2$).
+
+    - **Crescente**: spostandosi verso destra il valore non scende mai (può salire o restare uguale).
+    - **Strettamente crescente**: spostandosi verso destra il valore sale sempre; non ci sono tratti piatti.
+    - **Decrescente** e **strettamente decrescente**: lo stesso, con «scende» al posto di «sale».
+
+    Sul grafico: percorrendolo da sinistra a destra, una funzione crescente non va mai in discesa. La condizione deve valere per **tutte** le coppie di punti di $A$, non solo per punti vicini: per questo $1/x$ più sotto non è decrescente su tutto il suo dominio.
 
 La monotonia è una proprietà **relativa a un insieme**: $x^2$ è strettamente decrescente su $(-\infty, 0]$ e strettamente crescente su $[0, +\infty)$, ma non è monotona su $\mathbb{R}$.
 
@@ -153,8 +313,17 @@ Se $f$ e $g$ sono entrambe crescenti su $A$, anche $f + g$ lo è: da $x_1 < x_2$
 
     $\sup_X f = \sup f(X)$ e $\inf_X f = \inf f(X)$, con le convenzioni $\pm\infty$ se $f$ è illimitata.
 
+!!! note "A parole"
+    - **Limitata superiormente**: c'è un «tetto», una quota che la funzione non supera mai. Il grafico sta tutto sotto una retta orizzontale.
+    - **Limitata**: c'è sia un tetto sia un «pavimento». La condizione $|f(x)| \leq K$ vuol dire $-K \leq f(x) \leq K$: il grafico sta tutto dentro la striscia orizzontale fra $y = -K$ e $y = K$.
+    - **Sup e inf di $f$** sono il sup e l'inf dei valori che la funzione assume: il tetto più basso possibile e il pavimento più alto possibile.
+
+    **Esempio.** $\sin x$ è limitata: basta $K = 1$. $x^2$ è limitata inferiormente (non va mai sotto 0) ma non superiormente: qualunque tetto $K > 0$ si scelga, per $x = \sqrt{K} + 1$ si ha $x^2 > K$.
+
 - $M$ è il **massimo** di $f$ se esiste $x_0 \in X$ con $f(x_0) = M$ e $f(x) \leq M$ per ogni $x \in X$; $x_0$ è un **punto di massimo**.
 - Analogamente per **minimo** e **punto di minimo**.
+
+A parole: il massimo è il valore più alto che la funzione **raggiunge davvero**; il punto di massimo è il punto (o uno dei punti) in cui lo raggiunge.
 
 Il massimo è un valore (sull'asse $y$), il punto di massimo è un'ascissa (sull'asse $x$). Il massimo, se esiste, è unico; i punti di massimo possono essere molti: $\sin x$ ha massimo $1$ e infiniti punti di massimo $x = \tfrac{\pi}{2} + 2k\pi$.
 
@@ -169,6 +338,8 @@ Sia $X$ simmetrico rispetto all'origine ($x \in X \Rightarrow -x \in X$).
 !!! tip "Da ricordare"
     - $f$ è **pari** se $f(-x) = f(x)$ per ogni $x \in X$: il grafico è simmetrico rispetto all'**asse $y$**.
     - $f$ è **dispari** se $f(-x) = -f(x)$ per ogni $x \in X$: il grafico è simmetrico rispetto all'**origine**.
+
+A parole: una funzione è **pari** se cambiare segno a $x$ non cambia il risultato ($(-3)^2 = 3^2$); è **dispari** se cambiare segno a $x$ cambia segno al risultato ($(-3)^3 = -(3^3)$). La condizione su $X$ serve perché il confronto abbia senso: se $x$ sta nel dominio, deve starci anche $-x$.
 
 Esempi: $x^2$, $|x|$, $\cos x$ sono pari; $x^3$, $\tfrac{1}{x}$, $\sin x$ sono dispari; $3^x$ e $x^2 + x$ non sono né pari né dispari. Se $f$ è dispari e $0 \in X$, allora $f(0) = -f(0)$, cioè $f(0) = 0$.
 
@@ -186,6 +357,8 @@ Per studiare una funzione pari o dispari basta studiarla per $x \geq 0$ e ricava
     $$
 
     Allora anche $2T, 3T, \dots$ (e in generale $kT$, $k \in \mathbb{Z}$, $k \neq 0$) sono periodi. Il **periodo minimo** è il più piccolo $T > 0$ con questa proprietà.
+
+A parole: spostandosi di $T$ verso destra si ritrova lo stesso valore, qualunque sia il punto di partenza. Il grafico è fatto di un pezzo lungo $T$ ripetuto all'infinito, come una carta da parati.
 
 Esempi: $\sin x$ e $\cos x$ hanno periodo $2\pi$; $\tan x$ ha periodo $\pi$; $\sin(\omega x)$ ha periodo $\tfrac{2\pi}{\omega}$ (con $\omega > 0$).
 

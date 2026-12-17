@@ -24,6 +24,8 @@ Una funzione è continua in un punto quando il limite coincide con il valore: il
 
     $f$ è **continua su un insieme** $A$ se è continua in ogni punto di $A$.
 
+A parole: **se $x$ si avvicina abbastanza a $x_0$, $f(x)$ si avvicina quanto si vuole a $f(x_0)$**. Piccole variazioni di $x$ attorno a $x_0$ producono piccole variazioni di $f(x)$: in $x_0$ il grafico non fa salti. Come per il [limite](10-limiti-di-funzioni.md#11-per-x-che-tende-a-un-punto-finito), $\varepsilon$ è la tolleranza sui valori e $\delta$ la distanza da $x_0$ che la garantisce.
+
 Rispetto alla definizione di limite, qui $x = x_0$ non è escluso e il limite deve essere proprio $f(x_0)$. In un punto **isolato** del dominio la condizione è soddisfatta automaticamente (per $\delta$ piccolo l'unico $x$ è $x_0$): per convenzione $f$ è continua nei punti isolati.
 
 ### Esempio svolto: verifica

@@ -35,6 +35,8 @@ Che cosa hanno in comune tutti questi insiemi? Non hanno buchi: se contengono du
     \forall x, y \in I, \ \forall z \in \mathbb{R}: \quad x < z < y \ \Rightarrow \ z \in I.
     $$
 
+A parole: «presi due punti qualsiasi $x$ e $y$ dell'insieme, ogni numero $z$ compreso fra loro sta anche lui nell'insieme». L'insieme non ha buchi: per mostrare che un insieme **non** è un intervallo basta trovare due suoi punti con in mezzo un numero che non gli appartiene.
+
 Esempio: $J = (1, 2) \cup \{6\}$ **non** è un intervallo. Infatti $1{,}5 \in J$ e $6 \in J$, ma $4$, che sta in mezzo, non appartiene a $J$. Invece $(-3, 10]$ è un intervallo.
 
 ---
@@ -56,7 +58,9 @@ $$
 \forall M \in \mathbb{R} \ \ \exists x \in A: \ x > M.
 $$
 
-Analogamente $A$ è **illimitato inferiormente** se $\forall m \in \mathbb{R}\ \exists x \in A: x < m$. Esempio: $(4, +\infty)$ è illimitato superiormente ma limitato inferiormente ( $4$ e ogni numero minore di 4 sono minoranti).
+A parole: comunque si scelga un numero $M$, anche enorme, nell'insieme c'è un elemento più grande di $M$. Nessun numero fa da tetto.
+
+Analogamente $A$ è **illimitato inferiormente** se $\forall m \in \mathbb{R}\ \exists x \in A: x < m$, cioè se nessun numero fa da pavimento. Esempio: $(4, +\infty)$ è illimitato superiormente ma limitato inferiormente ( $4$ e ogni numero minore di 4 sono minoranti).
 
 !!! tip "Da ricordare"
     - $x_M$ è il **massimo** di $A$ ($x_M = \max A$) se $x_M \in A$ e $x \leq x_M$ per ogni $x \in A$.

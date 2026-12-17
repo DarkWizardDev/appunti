@@ -23,6 +23,18 @@ Sia $c \in \overline{\mathbb{R}}$ un punto «avvicinabile» dal dominio di $f$: 
     - $\displaystyle\lim_{x \to x_0} f(x) = +\infty$ se $\ \forall A \ \exists \delta > 0: \ 0 < |x - x_0| < \delta \Rightarrow f(x) > A$.
     - $\displaystyle\lim_{x \to x_0} f(x) = -\infty$ se $\ \forall A \ \exists \delta > 0: \ 0 < |x - x_0| < \delta \Rightarrow f(x) < A$.
 
+!!! note "A parole"
+    | Simboli | Si legge |
+    | --- | --- |
+    | $\forall \varepsilon > 0$ | qualunque tolleranza $\varepsilon$ si fissi attorno a $l$ |
+    | $\exists \delta > 0$ | c'è una distanza $\delta$ da $x_0$ |
+    | $0 < \lvert x - x_0\rvert < \delta \Rightarrow$ | tale che, per tutti gli $x$ diversi da $x_0$ e più vicini di $\delta$ a $x_0$, |
+    | $\lvert f(x) - l\rvert < \varepsilon$ | il valore $f(x)$ dista da $l$ meno di $\varepsilon$ |
+
+    Cioè: **$f(x)$ si avvicina a $l$ quanto si vuole, pur di prendere $x$ abbastanza vicino a $x_0$**. «Quanto si vuole» è $\varepsilon$, «abbastanza vicino» è $\delta$. È la stessa sfida delle [successioni](09-successioni.md#3-le-definizioni-di-limite): uno fissa la tolleranza $\varepsilon$ sui valori, l'altro deve trovare un $\delta$ attorno a $x_0$ che la garantisca. Sul grafico: fissata la striscia orizzontale fra $l - \varepsilon$ e $l + \varepsilon$, c'è una striscia verticale attorno a $x_0$ in cui il grafico (tolto il punto $x_0$) resta dentro la striscia orizzontale.
+
+    Per $+\infty$: comunque si fissi una soglia $A$, anche enorme, vicino a $x_0$ la funzione sta tutta sopra $A$. Per $-\infty$, sotto.
+
 La condizione $0 < |x - x_0|$ esclude il punto $x_0$: il limite non dipende da $f(x_0)$, e $f$ può anche non essere definita in $x_0$.
 
 ### 1.2 Per x che tende a più o meno infinito
@@ -33,6 +45,8 @@ La condizione $0 < |x - x_0|$ esclude il punto $x_0$: il limite non dipende da $
     | $f \to l$ | $\forall \varepsilon\ \exists B: x > B \Rightarrow \lvert f(x) - l\rvert < \varepsilon$ | $\forall \varepsilon\ \exists B: x < B \Rightarrow \lvert f(x) - l\rvert < \varepsilon$ |
     | $f \to +\infty$ | $\forall A\ \exists B: x > B \Rightarrow f(x) > A$ | $\forall A\ \exists B: x < B \Rightarrow f(x) > A$ |
     | $f \to -\infty$ | $\forall A\ \exists B: x > B \Rightarrow f(x) < A$ | $\forall A\ \exists B: x < B \Rightarrow f(x) < A$ |
+
+A parole, per $x \to +\infty$ la vicinanza a $x_0$ diventa «da un certo punto $B$ in poi»: $f \to l$ se, qualunque tolleranza $\varepsilon$ si fissi, a destra di un certo $B$ il grafico resta nella striscia fra $l - \varepsilon$ e $l + \varepsilon$; $f \to +\infty$ se, qualunque soglia $A$ si fissi, a destra di un certo $B$ il grafico sta tutto sopra $A$. Per $x \to -\infty$ si guarda a sinistra di $B$.
 
 Tutte le definizioni hanno la stessa struttura, che si riassume con gli intorni: $\lim_{x \to c} f(x) = L$ se **per ogni intorno $V$ di $L$ esiste un intorno $U$ di $c$ tale che $f(x) \in V$ per ogni $x \in U$, $x \neq c$**.
 

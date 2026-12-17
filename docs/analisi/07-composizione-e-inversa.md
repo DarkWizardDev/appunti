@@ -24,7 +24,17 @@ Due funzioni si possono applicare una dopo l'altra: è la composizione, con cui 
 
     Perché la composizione non sia vuota serve $\operatorname{Im} f \cap Z \neq \varnothing$.
 
-Prima si applica $f$, poi $g$: la funzione scritta a destra agisce per prima.
+!!! note "A parole"
+    Comporre vuol dire mettere due macchine in fila: $x$ entra in $f$, esce $f(x)$, e questo risultato entra in $g$. Quello che esce alla fine è $g(f(x))$. Prima si applica $f$, poi $g$: la funzione scritta a destra agisce per prima.
+
+    Il dominio della composta risponde alla domanda «quali $x$ arrivano fino in fondo?». Un $x$ va bene se:
+
+    1. si può calcolare $f(x)$, cioè $x$ sta nel dominio $X$ di $f$;
+    2. il risultato $f(x)$ è un numero su cui $g$ si può calcolare, cioè $f(x)$ sta nel dominio $Z$ di $g$.
+
+    La scrittura $f^{-1}(\operatorname{Im} f \cap Z)$ dice la stessa cosa con la controimmagine: fra i valori che $f$ produce si tengono quelli che $g$ accetta, e si torna indietro ai punti che li producono. La condizione $\operatorname{Im} f \cap Z \neq \varnothing$ dice che almeno qualche uscita di $f$ deve essere accettata da $g$, altrimenti nessun $x$ arriva in fondo.
+
+    **Esempio.** $f(x) = x - 5$ e $g(t) = \sqrt{t}$. Il numero $x = 9$ arriva in fondo: $f(9) = 4$ e $g(4) = 2$. Il numero $x = 1$ no: $f(1) = -4$, e $\sqrt{-4}$ non si può calcolare. Il dominio di $g \circ f$ è fatto degli $x$ con $x - 5 \geq 0$, cioè $[5, +\infty)$.
 
 **Esempio.** $f(x) = x^2 - 1$, $g(x) = \sqrt{x}$. Allora $(g \circ f)(x) = \sqrt{x^2 - 1}$, definita per $x^2 - 1 \geq 0$, cioè $x \leq -1$ o $x \geq 1$; mentre $(f \circ g)(x) = (\sqrt{x})^2 - 1 = x - 1$, definita solo per $x \geq 0$.
 
@@ -78,6 +88,8 @@ $$
 
 Per esempio, se $f$ e $g$ sono crescenti e $x_1 < x_2$, allora $f(x_1) \leq f(x_2)$ e quindi $g(f(x_1)) \leq g(f(x_2))$.
 
+A parole: una funzione crescente **conserva** l'ordine (il più piccolo resta il più piccolo), una decrescente lo **rovescia**. Due rovesciamenti si annullano, come due segni meno in una moltiplicazione: da qui il nome «regola dei segni».
+
 **Esempi.**
 
 - $\ln(1 + x^2)$: $1 + x^2$ decresce su $(-\infty, 0]$ e cresce su $[0, +\infty)$, il logaritmo è crescente. Quindi la composta decresce su $(-\infty, 0]$ e cresce su $[0, +\infty)$.
@@ -97,7 +109,18 @@ Per esempio, se $f$ e $g$ sono crescenti e $x_1 < x_2$, allora $f(x_1) \leq f(x_
 
     Valgono $f^{-1}\big(f(x)\big) = x$ per ogni $x \in X$ e $f\big(f^{-1}(y)\big) = y$ per ogni $y \in f(X)$: le due composte sono l'**identità**.
 
-L'iniettività serve perché ogni $y$ deve avere **una sola** controimmagine. Una funzione iniettiva si dice anche **invertibile**; se è anche suriettiva, $f^{-1}$ è definita su tutto $Y$.
+!!! note "A parole"
+    L'inversa **fa il percorso al contrario**: se $f$ porta $x$ in $y$, $f^{-1}$ riporta $y$ in $x$. Nel disegno a frecce basta girare tutte le frecce.
+
+    - **Perché serve l'iniettività.** Se due punti diversi $x_1$ e $x_2$ arrivassero nello stesso $y$, girando le frecce da $y$ ne partirebbero due: l'inversa non saprebbe quale valore dare, e non sarebbe una funzione.
+    - **Perché è definita solo su $f(X)$.** Da un valore $y$ che $f$ non raggiunge non arriva nessuna freccia, quindi girandole non ne parte nessuna: in quel $y$ l'inversa non ha niente da restituire.
+    - **Le due composte sono l'identità.** Andare con $f$ e tornare con $f^{-1}$ (o viceversa) riporta al punto di partenza.
+
+    **Esempio.** $f(x) = 2x + 1$ vuol dire «raddoppia, poi aggiungi 1». Per tornare indietro si disfano le operazioni in ordine opposto: «togli 1, poi dividi per 2», cioè $f^{-1}(y) = \dfrac{y - 1}{2}$. Controllo: $f(3) = 7$ e $f^{-1}(7) = \dfrac{7 - 1}{2} = 3$.
+
+    **Controesempio.** $f(x) = x^2$ su $\mathbb{R}$ non è invertibile: $f^{-1}(4)$ dovrebbe essere $2$ o $-2$? Restringendo il dominio a $[0, +\infty)$ la scelta diventa unica ($2$), e l'inversa è $\sqrt{y}$.
+
+Una funzione iniettiva si dice anche **invertibile**; se è anche suriettiva, cioè biiettiva, $f^{-1}$ è definita su tutto $Y$.
 
 ### 2.1 Il grafico dell'inversa
 
@@ -142,6 +165,8 @@ Le ultime due righe sono il motivo per cui logaritmo e arcoseno esistono: sono l
 
 !!! tip "Da ricordare"
     Se $f$ è strettamente crescente (decrescente), anche $f^{-1}$ è strettamente crescente (decrescente).
+
+A parole: se $f$ manda i numeri più grandi in valori più grandi, tornando indietro i valori più grandi vengono da numeri più grandi. Graficamente, il simmetrico rispetto alla bisettrice di un grafico che sale è ancora un grafico che sale.
 
 ### 2.2 Come si calcola l'inversa
 
