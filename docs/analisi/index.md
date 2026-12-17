@@ -1,6 +1,6 @@
 # Analisi
 
-Appunti di analisi matematica in una variabile, dalla logica alle equazioni differenziali, in ventitré capitoli. Ogni capitolo tratta un solo argomento, parte dalle definizioni, dimostra i teoremi principali, li applica con esempi svolti e si chiude con esercizi risolti. L'ordine segue la logica della materia: ogni capitolo usa solo concetti dei capitoli precedenti, indicati all'inizio nel riquadro «Prerequisiti».
+Appunti di analisi matematica in una variabile, dalla logica alle equazioni differenziali, in ventiquattro capitoli. Ogni capitolo tratta un solo argomento, parte dalle definizioni, dimostra i teoremi principali, li applica con esempi svolti e si chiude con esercizi risolti. L'ordine segue la logica della materia: ogni capitolo usa solo concetti dei capitoli precedenti, indicati all'inizio nel riquadro «Prerequisiti».
 
 ## Come leggere gli appunti
 
@@ -57,3 +57,4 @@ Gli esercizi hanno la soluzione nascosta: si apre con un clic, dopo averci prova
 - [21. Equazioni differenziali: introduzione](21-equazioni-differenziali.md): ordine, forma normale, soluzioni e integrale generale, problema di Cauchy, problemi al contorno, campo di direzioni.
 - [22. Equazioni a variabili separabili](22-equazioni-a-variabili-separabili.md): soluzioni costanti, metodo di separazione, esistenza e unicità locale, intervallo massimale.
 - [23. Equazioni lineari del primo ordine](23-equazioni-lineari-del-primo-ordine.md): omogenea associata, variazione della costante, esistenza e unicità globale.
+- [24. Equazioni lineari del secondo ordine](24-equazioni-lineari-del-secondo-ordine.md): coefficienti costanti, principio di sovrapposizione, polinomio caratteristico, oscillatore armonico, metodo di somiglianza, problema di Cauchy.

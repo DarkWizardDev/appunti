@@ -1,6 +1,6 @@
 # Equazioni differenziali: introduzione
 
-Un'equazione differenziale lega una funzione incognita alle sue derivate. Non si cerca un numero ma una **funzione**: per esempio quella che descrive la posizione di un corpo conoscendo come varia la sua velocità. Questo capitolo fissa il linguaggio (ordine, soluzione, integrale generale, problema di Cauchy); i due capitoli seguenti mostrano come risolvere i casi più importanti del primo ordine.
+Un'equazione differenziale lega una funzione incognita alle sue derivate. Non si cerca un numero ma una **funzione**: per esempio quella che descrive la posizione di un corpo conoscendo come varia la sua velocità. Questo capitolo fissa il linguaggio (ordine, soluzione, integrale generale, problema di Cauchy); i capitoli seguenti mostrano come risolvere i casi più importanti: due famiglie di equazioni del primo ordine e le equazioni lineari del secondo ordine a coefficienti costanti.
 
 !!! note "Prerequisiti"
     [La derivata](13-derivata.md) · [Primitive e metodi di integrazione](17-primitive.md)
@@ -38,6 +38,23 @@ Per esempio $x\,y'' + y\,y' - 4 = 0$, per $x \neq 0$, diventa $y'' = \dfrac{4 - 
 
 !!! warning "Attenzione"
     Non sempre la forma normale si ottiene in modo esplicito: in $y' + e^{y'} = x$ non c'è un modo elementare di isolare $y'$. Tutta la teoria di questi capitoli riguarda equazioni **già in forma normale**.
+
+### 1.2 Dove si collocano
+
+Le equazioni si possono dividere secondo il tipo di incognita.
+
+- **Equazioni numeriche**: l'incognita è un numero (o più numeri), come in $x^2 - 3x + 2 = 0$.
+- **Equazioni funzionali**: l'incognita è una funzione. Fra queste ci sono
+    - le **equazioni differenziali**, in cui compaiono le derivate della funzione incognita. Si dividono in **ordinarie**, se la funzione dipende da una sola variabile (quelle di questi capitoli), e **alle derivate parziali** (EDP), se dipende da più variabili e compaiono le sue derivate rispetto a ciascuna;
+    - le **equazioni integrali**, in cui la funzione incognita compare dentro un integrale, come $y(x) = 1 + \int_0^x y(t)\,dt$.
+
+In fisica la variabile è quasi sempre il tempo $t$ e la funzione incognita si chiama $x(t)$ (una posizione, per esempio), quindi la stessa equazione si scrive
+
+$$
+G\big(t,\, x(t),\, x'(t),\, \dots,\, x^{(n)}(t)\big) = 0 \qquad \forall t \in I.
+$$
+
+Cambiano solo i nomi: la teoria è la stessa. Le equazioni differenziali sono lo strumento con cui la fisica descrive come un sistema evolve nel tempo.
 
 ---
 
@@ -87,7 +104,7 @@ $$
 y = c_1 e^{2x} + c_2 e^{-2x}, \qquad c_1, c_2 \in \mathbb{R}:
 $$
 
-due costanti, perché l'equazione è del secondo ordine. La soluzione dell'esempio 2 si ottiene con $c_1 = 1$ e $c_2 = 3$.
+due costanti, perché l'equazione è del secondo ordine. La soluzione dell'esempio 2 si ottiene con $c_1 = 1$ e $c_2 = 3$. Il metodo per trovarlo è nel capitolo sulle [equazioni lineari del secondo ordine](24-equazioni-lineari-del-secondo-ordine.md#32-caso-0-due-radici-reali-distinte).
 
 ---
 
@@ -401,4 +418,4 @@ Dal disegno si vede che per ogni punto passa una curva e che curve diverse non s
 ---
 
 !!! note "Vedi anche"
-    [Equazioni a variabili separabili](22-equazioni-a-variabili-separabili.md) — il primo metodo risolutivo per $y' = f(x, y)$.
+    [Equazioni a variabili separabili](22-equazioni-a-variabili-separabili.md) — il primo metodo risolutivo per $y' = f(x, y)$. · [Equazioni lineari del secondo ordine](24-equazioni-lineari-del-secondo-ordine.md) — come si risolvono $y'' = 4y$ e le equazioni simili.
