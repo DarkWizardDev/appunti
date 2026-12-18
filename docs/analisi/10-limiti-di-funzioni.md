@@ -82,7 +82,16 @@ Restringendo $x$ a un solo lato di $x_0$ si ottengono i **limiti laterali**:
 !!! tip "Teorema (collegamento con le successioni)"
     $\lim_{x \to c} f(x) = L$ se e solo se, per **ogni** successione $x_n \to c$ con $x_n \neq c$ nel dominio di $f$, si ha $f(x_n) \to L$.
 
-La conseguenza più utile è un criterio di **non esistenza**: se si trovano due successioni $a_n \to c$ e $b_n \to c$ per cui $f(a_n)$ e $f(b_n)$ hanno limiti diversi, allora $\lim_{x\to c} f(x)$ non esiste.
+**Dimostrazione della parte usata negli esercizi** (se $f \to L$, allora $f(x_n) \to L$). Caso $c = x_0$ e $L = l$ finiti.
+
+1. **Si fissa $\varepsilon > 0$.** Bisogna mostrare che definitivamente $|f(x_n) - l| < \varepsilon$.
+2. **Dal limite di $f$.** Esiste $\delta > 0$ tale che $|f(x) - l| < \varepsilon$ per tutti gli $x$ con $0 < |x - x_0| < \delta$.
+3. **Dal limite di $x_n$.** Poiché $x_n \to x_0$, usando $\delta$ come tolleranza, da un certo indice $n_0$ in poi $|x_n - x_0| < \delta$. Inoltre $x_n \neq x_0$, quindi per $n > n_0$ vale $0 < |x_n - x_0| < \delta$.
+4. **Conclusione.** Per $n > n_0$ il punto $x = x_n$ soddisfa la condizione del punto 2, quindi $|f(x_n) - l| < \varepsilon$. Poiché $\varepsilon$ era qualunque, $f(x_n) \to l$.
+
+L'implicazione inversa (dalle successioni al limite di $f$) è più delicata e qui non serve.
+
+La conseguenza più utile è un criterio di **non esistenza**: se si trovano due successioni $a_n \to c$ e $b_n \to c$ per cui $f(a_n)$ e $f(b_n)$ hanno limiti diversi, allora $\lim_{x\to c} f(x)$ non esiste. Infatti, se il limite esistesse e valesse $L$, per la parte appena dimostrata sia $f(a_n)$ sia $f(b_n)$ tenderebbero a $L$, e i loro limiti sarebbero uguali.
 
 <figure>
 <svg viewBox="0 0 440 220" width="440" role="img" aria-label="Grafico di seno di 1 su x vicino a zero" style="max-width:100%;height:auto">
@@ -115,47 +124,102 @@ La conseguenza più utile è un criterio di **non esistenza**: se si trovano due
 
 In questa sezione $c \in \overline{\mathbb{R}}$ e le disuguaglianze valgono in un intorno bucato di $c$.
 
+!!! note "Come leggere le dimostrazioni"
+    Le dimostrazioni sono scritte per $c = x_0$ finito e limiti finiti. Negli altri casi cambia solo la forma degli intorni (per esempio $x > B$ al posto di $0 < |x - x_0| < \delta$, oppure $f(x) > A$ al posto di $|f(x) - l| < \varepsilon$); i passaggi restano gli stessi. In tutte tornano tre mosse:
+
+    1. **Usare un limite che si conosce.** Sapere che $f \to l$ vuol dire che la definizione funziona per **ogni** $\varepsilon > 0$. Quindi si può scegliere l'$\varepsilon$ che fa comodo (per esempio $\varepsilon = 1$, oppure $\varepsilon = \tfrac{l}{2}$) e ottenere un $\delta$ tale che $l - \varepsilon < f(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta$.
+    2. **Dimostrare un limite nuovo.** Qui è il contrario: l'$\varepsilon$ non si sceglie. Si fissa un $\varepsilon > 0$ qualunque e bisogna trovare un $\delta$ che funzioni per quell'$\varepsilon$.
+    3. **Mettere insieme più condizioni.** Se una cosa vale per $0 < |x - x_0| < \delta_1$ e un'altra per $0 < |x - x_0| < \delta_2$, per $0 < |x - x_0| < \min\{\delta_1, \delta_2\}$ valgono tutte e due: l'intorno più piccolo sta dentro entrambi.
+
 !!! tip "Teorema (unicità del limite)"
     Se $\lim_{x \to c} f(x)$ esiste, è unico.
 
-**Dimostrazione (limiti finiti, $c = x_0$).** Per assurdo, supponiamo che $f \to l_1$ e $f \to l_2$ con $l_1 \neq l_2$.
+**Idea.** Se $f$ tendesse sia a $l_1$ sia a $l_2$, vicino a $x_0$ i valori $f(x)$ dovrebbero stare contemporaneamente vicino a $l_1$ e vicino a $l_2$. Ma due numeri diversi si possono separare con il loro punto medio: chi è vicino a $l_1$ sta da una parte, chi è vicino a $l_2$ dall'altra.
 
-1. Si sceglie $\varepsilon = \tfrac{|l_1 - l_2|}{3} > 0$. Gli intervalli $(l_1 - \varepsilon, l_1 + \varepsilon)$ e $(l_2 - \varepsilon, l_2 + \varepsilon)$ sono disgiunti: i centri distano $|l_1 - l_2| = 3\varepsilon$, mentre per sovrapporsi dovrebbero distare meno di $\varepsilon + \varepsilon = 2\varepsilon$.
-2. Poiché $f \to l_1$, esiste $\delta_1 > 0$ tale che $f(x) \in (l_1 - \varepsilon, l_1 + \varepsilon)$ per $0 < |x - x_0| < \delta_1$.
-3. Poiché $f \to l_2$, esiste $\delta_2 > 0$ tale che $f(x) \in (l_2 - \varepsilon, l_2 + \varepsilon)$ per $0 < |x - x_0| < \delta_2$.
-4. Con $\delta = \min\{\delta_1, \delta_2\}$, un punto $x$ del dominio con $0 < |x - x_0| < \delta$ (esiste, perché $x_0$ è avvicinabile dal dominio) soddisfa entrambe le condizioni: $f(x)$ starebbe in due intervalli disgiunti, il che è impossibile. Quindi $l_1 = l_2$.
+**Dimostrazione (per assurdo).** Supponiamo che $f \to l_1$ e $f \to l_2$ con $l_1 \neq l_2$; per fissare le idee $l_1 < l_2$. Siano $d = l_2 - l_1 > 0$ la loro distanza e $m = \dfrac{l_1 + l_2}{2}$ il punto medio, così che $l_1 + \tfrac{d}{2} = m$ e $l_2 - \tfrac{d}{2} = m$.
+
+1. **Scelta di $\varepsilon$.** Si usano i due limiti con $\varepsilon = \tfrac{d}{2}$, che è positivo (mossa 1).
+2. **Da $f \to l_1$.** Esiste $\delta_1 > 0$ tale che, per $0 < |x - x_0| < \delta_1$, $l_1 - \tfrac{d}{2} < f(x) < l_1 + \tfrac{d}{2}$. Serve solo la parte destra: $f(x) < m$.
+3. **Da $f \to l_2$.** Esiste $\delta_2 > 0$ tale che, per $0 < |x - x_0| < \delta_2$, $l_2 - \tfrac{d}{2} < f(x) < l_2 + \tfrac{d}{2}$. Serve solo la parte sinistra: $f(x) > m$.
+4. **Le due cose insieme.** Sia $\delta = \min\{\delta_1, \delta_2\}$ (mossa 3). Poiché $x_0$ è avvicinabile dal dominio, c'è almeno un punto $x$ del dominio con $0 < |x - x_0| < \delta$. Per quel punto valgono i punti 2 e 3: $f(x) < m$ e $f(x) > m$. È impossibile.
+5. **Conclusione.** L'ipotesi $l_1 \neq l_2$ porta a una contraddizione, quindi $l_1 = l_2$.
+
+Con un limite infinito il ragionamento è lo stesso. Per esempio, se fosse $f \to l$ e $f \to +\infty$: dal primo (con $\varepsilon = 1$) vicino a $x_0$ si ha $f(x) < l + 1$, dal secondo (con $A = l + 1$) si ha $f(x) > l + 1$. Di nuovo due condizioni incompatibili.
 
 !!! tip "Teorema (permanenza del segno)"
     Se $\lim_{x\to c} f(x) = l > 0$ (oppure $+\infty$), allora $f(x) > 0$ in un intorno bucato di $c$. Analogamente per $l < 0$.
 
-**Dimostrazione ($l$ finito).** Nella definizione di limite si può scegliere qualunque $\varepsilon > 0$; conviene prenderlo abbastanza piccolo da tenere l'intervallo $(l - \varepsilon, l + \varepsilon)$ tutto a destra di 0. Con $\varepsilon = \tfrac{l}{2}$ (positivo perché $l > 0$) esiste un intorno bucato di $c$ in cui $|f(x) - l| < \tfrac{l}{2}$, cioè
+**Idea.** Se $f(x)$ si avvicina a un numero positivo $l$, vicino a $c$ i valori non possono essere negativi o nulli: per arrivare a 0 dovrebbero allontanarsi da $l$ di almeno $l$. Basta quindi una tolleranza più piccola di $l$.
 
-$$
-l - \frac{l}{2} < f(x) < l + \frac{l}{2}, \qquad\text{ossia}\qquad \frac{l}{2} < f(x) < \frac{3l}{2}.
-$$
+**Dimostrazione ($l$ finito e positivo).**
 
-In particolare $f(x) > \tfrac{l}{2} > 0$ in quell'intorno. (Se $l = +\infty$ basta la definizione con $A = 0$: vicino a $c$ si ha $f(x) > 0$.)
+1. **Scelta di $\varepsilon$.** Si vuole che tutta la fascia $(l - \varepsilon, l + \varepsilon)$ stia a destra di 0, cioè $l - \varepsilon \geq 0$: va bene qualunque $\varepsilon$ fra 0 e $l$. Si prende $\varepsilon = \tfrac{l}{2}$, positivo perché $l > 0$ (mossa 1).
+2. **Il limite.** Esiste $\delta > 0$ tale che $|f(x) - l| < \tfrac{l}{2}$ per $0 < |x - x_0| < \delta$.
+3. **Si toglie il modulo.** $|f(x) - l| < \tfrac{l}{2}$ vuol dire $-\tfrac{l}{2} < f(x) - l < \tfrac{l}{2}$; aggiungendo $l$ a tutti e tre i membri:
 
-La forma contronominale è altrettanto utile: se $f(x) \geq 0$ in un intorno bucato di $c$ ed esiste $\lim_{x \to c} f(x) = l$, allora $l \geq 0$.
+    $$
+    \frac{l}{2} < f(x) < \frac{3l}{2}.
+    $$
+
+4. **Conclusione.** La parte sinistra dice che $f(x) > \tfrac{l}{2} > 0$ per tutti gli $x$ con $0 < |x - x_0| < \delta$.
+
+**Altri casi.** Se $l = +\infty$, la definizione con la soglia $A = 0$ dice già che vicino a $c$ si ha $f(x) > 0$. Se $l < 0$ si sceglie $\varepsilon = \tfrac{|l|}{2}$ e si usa la parte destra: $f(x) < l + \tfrac{|l|}{2} = \tfrac{l}{2} < 0$.
+
+La forma contronominale è altrettanto utile: **se $f(x) \geq 0$ in un intorno bucato di $c$ ed esiste $\lim_{x \to c} f(x) = l$, allora $l \geq 0$.** Infatti, se fosse $l < 0$, per il teorema si avrebbe $f(x) < 0$ vicino a $c$, contro l'ipotesi.
+
+!!! warning "Attenzione"
+    Da $f(x) > 0$ non segue $l > 0$, ma solo $l \geq 0$: il limite può «perdere» la disuguaglianza stretta. Per esempio $x^2 > 0$ per ogni $x \neq 0$, ma $\lim_{x \to 0} x^2 = 0$.
 
 !!! tip "Teorema (confronto)"
     Se $f(x) \geq g(x)$ in un intorno bucato di $c$, $f \to m$ e $g \to n$, allora $m \geq n$.
 
+**Idea.** Si guarda la differenza $f - g$: è maggiore o uguale a 0, e tende a $m - n$. Basta la permanenza del segno.
+
+**Dimostrazione ($m$, $n$ finiti).**
+
+1. Sia $h(x) = f(x) - g(x)$. Per ipotesi $h(x) \geq 0$ in un intorno bucato di $c$.
+2. Per l'algebra dei limiti (§ 3.2, la differenza) $h \to m - n$.
+3. Per la forma contronominale della permanenza del segno, una funzione $\geq 0$ con limite ha limite $\geq 0$: $m - n \geq 0$, cioè $m \geq n$.
+
+**Caso infinito.** Se $g \to +\infty$, allora anche $f \to +\infty$. Fissata una soglia $A$ qualunque, vicino a $c$ si ha $g(x) > A$; nell'intorno in cui valgono sia questa sia $f \geq g$ (mossa 3) si ha $f(x) \geq g(x) > A$. Allo stesso modo, se $f \to -\infty$ anche $g \to -\infty$. È il ragionamento usato nell'esercizio 8.
+
 !!! tip "Teorema dei carabinieri"
     Se $g(x) \leq f(x) \leq h(x)$ in un intorno bucato di $c$ e $g, h \to l$, allora $f \to l$.
 
-**Dimostrazione ($l$ finito, $c = x_0$).** Fissato $\varepsilon > 0$, esistono $\delta_1$ e $\delta_2$ tali che $l - \varepsilon < g(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta_1$ e $l - \varepsilon < h(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta_2$; inoltre la disuguaglianza $g \leq f \leq h$ vale per $0 < |x - x_0| < \delta_3$. Con $\delta_0 = \min\{\delta_1, \delta_2, \delta_3\}$, per $0 < |x - x_0| < \delta_0$:
+**Idea.** Vicino a $c$ sia $g$ sia $h$ entrano nella fascia fra $l - \varepsilon$ e $l + \varepsilon$. La funzione $f$ sta sempre fra le due, quindi non può uscire dalla fascia: $g$ le fa da pavimento, $h$ da soffitto.
 
-$$
-l - \varepsilon < g(x) \leq f(x) \leq h(x) < l + \varepsilon,
-$$
+**Dimostrazione ($l$ finito).**
 
-cioè $|f(x) - l| < \varepsilon$.
+1. **Si fissa $\varepsilon$.** Si deve dimostrare un limite nuovo, quindi si fissa un $\varepsilon > 0$ qualunque e si cerca un $\delta$ (mossa 2).
+2. **Il pavimento.** Poiché $g \to l$, esiste $\delta_1 > 0$ tale che $l - \varepsilon < g(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta_1$. Di $g$ serve solo la parte sinistra: $g(x) > l - \varepsilon$.
+3. **Il soffitto.** Poiché $h \to l$, esiste $\delta_2 > 0$ tale che $l - \varepsilon < h(x) < l + \varepsilon$ per $0 < |x - x_0| < \delta_2$. Di $h$ serve solo la parte destra: $h(x) < l + \varepsilon$.
+4. **L'ipotesi.** La disuguaglianza $g(x) \leq f(x) \leq h(x)$ vale per $0 < |x - x_0| < \delta_3$, per un certo $\delta_3 > 0$.
+5. **Tutto insieme.** Sia $\delta = \min\{\delta_1, \delta_2, \delta_3\}$ (mossa 3). Per $0 < |x - x_0| < \delta$ valgono i punti 2, 3 e 4, e si possono scrivere in fila:
+
+    $$
+    l - \varepsilon < g(x) \leq f(x) \leq h(x) < l + \varepsilon.
+    $$
+
+6. **Conclusione.** Tralasciando i termini intermedi resta $l - \varepsilon < f(x) < l + \varepsilon$, cioè $|f(x) - l| < \varepsilon$. Per l'$\varepsilon$ fissato si è trovato il $\delta$ richiesto; poiché $\varepsilon$ era qualunque, $f \to l$.
 
 !!! tip "Teorema (limitatezza locale)"
     Se $\lim_{x \to c} f(x) = l \in \mathbb{R}$, allora $f$ è limitata in un intorno bucato di $c$.
 
-**Dimostrazione.** Nella definizione di limite si sceglie $\varepsilon = 1$: esiste un intorno bucato di $c$ in cui $|f(x) - l| < 1$, cioè $l - 1 < f(x) < l + 1$. In quell'intorno $f$ ha il minorante $l - 1$ e il maggiorante $l + 1$, quindi è limitata.
+**Idea.** Vicino a $c$ i valori di $f$ stanno vicino a $l$, per esempio a distanza minore di 1: non possono essere né enormi né enormemente negativi.
+
+**Dimostrazione.**
+
+1. **Scelta di $\varepsilon$.** Serve una tolleranza fissa qualunque; si prende $\varepsilon = 1$ (mossa 1). Esiste $\delta > 0$ tale che $|f(x) - l| < 1$ per $0 < |x - x_0| < \delta$.
+2. **Maggiorante e minorante.** Togliendo il modulo, $l - 1 < f(x) < l + 1$ in quell'intorno: $l - 1$ è un minorante e $l + 1$ un maggiorante, quindi $f$ lì è limitata.
+3. **In forma di modulo.** Spesso serve la stima $|f(x)| \leq K$ con una sola costante. Si scrive $f(x) = (f(x) - l) + l$ e si usa la [disuguaglianza triangolare](05-valore-assoluto-e-disequazioni.md#12-disuguaglianza-triangolare):
+
+    $$
+    |f(x)| \leq |f(x) - l| + |l| < 1 + |l|.
+    $$
+
+    Quindi $|f(x)| \leq K$ con $K = |l| + 1$ in tutto l'intorno.
+
+Il teorema dice «in un intorno», non «ovunque»: $f(x) = \dfrac{1}{x}$ tende a 1 per $x \to 1$ ed è limitata vicino a 1, ma non lo è su tutto il suo dominio.
 
 ### 3.1 Infinitesimi, infiniti e funzioni limitate
 
@@ -163,6 +227,14 @@ cioè $|f(x) - l| < \varepsilon$.
     - infinitesima $\times$ limitata $\to 0$;
     - se $f \to +\infty$ e $g$ è limitata, $f + g \to +\infty$;
     - se $f \to +\infty$ e $g \geq k > 0$ vicino a $c$, allora $f g \to +\infty$.
+
+**Dimostrazione della prima regola.** Siano $f \to 0$ e $|g(x)| \leq K$ vicino a $c$.
+
+1. $|f(x)g(x)| = |f(x)|\,|g(x)| \leq K|f(x)|$, cioè $-K|f(x)| \leq f(x)g(x) \leq K|f(x)|$.
+2. Le due funzioni esterne tendono a 0, perché $f \to 0$ (e quindi $|f| \to 0$) e $K$ è una costante.
+3. Per i carabinieri anche la funzione in mezzo tende a 0: $f g \to 0$.
+
+È la stessa dimostrazione vista per le [successioni](09-successioni.md#5-teoremi-sui-limiti).
 
 Esempi:
 
@@ -183,27 +255,53 @@ $$
 
 Con i limiti infiniti valgono le stesse convenzioni e le stesse forme indeterminate viste per le [successioni](09-successioni.md#51-algebra-dei-limiti).
 
-**Dimostrazione del prodotto.** Bisogna mostrare che $|f(x)g(x) - lm|$ diventa piccolo quanto si vuole vicino a $c$. Le informazioni che abbiamo riguardano $|f - l|$ e $|g - m|$: il trucco è far comparire queste due quantità.
+**Dimostrazione della somma.** È la più semplice e mostra il trucco che serve anche per il prodotto: per arrivare a una tolleranza $\varepsilon$ si usano i limiti di partenza con una tolleranza più piccola.
 
-1. Si aggiunge e si toglie $l\,g$, poi si raccoglie:
+1. **Si fissa $\varepsilon$** (mossa 2). La quantità da rendere piccola è $|(f + g) - (l + m)|$; riordinando, $(f - l) + (g - m)$. Per la disuguaglianza triangolare
 
     $$
-    f g - l m = f g - l g + l g - l m = g\,(f - l) + l\,(g - m).
+    |(f + g) - (l + m)| \leq |f - l| + |g - m|.
     $$
 
-2. Per la disuguaglianza triangolare e la proprietà $|ab| = |a|\,|b|$:
+2. **Tolleranza dimezzata.** A destra ci sono due pezzi; se ciascuno è minore di $\tfrac{\varepsilon}{2}$, la somma è minore di $\varepsilon$. Si usano quindi i due limiti con $\tfrac{\varepsilon}{2}$ (mossa 1): $|f(x) - l| < \tfrac{\varepsilon}{2}$ per $0 < |x - x_0| < \delta_1$ e $|g(x) - m| < \tfrac{\varepsilon}{2}$ per $0 < |x - x_0| < \delta_2$.
+3. **Conclusione.** Con $\delta = \min\{\delta_1, \delta_2\}$ (mossa 3), per $0 < |x - x_0| < \delta$:
+
+    $$
+    |(f + g) - (l + m)| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
+    $$
+
+La differenza si dimostra allo stesso modo, perché anche $|(f - g) - (l - m)| \leq |f - l| + |g - m|$.
+
+**Dimostrazione del prodotto.** Bisogna rendere piccolo $|f(x)g(x) - lm|$. Le informazioni che abbiamo riguardano $|f - l|$ e $|g - m|$: il trucco è far comparire queste due quantità.
+
+1. **Si aggiunge e si toglie $l\,g$.** Il valore non cambia, e i termini si raccolgono a due a due:
+
+    $$
+    f g - l m = \underbrace{f g - l g}_{g\,(f - l)} + \underbrace{l g - l m}_{l\,(g - m)}.
+    $$
+
+2. **Disuguaglianza triangolare.** Per $|a + b| \leq |a| + |b|$ e $|ab| = |a|\,|b|$:
 
     $$
     |f g - l m| \leq |g|\,|f - l| + |l|\,|g - m|.
     $$
 
-3. Il fattore $|g|$ non è costante, ma è controllato: per la limitatezza locale esiste $K > 0$ con $|g(x)| \leq K$ in un intorno bucato di $c$. Quindi lì
+3. **Il fattore $|g|$.** Non è costante, ma per la limitatezza locale esiste $K > 0$ (per esempio $K = |m| + 1$) con $|g(x)| \leq K$ per $0 < |x - x_0| < \delta_1$. Lì
 
     $$
     |f g - l m| \leq K\,|f - l| + |l|\,|g - m|.
     $$
 
-4. Fissato $\varepsilon > 0$, vicino a $c$ si ha sia $|f - l| < \varepsilon$ sia $|g - m| < \varepsilon$ (si prende l'intorno più piccolo fra i due). Lì $|f g - l m| < (K + |l|)\,\varepsilon$. Poiché $K + |l|$ è una costante fissa e $\varepsilon$ è arbitrario, la quantità $(K + |l|)\varepsilon$ è piccola quanto si vuole: $f g \to l m$.
+4. **Si fissa $\varepsilon$ e si sceglie la tolleranza giusta.** Se $|f - l|$ e $|g - m|$ sono entrambi minori di un numero $\eta$, il membro destro è minore di $K\eta + |l|\eta = (K + |l|)\,\eta$. Per ottenere esattamente $\varepsilon$ si prende $\eta = \dfrac{\varepsilon}{K + |l|}$, positivo perché $K > 0$. Per i due limiti (mossa 1 con tolleranza $\eta$): $|f(x) - l| < \eta$ per $0 < |x - x_0| < \delta_2$ e $|g(x) - m| < \eta$ per $0 < |x - x_0| < \delta_3$.
+5. **Conclusione.** Con $\delta = \min\{\delta_1, \delta_2, \delta_3\}$ (mossa 3), per $0 < |x - x_0| < \delta$:
+
+    $$
+    |f g - l m| \leq K\,|f - l| + |l|\,|g - m| < K\eta + |l|\eta = (K + |l|)\cdot\frac{\varepsilon}{K + |l|} = \varepsilon.
+    $$
+
+    Quindi $f g \to l m$.
+
+Il valore di $\eta$ si trova facendo il conto a ritroso: si vede che alla fine compare $(K + |l|)$ volte la tolleranza usata, e la si sceglie in modo che il risultato sia proprio $\varepsilon$. Nella somma era successa la stessa cosa con il fattore 2.
 
 ### 3.3 Limite della funzione composta
 
@@ -217,6 +315,16 @@ Con i limiti infiniti valgono le stesse convenzioni e le stesse forme indetermin
     In pratica: si pone $y = g(x)$ e si calcola il limite in $y$.
 
 **Esempio.** $\lim_{x \to +\infty} e^{-x^2}$: con $y = -x^2 \to -\infty$, si ha $e^y \to 0$.
+
+**Dimostrazione ($c = x_0$, $y_0$ e $L$ finiti).** L'idea è passare la tolleranza da una funzione all'altra: $f$ dice quanto deve essere vicino a $y_0$ il punto $y$, e $g$ garantisce che $y = g(x)$ ci arrivi.
+
+1. **Si fissa $\varepsilon > 0$** (mossa 2): bisogna trovare $\delta$ con $|f(g(x)) - L| < \varepsilon$.
+2. **Dal limite di $f$.** Esiste $\sigma > 0$ tale che $|f(y) - L| < \varepsilon$ per tutti gli $y$ con $0 < |y - y_0| < \sigma$.
+3. **Dal limite di $g$, con tolleranza $\sigma$.** Esiste $\delta_1 > 0$ tale che $|g(x) - y_0| < \sigma$ per $0 < |x - x_0| < \delta_1$.
+4. **L'ipotesi $g(x) \neq y_0$.** Vale per $0 < |x - x_0| < \delta_2$.
+5. **Conclusione.** Con $\delta = \min\{\delta_1, \delta_2\}$, per $0 < |x - x_0| < \delta$ il numero $y = g(x)$ verifica $0 < |y - y_0| < \sigma$, cioè la condizione del punto 2. Quindi $|f(g(x)) - L| < \varepsilon$.
+
+L'ipotesi $g(x) \neq y_0$ serve perché il limite di $f$ in $y_0$ non dice nulla sul valore $f(y_0)$. Per esempio, con $f(y) = 0$ per $y \neq 0$, $f(0) = 1$ e $g(x) = 0$ costante: $\lim_{y \to 0} f(y) = 0$, ma $f(g(x)) = f(0) = 1$ per ogni $x$, che tende a 1.
 
 ---
 
