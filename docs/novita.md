@@ -17,6 +17,7 @@ e si possono cancellare anche da questo file.
 
 - Analisi, [capitolo 10](analisi/10-limiti-di-funzioni.md#3-teoremi-sui-limiti): le dimostrazioni dei teoremi sui limiti (unicità, permanenza del segno, carabinieri, limitatezza locale, prodotto) sono riscritte con un'idea iniziale a parole, i passaggi numerati e il perché di ogni scelta di ε e δ. Un riquadro spiega le tre mosse che tornano in tutte le dimostrazioni.
 - Nuove dimostrazioni per il confronto (anche con limiti infiniti), la somma, «infinitesima per limitata», il cambio di variabile (con un esempio che mostra perché serve l'ipotesi $g(x) \neq y_0$) e il collegamento fra limiti di funzioni e di successioni.
+- La permanenza del segno usa come tolleranza la distanza di $l$ da 0 ($\varepsilon = |l|$), che rende il ragionamento più diretto; un riquadro spiega quando conviene la scelta $\varepsilon = |l|/2$ dei libri.
 
 ## 17 dicembre 2026 · Definizioni anche a parole
 

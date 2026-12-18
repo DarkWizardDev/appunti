@@ -149,21 +149,24 @@ Con un limite infinito il ragionamento è lo stesso. Per esempio, se fosse $f \t
 !!! tip "Teorema (permanenza del segno)"
     Se $\lim_{x\to c} f(x) = l > 0$ (oppure $+\infty$), allora $f(x) > 0$ in un intorno bucato di $c$. Analogamente per $l < 0$.
 
-**Idea.** Se $f(x)$ si avvicina a un numero positivo $l$, vicino a $c$ i valori non possono essere negativi o nulli: per arrivare a 0 dovrebbero allontanarsi da $l$ di almeno $l$. Basta quindi una tolleranza più piccola di $l$.
+**Idea.** Se $f(x)$ si avvicina a un numero positivo $l$, vicino a $c$ i valori non possono essere negativi o nulli: per arrivare a 0 dovrebbero allontanarsi da $l$ di almeno $l$, cioè di tutta la distanza fra $l$ e 0. Basta quindi prendere come tolleranza proprio questa distanza.
 
 **Dimostrazione ($l$ finito e positivo).**
 
-1. **Scelta di $\varepsilon$.** Si vuole che tutta la fascia $(l - \varepsilon, l + \varepsilon)$ stia a destra di 0, cioè $l - \varepsilon \geq 0$: va bene qualunque $\varepsilon$ fra 0 e $l$. Si prende $\varepsilon = \tfrac{l}{2}$, positivo perché $l > 0$ (mossa 1).
-2. **Il limite.** Esiste $\delta > 0$ tale che $|f(x) - l| < \tfrac{l}{2}$ per $0 < |x - x_0| < \delta$.
-3. **Si toglie il modulo.** $|f(x) - l| < \tfrac{l}{2}$ vuol dire $-\tfrac{l}{2} < f(x) - l < \tfrac{l}{2}$; aggiungendo $l$ a tutti e tre i membri:
+1. **Scelta di $\varepsilon$.** La distanza di $l$ da 0 è $|l| = l$. Si prende $\varepsilon = l$, positivo perché $l > 0$ (mossa 1). La fascia attorno a $l$ è allora $(l - l,\ l + l) = (0,\ 2l)$: comincia esattamente in 0, e 0 resta fuori perché l'intervallo è aperto.
+2. **Il limite.** Esiste $\delta > 0$ tale che $|f(x) - l| < l$ per $0 < |x - x_0| < \delta$.
+3. **Si toglie il modulo.** $|f(x) - l| < l$ vuol dire $-l < f(x) - l < l$; aggiungendo $l$ a tutti e tre i membri:
 
     $$
-    \frac{l}{2} < f(x) < \frac{3l}{2}.
+    0 < f(x) < 2l.
     $$
 
-4. **Conclusione.** La parte sinistra dice che $f(x) > \tfrac{l}{2} > 0$ per tutti gli $x$ con $0 < |x - x_0| < \delta$.
+4. **Conclusione.** La parte sinistra dice che $f(x) > 0$ per tutti gli $x$ con $0 < |x - x_0| < \delta$.
 
-**Altri casi.** Se $l = +\infty$, la definizione con la soglia $A = 0$ dice già che vicino a $c$ si ha $f(x) > 0$. Se $l < 0$ si sceglie $\varepsilon = \tfrac{|l|}{2}$ e si usa la parte destra: $f(x) < l + \tfrac{|l|}{2} = \tfrac{l}{2} < 0$.
+**Altri casi.** Se $l = +\infty$, la definizione con la soglia $A = 0$ dice già che vicino a $c$ si ha $f(x) > 0$. Se $l < 0$ si sceglie di nuovo la distanza da 0, $\varepsilon = |l| = -l$, e si usa la parte destra: $f(x) < l + |l| = 0$.
+
+!!! note "Con ε = |l|/2"
+    Molti libri scelgono $\varepsilon = \tfrac{|l|}{2}$. Il ragionamento è lo stesso, ma si ottiene un'informazione in più: per $l > 0$ i passaggi danno $\tfrac{l}{2} < f(x) < \tfrac{3l}{2}$, cioè $f(x)$ non solo è positivo, ma resta **lontano da 0**, sopra $\tfrac{l}{2}$. Serve quando si deve dividere per $f$: per esempio, per il limite di un quoziente bisogna sapere che $\tfrac{1}{|g(x)|}$ non diventa enorme, e da $|g(x)| > \tfrac{|m|}{2}$ segue $\tfrac{1}{|g(x)|} < \tfrac{2}{|m|}$.
 
 La forma contronominale è altrettanto utile: **se $f(x) \geq 0$ in un intorno bucato di $c$ ed esiste $\lim_{x \to c} f(x) = l$, allora $l \geq 0$.** Infatti, se fosse $l < 0$, per il teorema si avrebbe $f(x) < 0$ vicino a $c$, contro l'ipotesi.
 
