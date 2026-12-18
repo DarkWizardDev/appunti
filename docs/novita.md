@@ -13,6 +13,11 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 18 dicembre 2026 · Teoremi sui limiti passo per passo
+
+- Analisi, [capitolo 10](analisi/10-limiti-di-funzioni.md#3-teoremi-sui-limiti): le dimostrazioni dei teoremi sui limiti (unicità, permanenza del segno, carabinieri, limitatezza locale, prodotto) sono riscritte con un'idea iniziale a parole, i passaggi numerati e il perché di ogni scelta di ε e δ. Un riquadro spiega le tre mosse che tornano in tutte le dimostrazioni.
+- Nuove dimostrazioni per il confronto (anche con limiti infiniti), la somma, «infinitesima per limitata», il cambio di variabile (con un esempio che mostra perché serve l'ipotesi $g(x) \neq y_0$) e il collegamento fra limiti di funzioni e di successioni.
+
 ## 17 dicembre 2026 · Definizioni anche a parole
 
 - Analisi, capitoli sulle [funzioni](analisi/06-funzioni.md#3-iniettivita-e-suriettivita) e su [composizione e inversa](analisi/07-composizione-e-inversa.md#2-funzione-inversa): accanto a ogni definizione scritta con i simboli logici c'è la stessa definizione detta a parole, con un esempio. Immagine, controimmagine, iniettività, suriettività e biiettività hanno anche una tabella riassuntiva e un disegno a frecce.
