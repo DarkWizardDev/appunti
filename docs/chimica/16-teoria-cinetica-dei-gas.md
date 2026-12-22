@@ -151,18 +151,17 @@ L'energia cinetica media è fissata dalla temperatura, ma le singole molecole no
     </g>
   </g>
   <g fill="currentColor" font-size="12" font-family="sans-serif">
-    <text x="4" y="24">frazione</text>
-    <text x="4" y="38">di molecole</text>
+    <text x="56" y="20">frazione di molecole</text>
     <text x="46" y="228">0</text>
     <text x="127" y="228">400</text>
     <text x="215" y="228">800</text>
     <text x="300" y="228">1200</text>
     <text x="388" y="228">1600</text>
     <text x="300" y="246">velocità (m/s)</text>
-    <text x="168" y="30">300 K</text>
+    <text x="182" y="40">300 K</text>
     <text x="232" y="104">1000 K</text>
-    <text x="112" y="196" font-size="10">u_mp</text>
-    <text x="166" y="196" font-size="10">u_rms</text>
+    <text x="112" y="196" font-size="10">u<tspan dy="3" font-size="8">mp</tspan></text>
+    <text x="166" y="196" font-size="10">u<tspan dy="3" font-size="8">rms</tspan></text>
   </g>
 </svg>
 <figcaption>Distribuzione delle velocità delle molecole di N₂ a 300 K (linea continua) e a 1000 K (tratteggio). Le linee verticali sottili segnano, a 300 K, la velocità più probabile, quella media e quella quadratica media.</figcaption>

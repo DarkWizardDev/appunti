@@ -387,7 +387,7 @@ Secondo la **teoria dello stato di transizione**, nel passaggio da reagenti a pr
     <text x="72" y="168">reagenti</text>
     <text x="345" y="218">prodotti</text>
     <text x="392" y="179">ΔH</text>
-    <text x="210" y="141" text-anchor="middle" font-size="11">con catalizzatore</text>
+    <text x="226" y="142" text-anchor="middle" font-size="10">con catalizzatore</text>
   </g>
 </svg>
 <figcaption>Profilo energetico di una reazione esotermica. Per arrivare ai prodotti le molecole devono superare la barriera Eₐ, che ha in cima il complesso attivato. Il catalizzatore (tratteggio) offre un percorso con una barriera più bassa, Eₐ′; reagenti, prodotti e ΔH restano gli stessi.</figcaption>

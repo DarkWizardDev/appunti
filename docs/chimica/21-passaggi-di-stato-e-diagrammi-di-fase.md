@@ -184,7 +184,7 @@ Una sostanza oltre il punto critico è un **fluido supercritico**. Come un gas s
       <text x="200" y="30">punto critico: 374 °C; 218 atm</text>
       <text x="100" y="130">0 °C</text>
       <text x="254" y="128">100 °C</text>
-      <text x="40" y="200">sublimazione</text>
+      <text x="92" y="214">sublimazione</text>
       <text x="290" y="96">evaporazione</text>
       <text x="122" y="35">fusione</text>
     </g>

@@ -291,8 +291,8 @@ Come si legge:
     <line x1="300" y1="142.6" x2="300" y2="182.8" stroke-width="1.2"/>
     <polyline stroke-width="1.2" points="296,148.6 300,140.6 304,148.6"/>
     <polyline stroke-width="1.2" points="296,176.8 300,184.8 304,176.8"/>
-    <polyline stroke-width="1" stroke-dasharray="2 3" points="206,139.6 300,139.6"/>
-    <polyline stroke-width="1" stroke-dasharray="2 3" points="206,185.8 300,185.8"/>
+    <polyline stroke-width="1" stroke-dasharray="2 3" points="264,139.6 300,139.6"/>
+    <polyline stroke-width="1" stroke-dasharray="2 3" points="264,185.8 300,185.8"/>
   </g>
   <g fill="currentColor" font-family="sans-serif" font-size="12">
     <text x="188" y="37.4" text-anchor="end">F₂ / F⁻</text>

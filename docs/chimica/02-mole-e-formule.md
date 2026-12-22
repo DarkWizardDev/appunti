@@ -99,8 +99,8 @@ dove $n$ è il numero di moli, $m$ la massa in grammi, $M$ la massa molare in g/
 flowchart LR
     m["massa (g)"] -- "÷ M" --> n["moli"]
     n -- "× M" --> m
-    n -- "× N_A" --> N["particelle"]
-    N -- "÷ N_A" --> n
+    n -- "× N<sub>A</sub>" --> N["particelle"]
+    N -- "÷ N<sub>A</sub>" --> n
 ```
 
 La massa molare serve per passare dalla bilancia ai calcoli; il numero di Avogadro per passare dai calcoli al numero di particelle che reagiscono davvero.

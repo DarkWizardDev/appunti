@@ -24,13 +24,13 @@ I composti organici si dividono in due grandi gruppi.
 flowchart TD
     O["Composti organici"] --> I["Idrocarburi<br/>solo C e H"]
     O --> D["Derivati degli idrocarburi<br/>con un gruppo funzionale"]
-    I --> AL["Alifatici"]
-    I --> AR["Aromatici<br/>benzene e derivati"]
+    I ---> AR["Aromatici<br/>benzene e derivati"]
+    I --> AL["Alifatici<br/>senza anello benzenico"]
     AL --> A1["Alcani CₙH₂ₙ₊₂<br/>solo legami singoli"]
     AL --> A2["Alcheni CₙH₂ₙ<br/>un doppio legame"]
     AL --> A3["Alchini CₙH₂ₙ₋₂<br/>un triplo legame"]
     AL --> A4["Ciclici<br/>catene chiuse ad anello"]
-    D --> G["Alcoli, eteri, aldeidi, chetoni,<br/>acidi carbossilici, esteri, ammine, ammidi…"]
+    D ---> G["Alcoli, eteri, aldeidi,<br/>chetoni, acidi, esteri,<br/>ammine, ammidi…"]
 ```
 
 ---
