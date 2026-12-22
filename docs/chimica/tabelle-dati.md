@@ -3,7 +3,7 @@
 Due tabelle da tenere a portata di mano per gli esercizi: i potenziali standard di riduzione, per l'elettrochimica, e le entalpie standard di formazione, per la termochimica. I capitoli riportano solo una selezione di questi valori, a volte arrotondati.
 
 !!! warning "Attenzione"
-    Tabelle diverse riportano valori che possono differire di qualche centesimo di volt o di qualche decimo di kJ/mol, perché provengono da misure o compilazioni diverse. Negli esercizi si usano i valori della tabella fornita con il testo; le differenze sul risultato finale sono piccole, ma conviene sapere da dove vengono.
+    Tabelle diverse riportano valori che possono differire di qualche centesimo di volt o di qualche decimo di kJ/mol (a volte di circa 1 kJ/mol, come per HCl e HBr), perché provengono da misure o compilazioni diverse. Negli esercizi si usano i valori della tabella fornita con il testo; le differenze sul risultato finale sono piccole, ma conviene sapere da dove vengono.
 
 ---
 
@@ -92,6 +92,9 @@ $\Delta H°_f$ in kJ/mol. Per gli elementi nella loro forma più stabile (O₂, 
 | H₂O(g) | −241,8 | SiO₂(s) | −910,9 |
 | H₂O(l) | −285,8 | ZnO(s) | −348,3 |
 | H₂S(g) | −20,50 | | |
+
+!!! warning "Attenzione"
+    Per CS₂(g) le raccolte di dati più usate danno circa +117 kJ/mol, molto meno dei +280,3 riportati qui: +280 è il valore di CS(g). Fuori da un esercizio che fornisce esplicitamente +280,3, per il disolfuro di carbonio gassoso conviene usare +117.
 
 ### 2.2 Composti organici
 

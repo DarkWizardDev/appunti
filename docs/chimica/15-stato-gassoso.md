@@ -65,7 +65,7 @@ $$
 **L'esperienza di Torricelli.** Anche l'aria ha un peso: su ogni superficie preme la colonna d'aria che le sta sopra. Evangelista Torricelli (1608-1647) riempì di mercurio un tubo di vetro chiuso a un'estremità e lo capovolse in una vaschetta di mercurio. Il mercurio nel tubo scese solo in parte, lasciando in cima il vuoto, e si fermò a 760 mm sopra la superficie della vaschetta. A sostenere la colonna è la pressione dell'aria sulla superficie libera del mercurio. La pressione atmosferica standard, al livello del mare, è proprio quella che sostiene 760 mm di mercurio:
 
 $$
-P = \rho\,g\,h = 13{,}6 \times 10^{3}\ \text{kg/m}^3 \times 9{,}81\ \text{m/s}^2 \times 0{,}760\ \text{m} = 1{,}013 \times 10^{5}\ \text{Pa}
+P = \rho\,g\,h = 13{,}6 \times 10^{3}\ \text{kg/m}^3 \times 9{,}81\ \text{m/s}^2 \times 0{,}760\ \text{m} \approx 1{,}01 \times 10^{5}\ \text{Pa}
 $$
 
 !!! tip "Da ricordare: le equivalenze"
@@ -259,7 +259,7 @@ La densità di un gas è proporzionale alla sua massa molare, aumenta con la pre
 1. $M = dRT/P = 2{,}86 \times 0{,}08206 \times 273{,}15 / 1{,}00 = 64{,}1$ g/mol.
 2. Fra i gas comuni, 64 g/mol è la massa molare del diossido di zolfo SO₂ (32,07 + 2 × 16,00 = 64,07).
 
-**Risultato.** M ≈ 64 g/mol: è compatibile con SO₂, più del doppio più denso dell'aria.
+**Risultato.** M ≈ 64 g/mol: è compatibile con SO₂, che ha una densità più che doppia di quella dell'aria.
 
 ---
 
@@ -475,7 +475,7 @@ A temperatura ambiente la CO₂ ($T_c$ = 31 °C) è un vapore e si vende liquida
 2. Un gas occupa 2,0 L a 27 °C. A pressione costante viene scaldato a 327 °C. Nuovo volume? Di quanto è aumentata la temperatura in °C, e di quanto il volume?
 
     ??? question "Soluzione"
-        $V_2 = 2{,}0 \times 600{,}15 / 300{,}15 \approx 4{,}0$ L. La temperatura in °C è aumentata di 12 volte, il volume è solo raddoppiato, come la temperatura in kelvin.
+        $V_2 = 2{,}0 \times 600{,}15 / 300{,}15 \approx 4{,}0$ L. La temperatura in °C è diventata circa 12 volte più grande, il volume è solo raddoppiato, come la temperatura in kelvin.
 
 3. Uno pneumatico è a 2,2 bar a 20 °C. Dopo un lungo viaggio la temperatura dell'aria interna è 60 °C. Trascurando la dilatazione dello pneumatico, quanto vale la pressione?
 
@@ -527,7 +527,7 @@ A temperatura ambiente la CO₂ ($T_c$ = 31 °C) è un vapore e si vende liquida
 6. Quanti litri di CO₂, misurati a 25 °C e 1,00 atm, si producono bruciando 100 g di metano?
 
     ??? question "Soluzione"
-        CH₄ + 2 O₂ → CO₂ + 2 H₂O. Moli di CH₄: 100/16,04 = 6,23 mol, uguali alle moli di CO₂. $V = 6{,}23 \times 0{,}08206 \times 298{,}15 / 1{,}00 = 152$ L.
+        CH₄ + 2 O₂ → CO₂ + 2 H₂O. Moli di CH₄: 100/16,04 = 6,234 mol, uguali alle moli di CO₂. $V = 6{,}234 \times 0{,}08206 \times 298{,}15 / 1{,}00 = 153$ L.
 
 ### Gas reali
 

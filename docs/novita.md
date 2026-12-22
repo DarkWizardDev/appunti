@@ -13,6 +13,12 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 22 dicembre 2026 · Chimica ricontrollata da cima a fondo
+
+- Tutti i capitoli di [chimica](chimica/index.md) riletti, con i conti e gli esercizi rifatti. Corretti alcuni punti di teoria: la scala delle [forze intermolecolari](chimica/17-forze-intermolecolari.md#6-una-scala-delle-forze), la [polarità](chimica/11-geometria-e-ibridazione.md#5-polarita-e-geometria) delle molecole con coppie solitarie, la [solubilità della CO₂](chimica/19-soluzioni-e-concentrazioni.md#5-i-gas-nei-liquidi-la-legge-di-henry), l'[entalpia di sublimazione](chimica/21-passaggi-di-stato-e-diagrammi-di-fase.md#2-le-entalpie-di-transizione) dell'acqua, lo smog e i PFAS.
+- Corretti alcuni risultati numerici e un esercizio di [elettrolisi](chimica/30-elettrolisi.md#leggi-di-faraday); nuovo avviso sulla velocità a cui si riferisce la costante *k* nelle [leggi integrate](chimica/24-cinetica-chimica.md#5-concentrazione-e-tempo-le-leggi-integrate). Nelle [tabelle di dati](chimica/tabelle-dati.md#21-composti-inorganici) una nota segnala un valore anomalo per CS₂.
+- Sistemati i passaggi numerati che in alcuni esempi non apparivano come elenco.
+
 ## 18 dicembre 2026 · Teoremi sui limiti passo per passo
 
 - Analisi, [capitolo 10](analisi/10-limiti-di-funzioni.md#3-teoremi-sui-limiti): le dimostrazioni dei teoremi sui limiti (unicità, permanenza del segno, carabinieri, limitatezza locale, prodotto) sono riscritte con un'idea iniziale a parole, i passaggi numerati e il perché di ogni scelta di ε e δ. Un riquadro spiega le tre mosse che tornano in tutte le dimostrazioni.

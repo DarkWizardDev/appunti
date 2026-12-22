@@ -134,8 +134,8 @@ Procedura: rompi idealmente ogni legame, sposta tutti gli elettroni di legame da
 | 6 | Alogeni: −1 nei composti binari con metalli e con H; positivi (+1, +3, +5, +7) quando sono legati all'ossigeno. | NaCl → Cl = −1; HClO₄ → Cl = +7 |
 | 7 | Bilancio di carica: la somma dei n.o. è 0 in una specie neutra ed è uguale alla carica in uno ione poliatomico. | È la regola che si usa per ricavare il n.o. incognito. |
 
-!!! info "Approfondimento: l'unica eccezione dell'ossigeno"
-    C'è un solo caso in cui l'ossigeno ha numero di ossidazione positivo: il difluoruro di ossigeno OF₂, dove O = +2. Il motivo è che il fluoro è l'unico elemento più elettronegativo dell'ossigeno. Per la stessa ragione il fluoro ha solo n.o. −1 nei composti (e 0 allo stato elementare): non c'è nulla di più elettronegativo di lui, quindi non può mai cedere elettroni.
+!!! info "Approfondimento: quando l'ossigeno è positivo"
+    L'ossigeno ha numero di ossidazione positivo solo quando è legato al fluoro: nel difluoruro di ossigeno OF₂, dove O = +2, e nel più raro O₂F₂, dove O = +1. Il motivo è che il fluoro è l'unico elemento più elettronegativo dell'ossigeno. Per la stessa ragione il fluoro ha solo n.o. −1 nei composti (e 0 allo stato elementare): non c'è nulla di più elettronegativo di lui, quindi non può mai cedere elettroni.
 
 ### 3.3 Perché i gruppi 1 e 2 hanno un solo stato di ossidazione
 
@@ -330,7 +330,9 @@ Gli **idrossidi** nascono dalla reazione di un ossido basico con l'acqua e conte
 | --- | --- | --- |
 | NaOH | idrossido di sodio | Na₂O + H₂O → 2 NaOH |
 | Ca(OH)₂ | diidrossido di calcio | CaO + H₂O → Ca(OH)₂ |
-| Al(OH)₃ | triidrossido di alluminio | Al₂O₃ + 3 H₂O → 2 Al(OH)₃ |
+| Al(OH)₃ | triidrossido di alluminio | Al₂O₃ + 3 H₂O → 2 Al(OH)₃ (solo formale) |
+
+L'ultima equazione serve a capire da quale ossido deriva l'idrossido, ma l'allumina è insolubile e con l'acqua non reagisce in modo apprezzabile: Al(OH)₃ si prepara aggiungendo una base a una soluzione di un sale di alluminio.
 
 ### 6.3 Anidridi e ossiacidi
 
@@ -386,7 +388,7 @@ Con **NOₓ** si indica genericamente la miscela di NO e NO₂ emessa dalle comb
 !!! tip "Da ricordare: meta, piro, orto"
     Alcune anidridi possono addizionare una, due o tre molecole d'acqua e dare acidi diversi. I prefissi dicono quante: meta- = 1, piro- = 2, orto- = 3. Il caso più importante è il fosforo: «acido fosforico» senza altre specificazioni significa sempre l'ortofosforico, H₃PO₄.
 
-**Nomenclatura IUPAC degli ossiacidi.** La IUPAC tratta gli ossiacidi o come acidi o come sali dell'idrogeno: H₃PO₃ può essere chiamato acido triossofosforico oppure triossofosfato di idrogeno. È rigoroso, ma nella pratica quasi nessuno lo usa.
+**Nomenclatura IUPAC degli ossiacidi.** La IUPAC tratta gli ossiacidi o come acidi o come sali dell'idrogeno: H₃PO₃ può essere chiamato acido triossofosforico(III) oppure triossofosfato(III) di idrogeno, dove il numero romano distingue il fosforo +3 da quello +5. È rigoroso, ma nella pratica quasi nessuno lo usa.
 
 ### 6.4 Idruri, idracidi, perossidi
 
@@ -464,7 +466,7 @@ Il cemento si produce allo stesso modo, su scala industriale: si scaldano rocce 
 
 Il colore rossiccio della cappa di smog nelle giornate senza vento e con sole è dovuto all'NO₂ (il suo dimero N₂O₄ è invece incolore). Le città chiuse fra montagne e colline favoriscono il ristagno dell'aria, come il bacino di Los Angeles, dove lo smog fotochimico fu identificato e studiato per la prima volta.
 
-Il punto chiave è che la tossicità non è la semplice somma degli inquinanti emessi (idrocarburi incombusti, particolato, ossidi di azoto, monossido di carbonio), già tossici di per sé. In atmosfera gli ossidi di azoto reagiscono per via fotochimica con gli idrocarburi aromatici adsorbiti sul particolato, formando composti come i **perossiacilnitrati (PAN)**. Questi restano attaccati al particolato, che è così fine da penetrare negli alveoli polmonari e depositarvisi. È una causa importante di mortalità prematura nelle aree urbane.
+Il punto chiave è che la tossicità non è la semplice somma degli inquinanti emessi (idrocarburi incombusti, particolato, ossidi di azoto, monossido di carbonio), già tossici di per sé. In atmosfera, sotto la luce del sole, gli ossidi di azoto reagiscono con gli idrocarburi volatili e formano inquinanti nuovi, detti secondari: l'**ozono** e i **perossiacilnitrati (PAN)**, gas ossidanti che irritano gli occhi e le vie respiratorie. A questi si aggiunge il particolato più fine, che penetra fino agli alveoli polmonari e porta con sé le sostanze adsorbite sulla sua superficie. L'inquinamento dell'aria è una causa importante di mortalità prematura nelle aree urbane.
 
 Le leve per ridurlo sono l'elettrificazione dei trasporti, la coibentazione degli edifici e la riduzione del riscaldamento: uscire dagli idrocarburi non serve solo contro l'effetto serra, ma anche contro questo inquinamento diretto.
 
@@ -480,7 +482,7 @@ I **PFAS** (sostanze per- e polifluoroalchiliche) sono composti a catena carboni
 
 Si usano nei rivestimenti antiaderenti (il PTFE delle pentole), nei tessuti tecnici idrorepellenti, nelle schiume antincendio e negli imballaggi.
 
-Il problema è proprio la loro virtù: niente li metabolizza e niente li degrada (persino la cellulosa viene digerita da alcuni funghi; i PFAS no). Si accumulano quindi nell'ambiente e negli organismi. E una sostanza che non ha voglia di reagire con nulla è anche difficilissima da separare: i carboni attivi funzionano sfruttando proprio la tendenza delle sostanze a legarsi, che qui manca. Per questo la bonifica delle acque contaminate è tecnicamente ardua. Era un esito prevedibile: un composto che niente degrada, se sfugge nell'ambiente, ci resta.
+Il problema è proprio la loro virtù: niente li metabolizza e niente li degrada (persino la cellulosa viene digerita da alcuni funghi; i PFAS no). Si accumulano quindi nell'ambiente e negli organismi. Anche toglierli dall'acqua è difficile: i carboni attivi trattengono abbastanza bene i PFAS a catena lunga, molto meno quelli a catena corta, e in ogni caso li spostano sul filtro senza distruggerli. Per questo la bonifica delle acque contaminate è tecnicamente ardua. Era un esito prevedibile: un composto che niente degrada, se sfugge nell'ambiente, ci resta.
 
 ### 7.6 Manganese e fotosintesi
 

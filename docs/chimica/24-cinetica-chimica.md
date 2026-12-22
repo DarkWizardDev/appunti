@@ -155,6 +155,9 @@ Leggere le unità di una costante di velocità basta quindi a capire l'ordine de
 
 La legge cinetica lega la velocità alle concentrazioni. Spesso però interessa altro: quanto reagente resta dopo un certo tempo, o quanto tempo serve per consumarne una certa parte. Per una reazione del tipo A → prodotti con un solo reagente, la legge cinetica si può integrare e dà la concentrazione in funzione del tempo. Il risultato cambia con l'ordine.
 
+!!! warning "Attenzione"
+    In questa sezione $v$ è la velocità con cui si consuma A, $v = -\Delta[A]/\Delta t$, e $k$ si riferisce a quella. Se la reazione è scritta 2 A → prodotti e si usa la velocità unica del §3.3, divisa per il coefficiente, la costante $k$ risulta la metà e nelle formule integrate va messo $2k$ al posto di $k$. Quando un testo dà il valore di $k$, conviene controllare a quale velocità si riferisce.
+
 ### 5.1 Ordine zero
 
 La velocità non dipende dalla concentrazione del reagente: $v = k[A]^0 = k$. La concentrazione cala allo stesso ritmo dall'inizio alla fine, in linea retta:
@@ -233,7 +236,7 @@ $$t = \frac{-\ln 0{,}10}{k} = \frac{2{,}303}{6{,}0\cdot10^{-4}\ \text{s}^{-1}} =
 
 Il decadimento dei nuclei radioattivi è un processo del primo ordine: ogni nucleo ha la stessa probabilità di decadere in un certo intervallo, e il numero di nuclei che decadono è proporzionale a quanti ce ne sono. Per questo gli isotopi radioattivi si descrivono con il loro tempo di dimezzamento, che non dipende dalla quantità iniziale.
 
-- Lo iodio-131, usato in medicina nucleare per la tiroide, ha $t_{1/2} = 8{,}0$ giorni. Dopo 30 giorni ne resta $e^{-(0{,}693/8{,}0)\times30} \approx 0{,}075$, cioè il 7,5 %.
+- Lo iodio-131, usato in medicina nucleare per la tiroide, ha $t_{1/2} = 8{,}0$ giorni. Dopo 30 giorni ne resta $e^{-(0{,}693/8{,}0)\times30} \approx 0{,}074$, cioè il 7,4 %.
 - Il carbonio-14 ha $t_{1/2} \approx 5730$ anni. Gli organismi viventi ne hanno una frazione costante, scambiando carbonio con l'ambiente; dopo la morte il ¹⁴C decade senza essere rimpiazzato. Misurando la frazione rimasta si data il reperto: è la **datazione al radiocarbonio**. Un legno che conserva il 40 % del ¹⁴C iniziale ha $t = 5730 \times \ln(1/0{,}40)/\ln 2 \approx 7600$ anni.
 
 ### 5.4 Secondo ordine
@@ -463,7 +466,7 @@ $$\ln\frac{k_3}{k_1} = \frac{9{,}96\cdot10^{4}}{8{,}314}\left(\frac{1}{298{,}15}
 
 **Risultato.** $E_a \approx 100$ kJ/mol; a 60 °C $k \approx 1{,}4\cdot10^{-3}$ s⁻¹, circa 70 volte più che a 25 °C.
 
-La stessa equazione spiega due fatti di cucina. In una pentola a pressione l'acqua bolle a circa 120 °C invece che a 100 °C; per un processo con $E_a$ intorno a 60 kJ/mol la velocità aumenta di $e^{(60\,000/8{,}314)(1/373 - 1/393)} \approx 2{,}7$ volte, e i tempi di cottura si riducono a circa un terzo. Al contrario, in frigorifero a 4 °C le reazioni che guastano il cibo, con energie di attivazione simili, vanno molte volte più piano che a temperatura ambiente.
+La stessa equazione spiega due fatti di cucina. In una pentola a pressione l'acqua bolle a circa 120 °C invece che a 100 °C; per un processo con $E_a$ intorno a 60 kJ/mol la velocità aumenta di $e^{(60\,000/8{,}314)(1/373 - 1/393)} \approx 2{,}7$ volte, e i tempi di cottura si riducono a circa un terzo. Al contrario, in frigorifero a 4 °C le reazioni che guastano il cibo, con energie di attivazione simili, vanno circa quattro volte più piano che a temperatura ambiente.
 
 ## 9. La catalisi
 

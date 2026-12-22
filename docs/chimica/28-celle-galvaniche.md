@@ -510,7 +510,7 @@ In pratica il pH si misura con l'**elettrodo a vetro**: un bulbo di vetro specia
 
 $$E = \text{costante} + 0{,}0592\cdot\text{pH}$$
 
-La costante raccoglie i potenziali dei riferimenti e della membrana, cambia da uno strumento all'altro e anche nel tempo. Per questo il pH-metro si **tara** ogni volta con due o tre soluzioni tampone di pH noto. Ciò che conta è la pendenza: 59 mV per ogni unità di pH.
+Il segno più vale quando si misura il potenziale del riferimento esterno rispetto all'elettrodo a vetro; collegando i due elettrodi al contrario il segno si inverte, perché il potenziale dell'elettrodo a vetro in sé diminuisce al crescere del pH, come quello dell'elettrodo a idrogeno. La costante raccoglie i potenziali dei riferimenti e della membrana, cambia da uno strumento all'altro e anche nel tempo. Per questo il pH-metro si **tara** ogni volta con due o tre soluzioni tampone di pH noto. Ciò che conta è la pendenza: 59 mV per ogni unità di pH.
 
 ---
 

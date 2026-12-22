@@ -1,6 +1,6 @@
 # Equazioni chimiche e stechiometria
 
-Come si scrive e si bilancia un'equazione chimica, e come la si usa per calcolare quanto reagente serve e quanto prodotto si ottiene: rapporti molari, reagente limitante, resa e purezza. In questo capitolo le reazioni sono quelle in cui i numeri di ossidazione non cambiano; le ossidoriduzioni hanno un capitolo a parte.
+Come si scrive e si bilancia un'equazione chimica, e come la si usa per calcolare quanto reagente serve e quanto prodotto si ottiene: rapporti molari, reagente limitante, resa e purezza. Qui si bilancia per tentativi ordinati: il metodo basta per le reazioni in cui i numeri di ossidazione non cambiano e per le ossidoriduzioni più semplici, come le combustioni. Per le altre serve contare gli elettroni, e se ne occupa il capitolo sulle [reazioni redox](../chimica/04-reazioni-redox.md).
 
 !!! note "Prerequisiti"
     [Nomenclatura e numero di ossidazione](../chimica/01-nomenclatura.md) · [La mole e le formule](../chimica/02-mole-e-formule.md)
@@ -42,7 +42,7 @@ Di solito si scrive prima la reazione senza coefficienti, solo per dichiarare ch
     1. **Conservazione della massa.** Il numero di atomi di ogni elemento è lo stesso a sinistra e a destra della freccia: nulla si crea e nulla si distrugge.
     2. **Conservazione della carica.** La somma algebrica delle cariche dei reagenti è uguale a quella dei prodotti. Se a sinistra il totale è +2, a destra deve essere +2.
 
-Queste due condizioni, e solo queste, permettono di bilanciare qualunque reazione in cui i numeri di ossidazione non cambiano.
+Queste due condizioni, e solo queste, permettono di bilanciare le reazioni in cui i numeri di ossidazione non cambiano. Nelle ossidoriduzioni si aggiunge il bilancio degli elettroni, che nei casi più semplici torna da solo.
 
 ---
 
@@ -68,12 +68,15 @@ Nelle formule si scrive sempre prima l'elemento più elettropositivo: NaCl, non 
 1. Metallo (ferro): 1 a sinistra, 2 a destra → coefficiente 2 su Fe(OH)₃.
 
     2 Fe(OH)₃ + H₂SO₄ → Fe₂(SO₄)₃ + H₂O
+
 2. Non metallo (zolfo): 1 a sinistra, 3 a destra → coefficiente 3 su H₂SO₄.
 
     2 Fe(OH)₃ + 3 H₂SO₄ → Fe₂(SO₄)₃ + H₂O
+
 3. Idrogeno: a sinistra 2 × 3 + 3 × 2 = 12, a destra 2 → coefficiente 6 su H₂O.
 
     2 Fe(OH)₃ + 3 H₂SO₄ → Fe₂(SO₄)₃ + 6 H₂O
+
 4. Ossigeno (verifica): a sinistra 2 × 3 + 3 × 4 = 18; a destra 3 × 4 + 6 = 18.
 
 **Risultato.** 2 Fe(OH)₃ + 3 H₂SO₄ → Fe₂(SO₄)₃ + 6 H₂O
@@ -90,6 +93,7 @@ Nota la dinamica: il metallo impone il primo coefficiente, il non metallo il sec
 2. Idrogeno: a sinistra 2, a destra 1 + 2 = 3. L'idrogeno gassoso esce a coppie (H₂), e un numero dispari di atomi non si può sistemare con coefficienti interi: si raddoppia tutto quello che contiene idrogeno.
 
     Na + 2 H₂O → 2 NaOH + H₂
+
 3. Il sodio ora è sbilanciato (1 contro 2): coefficiente 2 su Na.
 4. Verifica: Na 2 = 2; H 4 = 2 + 2; O 2 = 2.
 
@@ -113,9 +117,11 @@ Lo stesso problema si presenta con l'ossigeno molecolare. Il sodio brucia all'ar
 3. Cariche: a sinistra +2, a destra +1 → coefficiente 2 su NH₄⁺.
 
     Cu²⁺ + NH₃ + H₂O → Cu(OH)₂ + 2 NH₄⁺
+
 4. L'azoto ora è sbilanciato: coefficiente 2 su NH₃.
 
     Cu²⁺ + 2 NH₃ + H₂O → Cu(OH)₂ + 2 NH₄⁺
+
 5. Idrogeno: a sinistra 6 + 2 = 8, a destra 2 + 8 = 10 → coefficiente 2 su H₂O.
 6. Ossigeno (verifica): 2 = 2. Cariche: +2 = +2.
 
@@ -160,6 +166,7 @@ Per trovare il limitante non si confrontano i grammi e nemmeno le moli così com
 2. Moli diviso coefficiente: Al 0,3706 / 2 = 0,1853; Cl₂ 0,4231 / 3 = 0,1410. Il più piccolo è quello del cloro: **Cl₂ è il limitante**.
 
     Controprova: per consumare tutto l'alluminio servirebbero 0,3706 × 3/2 = 0,556 mol di Cl₂, ma ce ne sono solo 0,423.
+
 3. Prodotto: AlCl₃ = 0,4231 × 2/3 = 0,2821 mol → × 133,33 g/mol = 37,6 g.
 4. Alluminio consumato: 0,2821 mol (rapporto 1 : 1 con AlCl₃); ne avanzano 0,3706 − 0,2821 = 0,0886 mol, cioè 2,39 g.
 

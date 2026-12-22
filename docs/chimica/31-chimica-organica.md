@@ -74,7 +74,7 @@ Allungando la catena crescono la massa e le forze di London, e lo stato fisico c
 | --- | --- | --- |
 | da C₁ a C₄ | gas | gas naturale (metano), GPL (propano e butano) |
 | da C₅ a circa C₁₇ | liquidi | benzina (circa C₅-C₁₀), cherosene (C₁₀-C₁₆), gasolio |
-| oltre C₁₇ | solidi | oli lubrificanti, vaselina, paraffina, bitume |
+| oltre C₁₇ | liquidi densi, poi solidi | oli lubrificanti, vaselina, paraffina, bitume |
 
 Tutte queste miscele si ottengono dal petrolio per **distillazione frazionata**, separando gli alcani in base alla temperatura di ebollizione.
 
@@ -371,7 +371,7 @@ Un etere simmetrico si prepara per **disidratazione intermolecolare** di un alco
 
 Lo zolfo sta sotto l'ossigeno nel gruppo 16 e forma composti analoghi.
 
-- I **tioli** (o mercaptani), R–SH, sono gli analoghi degli alcoli. Hanno odori fortissimi e sgradevoli, percepibili anche in tracce: il metantiolo si aggiunge al gas naturale, che è inodore, perché una fuga si senta subito. Formano legami a idrogeno molto deboli, quindi bollono più in basso degli alcoli corrispondenti, e sono acidi più forti degli alcoli. Ossidandosi, due tioli si uniscono in un **disolfuro**, R–S–S–R: è il legame che, nelle proteine, unisce due residui di cisteina.
+- I **tioli** (o mercaptani), R–SH, sono gli analoghi degli alcoli. Hanno odori fortissimi e sgradevoli, percepibili anche in tracce: piccole quantità di tioli si aggiungono al gas naturale, che è inodore, perché una fuga si senta subito. Formano legami a idrogeno molto deboli, quindi bollono più in basso degli alcoli corrispondenti, e sono acidi più forti degli alcoli. Ossidandosi, due tioli si uniscono in un **disolfuro**, R–S–S–R: è il legame che, nelle proteine, unisce due residui di cisteina.
 - I **solfuri** (o tioeteri), R–S–R′, sono gli analoghi degli eteri.
 
 ---
@@ -542,7 +542,7 @@ La reazione inversa, l'**idrolisi** dell'estere, riporta ad acido e alcol. In am
 
 ### 14.2 Proprietà e diffusione
 
-- Sono debolmente polari e non hanno idrogeni legati all'ossigeno: bollono più in alto degli idrocarburi ma più in basso di alcoli e acidi di massa simile, con cui non possono formare legami a idrogeno fra molecole uguali.
+- Sono debolmente polari e non hanno idrogeni legati all'ossigeno: bollono più in alto degli idrocarburi ma più in basso di alcoli e acidi di massa simile, perché fra loro non possono formare legami a idrogeno.
 - Molti esteri volatili hanno odori gradevoli di frutta e sono i responsabili di molti aromi naturali e artificiali: l'acetato di isopentile sa di banana, il butanoato di etile di ananas, l'acetato di ottile, CH₃COO(CH₂)₇CH₃, di arancia.
 - I **grassi e gli oli** sono **trigliceridi**: esteri della glicerina, che ha tre ossidrili, con tre molecole di acidi grassi. Nei grassi animali, solidi, prevalgono acidi grassi saturi; negli oli vegetali, liquidi, acidi grassi insaturi, le cui catene piegate dai doppi legami cis si impaccano peggio.
 
@@ -598,7 +598,7 @@ A differenza delle ammine, le ammidi **non sono basiche**: la coppia solitaria d
 
 Oltre ai polimeri di addizione (sezione 3.5) esistono i **polimeri di condensazione**: si formano da monomeri con **due** gruppi funzionali ciascuno, che reagiscono come un acido con un'ammina o con un alcol, liberando a ogni legame una piccola molecola, di solito acqua.
 
-- Le **poliammidi**, come il **nylon**, si ottengono da un diacido (o un suo derivato) e una diammina: ogni molecola si lega con un'estremità alla precedente e con l'altra alla successiva, con legami ammidici. Il nylon si può preparare anche in modo spettacolare, versando una soluzione del diacido sopra una della diammina, senza mescolarle: il polimero si forma all'interfaccia fra i due liquidi e se ne può tirare fuori un filo continuo (polimerizzazione interfacciale).
+- Le **poliammidi**, come il **nylon**, si ottengono da un diacido (o un suo derivato) e una diammina: ogni molecola si lega con un'estremità alla precedente e con l'altra alla successiva, con legami ammidici. Il nylon si può preparare anche in modo spettacolare, versando una soluzione del cloruro del diacido sopra una della diammina, senza mescolarle: il polimero si forma all'interfaccia fra i due liquidi e se ne può tirare fuori un filo continuo (polimerizzazione interfacciale).
 - I **poliesteri**, come il PET delle bottiglie, si ottengono da un diacido e un dialcol, con legami estere.
 
 La stessa chimica costruisce le molecole dei viventi. Gli **amminoacidi** hanno sulla stessa molecola un gruppo amminico e un gruppo carbossilico: l'**alanina**, acido 2-amminopropanoico, CH₃–CH(NH₂)–COOH; la **cisteina**, HS–CH₂–CH(NH₂)–COOH, che con il suo gruppo tiolico forma i ponti disolfuro. Il carbonio centrale degli amminoacidi, tranne il più semplice, la glicina, è chirale. Unendosi con legami ammidici, che in biochimica si chiamano **legami peptidici**, gli amminoacidi formano le **proteine**, come l'emoglobina. Gli acidi nucleici, DNA e RNA, sono anch'essi polimeri di condensazione.

@@ -15,7 +15,7 @@ Un pezzo di metallo scaldato emette radiazione: prima diventa rosso scuro, poi a
 
 ### 1.2 L'effetto fotoelettrico
 
-Se si illumina la superficie di certi metalli, questa emette elettroni. Il fenomeno fu osservato da Heinrich Hertz nel 1888, ma due fatti sperimentali restavano inspiegabili:
+Se si illumina la superficie di certi metalli, questa emette elettroni. Il fenomeno fu osservato da Heinrich Hertz nel 1887, ma due fatti sperimentali restavano inspiegabili:
 
 | Osservazione | Che cosa si aspettava la fisica classica |
 | --- | --- |

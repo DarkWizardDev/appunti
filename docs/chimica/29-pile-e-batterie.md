@@ -123,7 +123,7 @@ Sono celle secondarie con f.e.m. di circa 1,3 V per cella, con elettrolita basic
 | Catodo | **NiO(OH)(s) + H₂O(l) + e⁻ → Ni(OH)₂(s) + OH⁻(aq)** | uguale |
 | Anodo | **Cd(s) + 2 OH⁻(aq) → Cd(OH)₂(s) + 2 e⁻** | **MH(s) + OH⁻(aq) → M(s) + H₂O(l) + e⁻** |
 
-Nella Ni-MH, M è una lega metallica capace di assorbire idrogeno nel proprio reticolo, di solito del tipo AB₅ derivato da LaNi₅ (lantanio e nichel). Durante la carica l'acqua si riduce sull'anodo e gli atomi di idrogeno prodotti entrano nella lega; durante la scarica escono e si riossidano ad acqua. In entrambe le batterie i prodotti di reazione sono solidi aderenti agli elettrodi, ed è questo che le rende ricaricabili. Le Ni-MH hanno in gran parte sostituito le Ni-Cd perché il cadmio è tossico.
+Nella Ni-MH, M è una lega metallica capace di assorbire idrogeno nel proprio reticolo, di solito del tipo AB₅ derivato da LaNi₅ (lantanio e nichel). Durante la carica l'acqua si riduce sull'elettrodo negativo (che in carica fa da catodo) e gli atomi di idrogeno prodotti entrano nella lega; durante la scarica escono e si riossidano ad acqua. In entrambe le batterie i prodotti di reazione sono solidi aderenti agli elettrodi, ed è questo che le rende ricaricabili. Le Ni-MH hanno in gran parte sostituito le Ni-Cd perché il cadmio è tossico.
 
 ### 3.4 Le pile a bottone
 
