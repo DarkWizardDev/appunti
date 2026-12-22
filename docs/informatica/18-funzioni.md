@@ -11,7 +11,7 @@ Una funzione è un blocco di istruzioni con un nome, che riceve dei dati, fa un 
 
 Quando si scrive `max(14, 31, 9)`:
 
-1. il programma **chiama** (o invoca) la funzione `round`, passandole tre **argomenti**, `14`, `31` e `9`;
+1. il programma **chiama** (o invoca) la funzione `max`, passandole tre **argomenti**, `14`, `31` e `9`;
 2. il programma si sospende mentre la funzione esegue le sue istruzioni;
 3. la funzione termina e **restituisce** un valore, `31`, che prende il posto della chiamata nell'espressione;
 4. il programma riprende dal punto in cui si era fermato.
@@ -50,6 +50,7 @@ def volume_cilindro(raggio, altezza):
         istruzioni del corpo
         return valore
     ```
+
     - `def` apre un'istruzione composta: l'intestazione finisce con `:` e il corpo è indentato.
     - I **parametri** sono variabili che, a ogni chiamata, ricevono i valori degli argomenti.
     - `return` termina la funzione e restituisce il valore a chi l'ha chiamata.

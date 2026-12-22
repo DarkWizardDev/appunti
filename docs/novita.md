@@ -13,6 +13,11 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 22 dicembre 2026 · Informatica ricontrollata
+
+- Informatica: riletti tutti i 29 capitoli e il Quiz, eseguito tutto il codice e rifatti i conti. Corretti alcuni errori, fra cui i dati elaborabili con un calcolatore più veloce ([capitolo 6](informatica/06-processore-e-ciclo-di-istruzione.md#42-lalgoritmo-conta-piu-del-processore)), il ciclo con i numeri decimali ([capitolo 4](informatica/04-numeri-reali-in-virgola-mobile.md#esercizi)) e la codifica predefinita dei file, che da Python 3.15 è UTF-8 ([capitolo 24](informatica/24-file-di-testo-e-csv.md#21-la-codifica)).
+- Informatica, capitoli 3, 8, 10, 15 e 18: alcuni elenchi puntati e numerati comparivano come testo di seguito, ora si vedono come elenchi.
+
 ## 18 dicembre 2026 · Teoremi sui limiti passo per passo
 
 - Analisi, [capitolo 10](analisi/10-limiti-di-funzioni.md#3-teoremi-sui-limiti): le dimostrazioni dei teoremi sui limiti (unicità, permanenza del segno, carabinieri, limitatezza locale, prodotto) sono riscritte con un'idea iniziale a parole, i passaggi numerati e il perché di ogni scelta di ε e δ. Un riquadro spiega le tre mosse che tornano in tutte le dimostrazioni.
