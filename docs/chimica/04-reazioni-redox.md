@@ -70,7 +70,8 @@ Si usa quando la reazione è scritta con i composti interi.
 2. Minimo comune multiplo 6: 3 Cu e 2 N che si riducono.
 
     3 Cu + HNO₃ → 3 Cu(NO₃)₂ + 2 NO + H₂O
-3. Azoto totale a destra: 3 × 2 (nei nitrati) + 2 (in NO) = 8 → 8 HNO₃. Solo 2 dei 8 acidi agiscono da ossidante; gli altri 6 forniscono gli ioni nitrato del sale.
+
+3. Azoto totale a destra: 3 × 2 (nei nitrati) + 2 (in NO) = 8 → 8 HNO₃. Solo 2 degli 8 HNO₃ agiscono da ossidante; gli altri 6 forniscono gli ioni nitrato del sale.
 4. Idrogeno: 8 a sinistra → 4 H₂O.
 5. Ossigeno (verifica): 8 × 3 = 24; a destra 3 × 6 + 2 + 4 = 24.
 
@@ -159,6 +160,7 @@ Si usa quando la reazione avviene in soluzione acquosa ed è scritta con gli ion
     Cariche: a sinistra −6, a destra +2 → 8 H⁺ a sinistra. Idrogeno: 4 H₂O a destra.
 
     MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O
+
 2. Ossidazione: S +4 → +6, cede 2 e⁻.
 
     SO₃²⁻ → SO₄²⁻ + 2 e⁻
@@ -166,6 +168,7 @@ Si usa quando la reazione avviene in soluzione acquosa ed è scritta con gli ion
     Cariche: a sinistra −2, a destra −4 → 2 H⁺ a destra. Idrogeno: 1 H₂O a sinistra.
 
     SO₃²⁻ + H₂O → SO₄²⁻ + 2 H⁺ + 2 e⁻
+
 3. Elettroni: minimo comune multiplo 10 → riduzione × 2, ossidazione × 5.
 4. Somma: 2 MnO₄⁻ + 16 H⁺ + 5 SO₃²⁻ + 5 H₂O → 2 Mn²⁺ + 8 H₂O + 5 SO₄²⁻ + 10 H⁺. Semplificando (16 − 10 = 6 H⁺ a sinistra; 8 − 5 = 3 H₂O a destra):
 
@@ -194,9 +197,11 @@ Il permanganato è viola e lo ione Mn²⁺ è quasi incolore: per questo il perm
 1. Riduzione: Mn +7 → +4, 3 e⁻. Cariche: a sinistra −4, a destra 0 → 4 OH⁻ a destra; idrogeno con 2 H₂O a sinistra.
 
     MnO₄⁻ + 2 H₂O + 3 e⁻ → MnO₂ + 4 OH⁻
+
 2. Ossidazione: I −1 → +5, 6 e⁻. Cariche: a sinistra −1, a destra −7 → 6 OH⁻ a sinistra; 3 H₂O a destra.
 
     I⁻ + 6 OH⁻ → IO₃⁻ + 3 H₂O + 6 e⁻
+
 3. Riduzione × 2 e somma: 2 MnO₄⁻ + 4 H₂O + I⁻ + 6 OH⁻ → 2 MnO₂ + 8 OH⁻ + IO₃⁻ + 3 H₂O. Semplificando acqua e OH⁻:
 
 **Risultato.** 2 MnO₄⁻ + I⁻ + H₂O → 2 MnO₂ + IO₃⁻ + 2 OH⁻

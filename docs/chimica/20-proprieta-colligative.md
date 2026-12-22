@@ -145,7 +145,8 @@ Il processo si segue sul **diagramma temperatura-composizione** a pressione cost
     <text x="30" y="135">80</text>
     <text x="30" y="46">100</text>
     <text x="64" y="44">98,4 (eptano)</text>
-    <text x="318" y="200">68,7 (esano)</text>
+    <text x="384" y="180">68,7</text>
+    <text x="384" y="194">(esano)</text>
     <text x="54" y="236">0</text>
     <text x="182" y="236">0,4</text>
     <text x="374" y="236">1</text>

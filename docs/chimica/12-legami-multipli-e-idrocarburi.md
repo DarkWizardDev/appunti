@@ -139,6 +139,8 @@ I valori delle tabelle sono medie su molte molecole diverse che contengono lo st
 | C–O / C=O | 358 / 799 | 1,43 / 1,23 | |
 | O–O / O=O | 146 / 495 | 1,48 / 1,21 | |
 
+Per il legame C=O i due dati si riferiscono a molecole diverse: 799 kJ/mol è l'energia nella CO₂, mentre in aldeidi e chetoni si usa circa 745 kJ/mol; 1,23 Å è la lunghezza in aldeidi e chetoni, mentre nella CO₂ il legame è più corto, 1,16 Å.
+
 Al crescere del numero di legami fra due atomi, il legame diventa **più forte** e **più corto**.
 
 L'energia di legame dipende anche da altri fattori.
@@ -156,11 +158,14 @@ Una molecola con un doppio legame è **più reattiva** di una con soli legami si
 
 In una reazione si rompe il π, non il σ: i due carboni restano legati, e ciascuno guadagna un nuovo legame. «Più forte» riguarda l'energia del legame intero; «più reattivo» riguarda quanto è facile attaccarne una parte.
 
-| | singolo → doppio → triplo |
+| | da singolo a doppio a triplo |
 | --- | --- |
 | Energia di legame | cresce |
 | Lunghezza di legame | diminuisce |
-| Reattività (per gli idrocarburi) | cresce |
+| Reattività (per gli idrocarburi) | bassa negli alcani, alta in alcheni e alchini |
+
+!!! warning "Attenzione"
+    Il salto netto è fra gli alcani, che non hanno legami π, e gli idrocarburi insaturi. Fra alcheni e alchini l'ordine dipende dal reagente: con gli alogeni e gli acidi alogenidrici, per esempio, gli alchini reagiscono di solito più lentamente degli alcheni.
 
 ---
 
@@ -203,7 +208,7 @@ Il coefficiente frazionario serve a riferire ΔH a una mole di acetilene; con co
 
 ## 7. L'azoto: triplo legame, ma inerte
 
-La regola «più legami multipli, più reattività» vale per gli idrocarburi, non in generale. L'azoto ha un triplo legame come l'acetilene, ma è un gas quasi inerte, tanto che l'azoto liquido si usa per conservare a lungo campioni biologici. Il triplo legame N≡N è il più forte della tabella, 941 kJ/mol contro 839 di C≡C, e la molecola è piccola e apolare: romperla costa tanto che l'azoto reagisce solo in condizioni drastiche. L'azoto liquido bolle a −196 °C (77 K): è freddissimo e non reagisce con ciò che conserva.
+La regola «un legame multiplo rende la molecola più reattiva» vale per gli idrocarburi, non in generale. L'azoto ha un triplo legame come l'acetilene, ma è un gas quasi inerte, tanto che l'azoto liquido si usa per conservare a lungo campioni biologici. Il triplo legame N≡N è il più forte della tabella, 941 kJ/mol contro 839 di C≡C, e la molecola è piccola e apolare: romperla costa tanto che l'azoto reagisce solo in condizioni drastiche. L'azoto liquido bolle a −196 °C (77 K): è freddissimo e non reagisce con ciò che conserva.
 
 ---
 

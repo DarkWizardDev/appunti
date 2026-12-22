@@ -46,7 +46,7 @@ Temperatura, pressione, volume, energia interna, entalpia, entropia ed energia l
 
 **C₆H₁₂O₆(s) + 6 O₂(g) → 6 CO₂(g) + 6 H₂O(l)**
 
-L'energia complessiva liberata è la stessa, circa 2800 kJ per mole di glucosio, ma nel fornello esce tutta come calore, nella cellula in gran parte come lavoro chimico.
+L'energia complessiva liberata è la stessa, circa 2800 kJ per mole di glucosio, ma nel fornello esce tutta come calore, nella cellula circa il 40 % diventa lavoro chimico e il resto è calore.
 
 Per le funzioni di stato conta solo la **variazione** fra stato finale e iniziale, indicata con $\Delta$: $\Delta X = X_{finale} - X_{iniziale}$.
 
@@ -248,7 +248,7 @@ Per definizione, l'entalpia standard di formazione di un **elemento nella sua fo
 
 | Sostanza | $\Delta H°_f$ (kJ/mol) | Sostanza | $\Delta H°_f$ (kJ/mol) |
 | --- | --- | --- | --- |
-| H₂O(l) | −285,8 | NH₃(g) | −46,1 |
+| H₂O(l) | −285,8 | NH₃(g) | −45,9 |
 | H₂O(g) | −241,8 | NO(g) | +90,3 |
 | CO(g) | −110,5 | NO₂(g) | +33,2 |
 | CO₂(g) | −393,5 | SO₂(g) | −296,8 |

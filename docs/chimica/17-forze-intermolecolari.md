@@ -1,6 +1,6 @@
 # Forze intermolecolari
 
-I legami chimici tengono insieme gli atomi di una molecola. Ma anche le molecole, una volta formate, si attraggono fra loro: se così non fosse, ogni sostanza molecolare resterebbe gassosa fino allo zero assoluto. Queste attrazioni, le **forze intermolecolari**, sono molto più deboli dei legami, eppure decidono se a temperatura ambiente una sostanza è un gas, un liquido o un solido, quanto è viscosa, se si scioglie in acqua. Questo capitolo le presenta in ordine di intensità crescente e mostra come riconoscerle dalla struttura delle molecole.
+I legami chimici tengono insieme gli atomi di una molecola. Ma anche le molecole, una volta formate, si attraggono fra loro: se così non fosse, ogni sostanza molecolare resterebbe gassosa fino allo zero assoluto. Queste attrazioni, le **forze intermolecolari**, sono molto più deboli dei legami, eppure decidono se a temperatura ambiente una sostanza è un gas, un liquido o un solido, quanto è viscosa, se si scioglie in acqua. Questo capitolo le presenta una per una, a partire dalla più generale, e mostra come riconoscerle dalla struttura delle molecole.
 
 !!! note "Prerequisiti"
     - [Legame ionico e covalente](../chimica/09-legame-ionico-e-covalente.md#6-il-momento-di-dipolo): legame polare, momento di dipolo.
@@ -146,7 +146,7 @@ La conseguenza è enorme. Se il ghiaccio fosse più denso dell'acqua, laghi e ma
 
 In ordine di intensità decrescente:
 
-**legame covalente, ionico, metallico ≫ legame idrogeno > ione-dipolo, dipolo-dipolo > dispersione**
+**legame covalente, ionico, metallico ≫ ione-dipolo > legame idrogeno > dipolo-dipolo > dispersione**
 
 | Interazione | Energia tipica (kJ/mol) | Fra |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ In ordine di intensità decrescente:
 | Dipolo-dipolo | 5-25 | molecole polari |
 | Dispersione di London | 0,05-40 | tutte le molecole; crescono con le dimensioni |
 
-La scala va letta con cautela. Le forze di dispersione di una molecola grande possono superare le forze dipolo-dipolo di una piccola: lo iodio, I₂, è apolare ma solido a temperatura ambiente, mentre l'acido cloridrico, HCl, polare, è un gas. Le due molecole hanno rispettivamente 106 e 18 elettroni.
+La scala va letta con cautela: vale per particelle di dimensioni simili. Le forze di dispersione di una molecola grande possono superare le forze dipolo-dipolo di una piccola: lo iodio, I₂, è apolare ma solido a temperatura ambiente, mentre il cloruro di idrogeno, HCl, polare, è un gas. Le due molecole hanno rispettivamente 106 e 18 elettroni.
 
 ### 6.1 Come cala l'interazione con la distanza
 

@@ -131,7 +131,7 @@ Una molecola si descrive con la formula AXₙEₘ: A è l'atomo centrale, X gli 
 
 ### 2.4 Un caso curioso: il metilene CH₂
 
-Con la configurazione 2s² 2p² e due soli elettroni spaiati, ci si aspetterebbe che il carbonio formi CH₂ e non CH₄. CH₂ esiste, ma ha vita brevissima: è un intermedio di reazione molto reattivo, il **metilene** (in generale, i composti con un carbonio a due soli legami si chiamano **carbeni**). In notazione VSEPR è un AX₂E, piegato con angolo poco sotto 120°. Ma la domanda vera, perché il carbonio formi quasi sempre quattro legami, VSEPR non sa rispondere: serve una teoria che sappia dove sono gli elettroni.
+Con la configurazione 2s² 2p² e due soli elettroni spaiati, ci si aspetterebbe che il carbonio formi CH₂ e non CH₄. CH₂ esiste, ma ha vita brevissima: è un intermedio di reazione molto reattivo, il **metilene** (in generale, i composti con un carbonio a due soli legami si chiamano **carbeni**). In notazione VSEPR, con i due elettroni liberi appaiati, è un AX₂E: piegato, con un angolo minore di 120° (quello misurato è circa 102°). La forma più stabile ha però i due elettroni spaiati su orbitali diversi, è un diradicale, e il suo angolo è più aperto, circa 134°. Ma la domanda vera, perché il carbonio formi quasi sempre quattro legami, VSEPR non sa rispondere: serve una teoria che sappia dove sono gli elettroni.
 
 ---
 
@@ -244,7 +244,7 @@ $$
 
 ### 4.7 Ibridazioni con orbitali d
 
-L'ibridazione serve anche a giustificare gli stati di ossidazione e l'ottetto espanso. Ossigeno e zolfo hanno la stessa configurazione esterna, ns² np⁴, con due elettroni spaiati: entrambi formano due legami, stato di ossidazione −2. Lo zolfo però arriva anche a +4 e +6, il fosforo a +5, l'ossigeno mai oltre −2 (salvo con il fluoro).
+L'ibridazione serve anche a giustificare gli stati di ossidazione e l'ottetto espanso. Ossigeno e zolfo hanno la stessa configurazione esterna, ns² np⁴, con due elettroni spaiati: entrambi formano due legami, stato di ossidazione −2. Lo zolfo però arriva anche a +4 e +6, il fosforo a +5, l'ossigeno invece non raggiunge stati positivi (salvo con il fluoro).
 
 | Elemento | Stati di ossidazione principali | Ibridazione per lo stato più alto |
 | --- | --- | --- |
@@ -302,7 +302,7 @@ Il momento di dipolo di una molecola è la **somma vettoriale** dei momenti di d
 | CHCl₃ | tre C–Cl e un C–H | tetraedrica, ma non simmetrica | somma non nulla | sì |
 
 !!! tip "Da ricordare"
-    Una molecola con legami polari è **apolare** se la sua geometria è così simmetrica che i dipoli si annullano: lineare AX₂, trigonale planare AX₃, tetraedrica AX₄, bipiramidale AX₅, ottaedrica AX₆, con tutti gli atomi X uguali. Basta una coppia solitaria sull'atomo centrale, o un atomo diverso dagli altri, per rompere la simmetria.
+    Una molecola con legami polari è **apolare** se la sua geometria è così simmetrica che i dipoli si annullano: lineare AX₂, trigonale planare AX₃, tetraedrica AX₄, bipiramidale AX₅, ottaedrica AX₆, con tutti gli atomi X uguali. Un atomo diverso dagli altri, o una coppia solitaria sull'atomo centrale, di solito rompe la simmetria e rende la molecola polare. Fanno eccezione i casi in cui le coppie solitarie stanno in posizioni simmetriche: XeF₂, lineare, e XeF₄, planare quadrata, sono apolari.
 
 L'esperimento che lo conferma è quello del condensatore visto per il [momento di dipolo](../chimica/09-legame-ionico-e-covalente.md#6-il-momento-di-dipolo): BF₃ gassoso fra le armature non si orienta, l'acqua sì. Se l'acqua fosse lineare non sarebbe polare, e non scioglierebbe i sali.
 

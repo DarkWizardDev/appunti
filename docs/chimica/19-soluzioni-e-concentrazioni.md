@@ -130,7 +130,7 @@ $$110 - 31{,}6 = 78{,}4 \text{ g}$$
 
 **Risultato.** Cristallizzano circa 78 g di KNO₃, più dei due terzi di quello disciolto.
 
-Per i **gas** la tendenza è opposta: la solubilità **diminuisce** sempre all'aumentare della temperatura. Scaldando, le molecole di gas disciolte acquistano energia cinetica e sfuggono più facilmente dal liquido. Una bibita gassata tiepida perde l'anidride carbonica molto più in fretta di una fredda, e i pesci soffrono nelle estati calde perché l'acqua calda contiene meno ossigeno.
+Per i **gas** la tendenza è opposta: in acqua la solubilità **diminuisce** all'aumentare della temperatura, almeno nelle condizioni comuni. Scaldando, le molecole di gas disciolte acquistano energia cinetica e sfuggono più facilmente dal liquido. Una bibita gassata tiepida perde l'anidride carbonica molto più in fretta di una fredda, e i pesci soffrono nelle estati calde perché l'acqua calda contiene meno ossigeno.
 
 ### 4.3 La pressione
 
@@ -155,7 +155,7 @@ La costante $k_H$ dipende dal gas, dal solvente e dalla temperatura. Per l'acqua
 | O₂ | 1,3·10⁻³ |
 | CO₂ | 3,4·10⁻² |
 
-La CO₂ è circa 25 volte più solubile dell'ossigeno, perché reagisce in parte con l'acqua.
+La CO₂ è circa 25 volte più solubile dell'ossigeno. La ragione principale è che i suoi legami C=O sono polari: la molecola nel complesso è apolare, ma l'acqua è attratta dalle cariche parziali sui suoi atomi, mentre con O₂ agiscono solo forze molto deboli. La reazione con l'acqua conta poco: solo qualche molecola di CO₂ su mille diventa acido carbonico.
 
 La legge si trova scritta anche nella forma inversa $P_{gas} = k' \cdot \chi_{gas}$, con la frazione molare del gas disciolto e una costante $k'$ che ha le dimensioni di una pressione. A 25 °C in acqua: O₂ $k' = 4{,}34 \cdot 10^4$ atm; CO₂ $k' = 1{,}64 \cdot 10^3$ atm; H₂ $k' = 7{,}04 \cdot 10^4$ atm.
 
@@ -312,7 +312,7 @@ $$m = 0{,}0500 \times 249{,}69 = 12{,}5 \text{ g}$$
 
 **Risultato.** 12,5 g di CuSO₄·5H₂O. Usare la massa molare di CuSO₄ anidro (159,61 g/mol) darebbe una soluzione più diluita del previsto.
 
-Se il reagente non è puro, si divide per la sua purezza: per esempio, con un campione al 98,0 % ne servono $12{,}5 / 0{,}980 = 12{,}8$ g.
+Se il reagente non è puro, si divide per la sua purezza: per esempio, con un campione al 98,0 % ne servono $12{,}48 / 0{,}980 = 12{,}7$ g.
 
 ### 8.2 La diluizione
 

@@ -13,6 +13,12 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 22 dicembre 2026 · Chimica ricontrollata da cima a fondo
+
+- Tutti i capitoli di [chimica](chimica/index.md) riletti, con i conti e gli esercizi rifatti. Corretti alcuni punti di teoria: la scala delle [forze intermolecolari](chimica/17-forze-intermolecolari.md#6-una-scala-delle-forze), la [polarità](chimica/11-geometria-e-ibridazione.md#5-polarita-e-geometria) delle molecole con coppie solitarie, la [solubilità della CO₂](chimica/19-soluzioni-e-concentrazioni.md#5-i-gas-nei-liquidi-la-legge-di-henry), l'[entalpia di sublimazione](chimica/21-passaggi-di-stato-e-diagrammi-di-fase.md#2-le-entalpie-di-transizione) dell'acqua, lo smog e i PFAS.
+- Corretti alcuni risultati numerici e un esercizio di [elettrolisi](chimica/30-elettrolisi.md#leggi-di-faraday); nuovo avviso sulla velocità a cui si riferisce la costante *k* nelle [leggi integrate](chimica/24-cinetica-chimica.md#5-concentrazione-e-tempo-le-leggi-integrate). Nelle [tabelle di dati](chimica/tabelle-dati.md#21-composti-inorganici) una nota segnala un valore anomalo per CS₂.
+- Sistemati i passaggi numerati che in alcuni esempi non apparivano come elenco, e le figure e gli schemi in cui le scritte si sovrapponevano alle linee.
+
 ## 22 dicembre 2026 · Analisi ricontrollata da cima a fondo
 
 - Analisi, tutti i 24 capitoli: definizioni, dimostrazioni, esempi ed esercizi riletti e ricalcolati. Corretti l'esempio sulla differenza di funzioni crescenti ([capitolo 6](analisi/06-funzioni.md#42-somme-di-funzioni-monotone)), il campione per l'ordine di infinitesimo ([capitolo 12](analisi/12-simboli-di-landau.md#51-ordine-rispetto-a-un-campione)) e le condizioni sulle regole di derivazione ([capitolo 13](analisi/13-derivata.md#4-regole-di-derivazione)).

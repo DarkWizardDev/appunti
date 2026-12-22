@@ -16,7 +16,7 @@ Come si è arrivati a capire com'è fatto un atomo: dall'elettrone di Thomson al
 | Elettrone | 1/1840 | −1 |
 
 !!! warning "Attenzione"
-    In unità di massa atomica l'elettrone pesa $5{,}486 \times 10^{-4}$ u, cioè circa 1/1840 della massa del protone. Lo si verifica dividendo la sua massa, $9{,}109 \times 10^{-28}$ g, per il valore di 1 u, $1{,}66054 \times 10^{-24}$ g. Un esponente sbagliato (per esempio $10^{-24}$ u) è un refuso frequente.
+    In unità di massa atomica l'elettrone pesa $5{,}486 \times 10^{-4}$ u, cioè circa 1/1840 della massa del protone. Lo si verifica dividendo la sua massa, $9{,}109 \times 10^{-28}$ g, per il valore di 1 u, $1{,}66054 \times 10^{-24}$ g.
 
 ---
 
@@ -211,7 +211,7 @@ Le righe visibili sono quattro, tutte della serie di Balmer:
 
 **Risultato.** 434 nm, la riga blu-violetta; ogni fotone porta $4{,}58 \times 10^{-19}$ J.
 
-L'ångström (1 Å = $10^{-10}$ m = 0,1 nm) non fa parte del Sistema Internazionale, ma in chimica si usa moltissimo perché i raggi atomici valgono qualche ångström. Prende il nome da Anders Ångström, che studiò proprio gli spettri.
+L'ångström (1 Å = $10^{-10}$ m = 0,1 nm) non fa parte del Sistema Internazionale, ma in chimica si usa moltissimo perché i raggi atomici e le lunghezze di legame sono dell'ordine dell'ångström. Prende il nome da Anders Ångström, che studiò proprio gli spettri.
 
 ### 6.2 Gli spettri nella pratica
 

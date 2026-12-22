@@ -31,14 +31,14 @@ Per fondere un solido o far evaporare un liquido bisogna vincere le forze interm
 | --- | --- | --- |
 | fusione | H₂O(s) → H₂O(l) | $\Delta H_{fus} = +6{,}01$ |
 | evaporazione (a 100 °C) | H₂O(l) → H₂O(g) | $\Delta H_{vap} = +40{,}7$ |
-| sublimazione | H₂O(s) → H₂O(g) | $\Delta H_{sub} \approx +47$ |
+| sublimazione (a 0 °C) | H₂O(s) → H₂O(g) | $\Delta H_{sub} \approx +51$ |
 
 Il segno positivo indica che il sistema **assorbe** calore. I passaggi inversi hanno la stessa entalpia con il segno opposto: condensando, il vapore restituisce all'ambiente tutta l'energia che aveva assorbito evaporando.
 
 ### 2.2 Che cosa dicono i numeri
 
 - **$\Delta H_{vap}$ è molto più grande di $\Delta H_{fus}$**, quasi sette volte. Quando il ghiaccio fonde si rompe solo una parte dei legami idrogeno e le molecole restano a contatto; quando l'acqua evapora le molecole devono separarsi del tutto.
-- **$\Delta H_{sub} \approx \Delta H_{fus} + \Delta H_{vap}$** ($6{,}01 + 40{,}7 \approx 47$). Passare da solido a gas in un colpo solo o in due tappe, passando dal liquido, richiede la stessa energia, perché il punto di partenza e quello di arrivo sono gli stessi. È un primo esempio della legge di Hess (vedi [Termodinamica chimica](../chimica/22-termodinamica-chimica.md)).
+- **$\Delta H_{sub} \approx \Delta H_{fus} + \Delta H_{vap}$** alla stessa temperatura. A 0 °C $\Delta H_{vap}$ vale 45,0 kJ/mol, più che a 100 °C, e la somma è $6{,}01 + 45{,}0 \approx 51$ kJ/mol. Passare da solido a gas in un colpo solo o in due tappe, passando dal liquido, richiede la stessa energia, perché il punto di partenza e quello di arrivo sono gli stessi. È un primo esempio della legge di Hess (vedi [Termodinamica chimica](../chimica/22-termodinamica-chimica.md)).
 - **Il vapore scotta più dell'acqua bollente.** Una goccia d'acqua a 100 °C cede alla pelle solo il calore del raffreddamento; il vapore a 100 °C, condensando sulla pelle, cede in più i 40,7 kJ/mol dell'evaporazione. Per la stessa ragione, al contrario, il sudore che evapora sottrae molto calore al corpo e lo raffredda.
 
 Le entalpie di transizione crescono con l'intensità delle forze intermolecolari: per l'etere dietilico $\Delta H_{vap}$ è 27 kJ/mol, per l'etanolo 39 kJ/mol, per l'acqua 40,7 kJ/mol.
@@ -93,7 +93,8 @@ La curva ha due tipi di tratti.
 
     $$Q = m \cdot c \cdot \Delta T$$
 
-    dove $c$ è il **calore specifico**, il calore necessario per alzare di 1 °C la temperatura di 1 g di sostanza. Per l'acqua liquida $c = 4{,}186$ J/(g·K), per il ghiaccio 2,09 J/(g·K), per il vapore 2,01 J/(g·K). La pendenza dei tratti è diversa perché il calore specifico è diverso: l'acqua liquida, con il calore specifico più alto, si scalda più lentamente.
+    dove $c$ è il **calore specifico**, il calore necessario per alzare di 1 °C la temperatura di 1 g di sostanza. Per l'acqua liquida $c = 4{,}184$ J/(g·K), per il ghiaccio 2,09 J/(g·K), per il vapore 2,01 J/(g·K). La pendenza dei tratti è diversa perché il calore specifico è diverso: l'acqua liquida, con il calore specifico più alto, si scalda più lentamente.
+
 - **Tratti orizzontali**: due fasi coesistono e una si trasforma nell'altra. Sono le **soste termiche**: la temperatura resta costante finché tutto il solido non è fuso, o tutto il liquido evaporato. Il calore serve a rompere le forze fra le molecole, non ad aumentarne l'energia cinetica media. Il calore assorbito è $Q = n \cdot \Delta H$.
 
 La sosta di evaporazione è lunga quasi sette volte quella di fusione, come il rapporto fra $\Delta H_{vap}$ e $\Delta H_{fus}$. In tutto, portare una mole di ghiaccio da −20 °C a vapore a 120 °C richiede circa 56 kJ, e i tre quarti servono per la sola evaporazione.
@@ -110,13 +111,13 @@ Quasi tutte le sostanze possono esistere come solido, liquido e gas, a seconda d
 
 Calore che la bibita cede raffreddandosi da 25 a 5 °C:
 
-$$Q = 300 \times 4{,}186 \times 20 = 2{,}51 \cdot 10^4 \text{ J}$$
+$$Q = 300 \times 4{,}184 \times 20 = 2{,}51 \cdot 10^4 \text{ J}$$
 
-Ogni grammo di ghiaccio assorbe il calore di fusione, $6010 / 18{,}02 = 333{,}5$ J/g, e poi quello per scaldare l'acqua di fusione da 0 a 5 °C, $4{,}186 \times 5 = 20{,}9$ J/g:
+Ogni grammo di ghiaccio assorbe il calore di fusione, $6010 / 18{,}02 = 333{,}5$ J/g, e poi quello per scaldare l'acqua di fusione da 0 a 5 °C, $4{,}184 \times 5 = 20{,}9$ J/g:
 
 $$m_{ghiaccio} = \frac{2{,}51 \cdot 10^4}{333{,}5 + 20{,}9} = 70{,}8 \text{ g}$$
 
-**Risultato.** Circa 71 g di ghiaccio. Il grosso dell'effetto viene dalla fusione: per raffreddare la bibita con 71 g di acqua a 0 °C non basterebbero.
+**Risultato.** Circa 71 g di ghiaccio. Il grosso dell'effetto viene dalla fusione: 71 g di acqua a 0 °C, da soli, non basterebbero a raffreddare la bibita fino a 5 °C.
 
 ## 4. I diagrammi di stato
 
@@ -183,7 +184,7 @@ Una sostanza oltre il punto critico è un **fluido supercritico**. Come un gas s
       <text x="200" y="30">punto critico: 374 °C; 218 atm</text>
       <text x="100" y="130">0 °C</text>
       <text x="254" y="128">100 °C</text>
-      <text x="40" y="200">sublimazione</text>
+      <text x="92" y="214">sublimazione</text>
       <text x="290" y="96">evaporazione</text>
       <text x="122" y="35">fusione</text>
     </g>
@@ -363,15 +364,15 @@ Lo stesso principio vale per il sale sulle strade, con un limite preciso: sotto 
 
 ### Calore e passaggi di stato
 
-1. Calcola il calore necessario per trasformare 18,0 g di ghiaccio a −10 °C in vapore a 110 °C ($c_{ghiaccio} = 2{,}09$ J/(g·K), $c_{acqua} = 4{,}186$ J/(g·K), $c_{vapore} = 2{,}01$ J/(g·K)). Quale tappa richiede più energia?
+1. Calcola il calore necessario per trasformare 18,0 g di ghiaccio a −10 °C in vapore a 110 °C ($c_{ghiaccio} = 2{,}09$ J/(g·K), $c_{acqua} = 4{,}184$ J/(g·K), $c_{vapore} = 2{,}01$ J/(g·K)). Quale tappa richiede più energia?
 
     ??? question "Soluzione"
-        Ghiaccio da −10 a 0 °C: 376 J. Fusione (1,00 mol): 6010 J. Acqua da 0 a 100 °C: 7535 J. Evaporazione: 40 700 J. Vapore da 100 a 110 °C: 362 J. Totale ≈ 55,0 kJ; l'evaporazione da sola è il 74 %.
+        Ghiaccio da −10 a 0 °C: 376 J. Fusione (1,00 mol): 6010 J. Acqua da 0 a 100 °C: 7531 J. Evaporazione: 40 700 J. Vapore da 100 a 110 °C: 362 J. Totale ≈ 55,0 kJ; l'evaporazione da sola è il 74 %.
 
 2. Quanto calore serve per scaldare 100 g d'acqua da 20 a 100 °C? E per farli poi evaporare tutti?
 
     ??? question "Soluzione"
-        $100 \times 4{,}186 \times 80 \approx 33{,}5$ kJ; evaporazione: $(100 / 18{,}02) \times 40{,}7 \approx 226$ kJ, quasi sette volte di più.
+        $100 \times 4{,}184 \times 80 \approx 33{,}5$ kJ; evaporazione: $(100 / 18{,}02) \times 40{,}7 \approx 226$ kJ, quasi sette volte di più.
 
 3. Perché durante l'ebollizione la temperatura dell'acqua non sale, anche se si continua a fornire calore?
 
@@ -391,12 +392,12 @@ Lo stesso principio vale per il sale sulle strade, con un limite preciso: sotto 
 6. Confronta il calore ceduto alla pelle da 10,0 g di vapore a 100 °C e da 10,0 g di acqua a 100 °C, che in entrambi i casi finiscono come acqua a 37 °C.
 
     ??? question "Soluzione"
-        Acqua: $10{,}0 \times 4{,}186 \times 63 = 2{,}64$ kJ. Vapore: condensazione $(10{,}0 / 18{,}02) \times 40{,}7 = 22{,}6$ kJ più lo stesso raffreddamento, in tutto 25,2 kJ: quasi dieci volte di più.
+        Acqua: $10{,}0 \times 4{,}184 \times 63 = 2{,}64$ kJ. Vapore: condensazione $(10{,}0 / 18{,}02) \times 40{,}7 = 22{,}6$ kJ più lo stesso raffreddamento, in tutto 25,2 kJ: quasi dieci volte di più.
 
 7. Quanto calore serve per fondere 1,00 kg di ghiaccio a 0 °C e portare l'acqua a 20 °C?
 
     ??? question "Soluzione"
-        Fusione: $(1000 / 18{,}02) \times 6{,}01 = 334$ kJ. Riscaldamento: $1000 \times 4{,}186 \times 20 = 83{,}7$ kJ. Totale: circa 417 kJ.
+        Fusione: $(1000 / 18{,}02) \times 6{,}01 = 334$ kJ. Riscaldamento: $1000 \times 4{,}184 \times 20 = 83{,}7$ kJ. Totale: circa 417 kJ.
 
 ### Diagrammi di stato
 

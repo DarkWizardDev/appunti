@@ -250,7 +250,7 @@ Se l'anione di un sale poco solubile è una base, come OH⁻, CO₃²⁻, S²⁻
 1. Qual è la solubilità di AgCl in NaCl 0,010 M? Di quante volte è diminuita rispetto all'acqua pura?
 
     ??? question "Soluzione"
-        $[\text{Ag}^+] = 1{,}82\cdot10^{-10}/0{,}010 = 1{,}8\cdot10^{-8}$ M: circa 750 volte meno che in acqua pura.
+        $[\text{Ag}^+] = 1{,}82\cdot10^{-10}/0{,}010 = 1{,}8\cdot10^{-8}$ M: circa 740 volte meno che in acqua pura.
 
 2. Si mescolano volumi uguali di AgNO₃ 2,0·10⁻⁴ M e NaCl 2,0·10⁻⁴ M. Precipita AgCl?
 

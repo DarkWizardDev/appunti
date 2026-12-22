@@ -307,7 +307,7 @@ Questi limiti sono indicativi: il legame negli ioni reali non è mai del tutto i
 !!! warning "Attenzione"
     La struttura del CsCl somiglia a una cella a corpo centrato, ma non lo è: al centro c'è uno ione **diverso** da quelli dei vertici, quindi il centro non è un nodo equivalente. Il reticolo è **cubico semplice**, con una coppia Cs⁺ + Cl⁻ su ogni nodo. Una cella è a corpo centrato solo se la particella al centro è identica a quelle dei vertici, come nel ferro α.
 
-La struttura della blenda è anche quella del **diamante**, se tutti gli atomi sono carboni: un reticolo a facce centrate con altri atomi in metà delle cavità tetraedriche, così che ogni atomo ha quattro vicini a tetraedro. Sostituendo alternativamente metà degli atomi di carbonio con silicio si ottiene il carburo di silicio, SiC; con la stessa struttura cristallizzano il silicio e il germanio.
+La struttura della blenda è anche quella del **diamante**, se tutti gli atomi sono carboni: un reticolo a facce centrate con altri atomi in metà delle cavità tetraedriche, così che ogni atomo ha quattro vicini a tetraedro. Sostituendo alternativamente metà degli atomi di carbonio con silicio si ottiene il carburo di silicio, SiC. Il silicio e il germanio puri cristallizzano invece come il diamante, con atomi tutti uguali.
 
 ### Esempio svolto
 
@@ -330,7 +330,7 @@ I circuiti integrati richiedono silicio purissimo e monocristallino: un bordo di
 
 ```mermaid
 flowchart LR
-    A["Silicio fuso<br/>in un crogiolo di grafite,<br/>in gas inerte, circa 1414 °C"] --> B["Si immerge un piccolo<br/>seme monocristallino"]
+    A["Silicio fuso<br/>in un crogiolo di quarzo,<br/>in gas inerte, circa 1414 °C"] --> B["Si immerge un piccolo<br/>seme monocristallino"]
     B --> C["Il seme ruota e sale lentamente;<br/>il crogiolo ruota in verso opposto"]
     C --> D["Il silicio solidifica sul seme<br/>copiandone il reticolo"]
     D --> E["Lingotto monocristallino<br/>lungo anche più di un metro"]
@@ -358,7 +358,7 @@ In un cristallo si possono tracciare infinite famiglie di **piani reticolari** p
 Per esempio un piano che taglia gli assi in 1, 2 e ∞ ha reciproci 1, ½, 0, e indici **(210)**. In un cristallo cubico:
 
 - **(100)** è una faccia del cubo, perpendicolare all'asse $x$; (010) e (001) le facce perpendicolari a $y$ e $z$;
-- **(110)** è un piano diagonale che contiene uno spigolo e taglia due facce;
+- **(110)** è un piano diagonale, che contiene due spigoli opposti del cubo e taglia due facce lungo la diagonale;
 - **(111)** è il piano che taglia i tre assi alla stessa distanza, cioè il triangolo che unisce tre vertici non adiacenti.
 
 Ogni famiglia di piani ha la sua distanza $d$ fra un piano e il successivo. In un cristallo cubico vale
@@ -454,7 +454,7 @@ Un solido cristallino dà **picchi stretti e netti**; un solido amorfo, privo di
 
 ## 11. Oltre il cristallo: vetri, vetri metallici e quasicristalli
 
-**Il vetro.** Un solido amorfo non è disordinato del tutto: le particelle formano piccole unità regolari, per esempio tetraedri SiO₄ nel vetro di silice, o lunghe macromolecole nelle plastiche, che però si collegano fra loro senza ripetersi in modo periodico. È come una cella elementare «infinita». Raffreddando un vetro fuso non si incontra una temperatura di solidificazione precisa: il liquido diventa via via più viscoso, finché non scorre più. Nel tempo, o se scaldato a lungo, un vetro può iniziare a cristallizzare (**devetrificazione**): oggetti di vetro molto antichi appaiono spesso opachi e fragili proprio per una parziale cristallizzazione.
+**Il vetro.** Un solido amorfo non è disordinato del tutto: le particelle formano piccole unità regolari, per esempio tetraedri SiO₄ nel vetro di silice, o lunghe macromolecole nelle plastiche, che però si collegano fra loro senza ripetersi in modo periodico. È come una cella elementare «infinita». Raffreddando un vetro fuso non si incontra una temperatura di solidificazione precisa: il liquido diventa via via più viscoso, finché non scorre più. Nel tempo, o se scaldato a lungo, un vetro può iniziare a cristallizzare (**devetrificazione**), e diventa opaco e fragile. L'opacità iridescente di molti vetri antichi ha invece un'altra causa: l'acqua, in secoli di contatto, ha estratto gli ioni alcalini e alterato lo strato superficiale.
 
 **I vetri metallici.** Anche le leghe metalliche possono essere amorfe, se le si raffredda così in fretta che gli atomi non hanno il tempo di ordinarsi, per esempio colando il fuso su una ruota di rame che gira velocissima e lo solidifica in un nastro sottile, a milioni di gradi al secondo (*melt spinning*), oppure macinando a lungo le polveri in mulini ad alta energia (*ball milling*). Senza bordi di grano e senza piani che scorrono, i vetri metallici hanno densità simili a quelle degli acciai e delle leghe di titanio, ma un limite elastico molto più alto: si deformano fino a circa il 2% e tornano alla forma di partenza, contro pochi decimi per cento di un metallo cristallino, con resistenze a trazione intorno a 1,9 GPa.
 
@@ -575,7 +575,7 @@ Un solido cristallino dà **picchi stretti e netti**; un solido amorfo, privo di
 2. Che differenza c'è fra lo spettro continuo e lo spettro a righe di un tubo a raggi X? Quale dei due serve per la diffrazione e quale per una radiografia?
 
     ??? question "Soluzione"
-        Lo spettro continuo nasce dal frenamento degli elettroni vicino ai nuclei e contiene tutte le lunghezze d'onda fino a un minimo; le righe nascono dalle transizioni fra gusci interni e hanno energie fissate dall'elemento del bersaglio. La diffrazione richiede una lunghezza d'onda nota e unica, quindi una riga caratteristica; la radiografia usa lo spettro continuo.
+        Lo spettro continuo nasce dal frenamento degli elettroni vicino ai nuclei e contiene tutte le lunghezze d'onda da un valore minimo in su; le righe nascono dalle transizioni fra gusci interni e hanno energie fissate dall'elemento del bersaglio. La diffrazione richiede una lunghezza d'onda nota e unica, quindi una riga caratteristica; la radiografia usa lo spettro continuo.
 
 3. Con raggi X di lunghezza d'onda 71,1 pm (radiazione del molibdeno) un cristallo dà un picco del primo ordine a $\theta = 10{,}0°$. Calcola la distanza fra i piani.
 

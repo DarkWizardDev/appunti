@@ -114,12 +114,12 @@ dove $Q_1$ e $Q_2$ sono le cariche in coulomb e $d$ la distanza fra i loro centr
 L'energia reticolare non si misura direttamente. La si ricava con il **ciclo di Born-Haber**: si va dagli elementi al solido ionico per due strade diverse, una diretta (la formazione del composto, misurabile) e una a tappe, passando per atomi e ioni gassosi. Poiché l'entalpia è una funzione di stato (vedi [Termodinamica chimica](../chimica/22-termodinamica-chimica.md)), le due strade danno lo stesso risultato, e l'unica incognita si ricava per differenza.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["K(s) + ½ Cl₂(g)"] -->|"sublimazione di K: +89"| B["K(g) + ½ Cl₂(g)"]
     B -->|"½ energia di legame di Cl₂: +122"| C["K(g) + Cl(g)"]
     C -->|"ionizzazione di K: +419"| D["K⁺(g) + e⁻ + Cl(g)"]
     D -->|"cattura elettronica di Cl: −349"| E["K⁺(g) + Cl⁻(g)"]
-    E -->|"−ΔH_L"| F["KCl(s)"]
+    E -->|"−ΔH<sub>L</sub>"| F["KCl(s)"]
     A -->|"formazione, misurata: −437"| F
 ```
 

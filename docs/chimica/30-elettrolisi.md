@@ -401,10 +401,10 @@ Le leghe d'argento contengono quasi sempre rame, che con lo zolfo forma a sua vo
 
 ### Leggi di Faraday
 
-1. Quanto tempo serve per ottenere 0,500 g di alluminio dall'elettrolisi di cloruro di alluminio fuso con una corrente di 1,50 A? Scrivi le reazioni agli elettrodi.
+1. Quanto tempo serve per ottenere 0,500 g di alluminio dall'elettrolisi di ossido di alluminio sciolto in criolite fusa, con anodi di carbonio e una corrente di 1,50 A? Scrivi le reazioni agli elettrodi.
 
     ??? question "Soluzione"
-        Catodo: **Al³⁺ + 3 e⁻ → Al**; anodo: **2 Cl⁻ → Cl₂ + 2 e⁻**. Moli di Al: $0{,}500/26{,}98 = 0{,}0185$; moli di elettroni: $3 \times 0{,}0185 = 0{,}0556$; $Q = 0{,}0556 \times 96\,500 = 5{,}37\cdot10^3$ C; $t = Q/i = 3{,}58\cdot10^3$ s, circa 59,6 minuti.
+        Catodo: **Al³⁺ + 3 e⁻ → Al**; anodo: **C + 2 O²⁻ → CO₂ + 4 e⁻** (è il carbonio degli anodi a ossidarsi, e si consuma). Moli di Al: $0{,}500/26{,}98 = 0{,}0185$; moli di elettroni: $3 \times 0{,}0185 = 0{,}0556$; $Q = 0{,}0556 \times 96\,500 = 5{,}37\cdot10^3$ C; $t = Q/i = 3{,}58\cdot10^3$ s, circa 59,6 minuti.
 
 2. In una soluzione di nitrato d'argento, fra due elettrodi d'argento, passa una corrente costante. Dopo 20,0 minuti il catodo è aumentato di 3,020 g. Quanta carica è passata, e con quale corrente? Che cosa succede all'anodo?
 

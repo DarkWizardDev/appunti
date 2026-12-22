@@ -502,7 +502,7 @@ La sintesi dell'ammoniaca,
 7. In un recipiente da 1,00 L a 375 K si introducono 0,100 mol di SO₂Cl₂. All'equilibrio SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g) la pressione totale è 4,00 atm. Calcola $K_p$.
 
     ??? question "Soluzione"
-        Moli totali all'equilibrio: $n = PV/RT = 4{,}00 / (0{,}0821 \times 375) = 0{,}130$ mol, quindi $x = 0{,}030$ mol. Con $RT/V = 30{,}8$ atm/mol: $p_{SO_2} = p_{Cl_2} = 0{,}92$ atm, $p_{SO_2Cl_2} = 0{,}070 \times 30{,}8 = 2{,}15$ atm. $K_p = 0{,}92^2 / 2{,}15 \approx 0{,}40$.
+        Moli totali all'equilibrio: $n = PV/RT = 4{,}00 / (0{,}0821 \times 375) = 0{,}130$ mol, quindi $x = 0{,}030$ mol. Con $RT/V = 30{,}8$ atm/mol: $p_{SO_2} = p_{Cl_2} = 0{,}92$ atm, $p_{SO_2Cl_2} = 0{,}070 \times 30{,}8 = 2{,}15$ atm. $K_p = 0{,}92^2 / 2{,}15 \approx 0{,}39$.
 
 8. Per CO₂(g) + H₂(g) ⇌ CO(g) + H₂O(g), a una certa temperatura, $K_p = 1{,}00$. In un reattore c'è CO₂ a 1,00 atm. Quale pressione iniziale di H₂ serve perché all'equilibrio la pressione di CO sia 0,80 atm?
 

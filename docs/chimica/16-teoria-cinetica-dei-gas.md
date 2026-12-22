@@ -45,6 +45,7 @@ Si immagini un recipiente cubico di lato $L$ con dentro $N$ molecole di massa $m
     $$P = \frac{N m \overline{v_x^2}}{L^3} = \frac{N m \overline{v_x^2}}{V}$$
 
     dove $\overline{v_x^2}$ è il valor medio di $v_x^2$.
+
 5. Il moto è casuale, quindi nessuna direzione è privilegiata: $\overline{v_x^2} = \overline{v_y^2} = \overline{v_z^2}$, e poiché $v^2 = v_x^2 + v_y^2 + v_z^2$ ognuna vale un terzo di $\overline{v^2}$. Si ottiene:
 
     $$PV = \frac{1}{3} N m \overline{v^2}$$
@@ -85,7 +86,7 @@ Dall'energia cinetica di una mole si ricava la **velocità quadratica media** $u
 
 $$u_{rms} = \sqrt{\overline{v^2}} = \sqrt{\frac{3RT}{M}}$$
 
-Per avere il risultato in m/s si usano $R = 8{,}314$ J/(mol·K) e la massa molare $M$ in **kg/mol**: 28,0 g/mol diventano 0,0280 kg/mol. Con $M$ in g/mol la velocità risulterebbe sbagliata di un fattore $\sqrt{1000} \approx 31,6$.
+Per avere il risultato in m/s si usano $R = 8{,}314$ J/(mol·K) e la massa molare $M$ in **kg/mol**: 28,0 g/mol diventano 0,0280 kg/mol. Con $M$ in g/mol la velocità risulterebbe sbagliata di un fattore $\sqrt{1000} \approx 31{,}6$.
 
 La formula dice che, alla stessa temperatura, le molecole leggere si muovono più veloci di quelle pesanti, in proporzione a $1/\sqrt M$: tutte hanno la stessa energia, ma con una massa minore la stessa energia richiede una velocità maggiore.
 
@@ -150,18 +151,17 @@ L'energia cinetica media è fissata dalla temperatura, ma le singole molecole no
     </g>
   </g>
   <g fill="currentColor" font-size="12" font-family="sans-serif">
-    <text x="4" y="24">frazione</text>
-    <text x="4" y="38">di molecole</text>
+    <text x="56" y="20">frazione di molecole</text>
     <text x="46" y="228">0</text>
     <text x="127" y="228">400</text>
     <text x="215" y="228">800</text>
     <text x="300" y="228">1200</text>
     <text x="388" y="228">1600</text>
     <text x="300" y="246">velocità (m/s)</text>
-    <text x="168" y="30">300 K</text>
+    <text x="182" y="40">300 K</text>
     <text x="232" y="104">1000 K</text>
-    <text x="112" y="196" font-size="10">u_mp</text>
-    <text x="166" y="196" font-size="10">u_rms</text>
+    <text x="112" y="196" font-size="10">u<tspan dy="3" font-size="8">mp</tspan></text>
+    <text x="166" y="196" font-size="10">u<tspan dy="3" font-size="8">rms</tspan></text>
   </g>
 </svg>
 <figcaption>Distribuzione delle velocità delle molecole di N₂ a 300 K (linea continua) e a 1000 K (tratteggio). Le linee verticali sottili segnano, a 300 K, la velocità più probabile, quella media e quella quadratica media.</figcaption>

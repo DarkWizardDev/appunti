@@ -136,7 +136,7 @@ NH₃ + H⁺ → NH₄⁺
 
 Nello ione ammonio i quattro legami N–H sono identici: non c'è modo di dire quale fosse quello dativo. Allo stesso modo l'acqua lega un H⁺ formando lo ione ossonio H₃O⁺.
 
-Anche nell'acido nitrico si può descrivere un legame dativo. L'azoto ha cinque elettroni di valenza, ne usa tre per legarsi a tre ossigeni (uno dei quali porta l'idrogeno) e poi cede la propria coppia solitaria a uno degli ossigeni; con il terzo forma un doppio legame. Così l'azoto impiega tutti e cinque i suoi elettroni. La sezione 5 mostra lo stesso legame descritto con le cariche formali.
+Anche nell'acido nitrico si può descrivere un legame dativo. L'azoto ha cinque elettroni di valenza: uno serve per il legame singolo con l'ossigeno che porta l'idrogeno, due per il doppio legame con un secondo ossigeno; gli ultimi due, la coppia solitaria, sono donati al terzo ossigeno in un legame dativo. Così l'azoto impiega tutti e cinque i suoi elettroni. La sezione 5 mostra lo stesso legame descritto con le cariche formali.
 
 ---
 
