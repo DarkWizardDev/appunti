@@ -13,6 +13,12 @@ Il sito mostra solo le prime cinque (vedi hooks/novita.py): le più vecchie spar
 e si possono cancellare anche da questo file.
 -->
 
+## 22 dicembre 2026 · Analisi ricontrollata da cima a fondo
+
+- Analisi, tutti i 24 capitoli: definizioni, dimostrazioni, esempi ed esercizi riletti e ricalcolati. Corretti l'esempio sulla differenza di funzioni crescenti ([capitolo 6](analisi/06-funzioni.md#42-somme-di-funzioni-monotone)), il campione per l'ordine di infinitesimo ([capitolo 12](analisi/12-simboli-di-landau.md#51-ordine-rispetto-a-un-campione)) e le condizioni sulle regole di derivazione ([capitolo 13](analisi/13-derivata.md#4-regole-di-derivazione)).
+- Ipotesi più precise in altri punti: punti di non derivabilità ([capitolo 13](analisi/13-derivata.md#52-classificazione)), flessi con le derivate successive ([capitolo 16](analisi/16-formula-di-taylor.md#6-classificare-i-punti-stazionari)), sostituzione nell'integrale definito ([capitolo 19](analisi/19-integrale-definito.md)), soluzioni costanti ([capitolo 22](analisi/22-equazioni-a-variabili-separabili.md)).
+- Grafici ritoccati dove le etichette finivano sopra le curve, ed elenchi che prima non andavano a capo nei capitoli 9, 12, 14, 16 e 19.
+
 ## 18 dicembre 2026 · Teoremi sui limiti passo per passo
 
 - Analisi, [capitolo 10](analisi/10-limiti-di-funzioni.md#3-teoremi-sui-limiti): le dimostrazioni dei teoremi sui limiti (unicità, permanenza del segno, carabinieri, limitatezza locale, prodotto) sono riscritte con un'idea iniziale a parole, i passaggi numerati e il perché di ogni scelta di ε e δ. Un riquadro spiega le tre mosse che tornano in tutte le dimostrazioni.

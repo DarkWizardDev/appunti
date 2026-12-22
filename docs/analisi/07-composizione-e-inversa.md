@@ -146,7 +146,7 @@ Se $(x, y) \in G_f$, allora $(y, x) \in G_{f^{-1}}$: il grafico dell'inversa si 
     <text x="127.8" y="137.8" text-anchor="end">1</text>
     <text x="182.4" y="39.7" text-anchor="start" font-size="12">y = eˣ</text>
     <text x="231.1" y="145.1" text-anchor="start" font-size="12">y = ln x</text>
-    <text x="240.8" y="68.9" text-anchor="end" font-size="11">y = x</text>
+    <text x="222.0" y="92.0" text-anchor="start" font-size="11">y = x</text>
   </g>
 </svg>
 <figcaption>Il grafico di y = ln x (tratteggio) è il simmetrico del grafico di y = eˣ rispetto alla bisettrice y = x.</figcaption>

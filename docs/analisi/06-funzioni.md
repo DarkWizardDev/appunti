@@ -271,7 +271,7 @@ La monotonia è una proprietà **relativa a un insieme**: $x^2$ è strettamente 
     <text x="374.0" y="208.0">x</text>
     <text x="183.0" y="22.0">y</text>
     <text x="223.0" y="208.0" text-anchor="middle">1</text>
-    <text x="171.0" y="136.0" text-anchor="end">2</text>
+    <text x="171.0" y="127.0" text-anchor="end">2</text>
   </g>
 </svg>
 <figcaption>La funzione g: costante per x ≤ 1, poi cresce come x + 1. È crescente su tutto ℝ, ma strettamente crescente solo su [1, +∞).</figcaption>
@@ -302,7 +302,7 @@ Il viceversa è falso: $1/x$ è iniettiva su $\mathbb{R} \setminus \{0\}$ ma non
 Se $f$ e $g$ sono entrambe crescenti su $A$, anche $f + g$ lo è: da $x_1 < x_2$ segue $f(x_1) + g(x_1) \leq f(x_2) + g(x_2)$. Se almeno una delle due è strettamente crescente, la somma è strettamente crescente. Per esempio $3^x + x^3$ è strettamente crescente su $\mathbb{R}$.
 
 !!! warning "Attenzione"
-    La differenza di due crescenti non ha monotonia prevedibile: $x - x^2$ cresce su $(-\infty, \tfrac{1}{2}]$ e decresce dopo.
+    La differenza di due crescenti non ha monotonia prevedibile. Su $[0, +\infty)$ sia $x$ sia $x^2$ sono crescenti, ma $x - x^2$ cresce su $[0, \tfrac{1}{2}]$ e decresce su $[\tfrac{1}{2}, +\infty)$.
 
 ---
 
@@ -356,7 +356,7 @@ Per studiare una funzione pari o dispari basta studiarla per $x \geq 0$ e ricava
     f(x + T) = f(x).
     $$
 
-    Allora anche $2T, 3T, \dots$ (e in generale $kT$, $k \in \mathbb{Z}$, $k \neq 0$) sono periodi. Il **periodo minimo** è il più piccolo $T > 0$ con questa proprietà.
+    Allora anche $2T, 3T, \dots$ (e in generale $kT$ con $k$ intero positivo) sono periodi. Il **periodo minimo**, se esiste, è il più piccolo $T > 0$ con questa proprietà. (Una funzione costante è periodica di ogni periodo $T > 0$, quindi non ha periodo minimo.)
 
 A parole: spostandosi di $T$ verso destra si ritrova lo stesso valore, qualunque sia il punto di partenza. Il grafico è fatto di un pezzo lungo $T$ ripetuto all'infinito, come una carta da parati.
 

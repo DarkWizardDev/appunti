@@ -88,7 +88,7 @@ Ogni numero si può scrivere come **allineamento decimale**. Dividendo $m$ per $
 Esempi: $\tfrac{3}{8} = 0{,}375$ (finito); $\tfrac{2}{3} = 0{,}\overline{6}$; $\tfrac{5}{7} = 0{,}\overline{714285}$ (periodo di 6 cifre); $\sqrt{2} = 1{,}41421356\ldots$ e $\pi = 3{,}14159265\ldots$ non hanno periodo.
 
 !!! warning "Attenzione"
-    La scrittura decimale non è sempre unica: $0{,}\overline{9} = 1$. Infatti, posto $x = 0{,}\overline{9}$, si ha $10x = 9{,}\overline{9}$ e sottraendo $9x = 9$, cioè $x = 1$. Lo stesso vale per ogni numero con scrittura finita: $2{,}5 = 2{,}4\overline{9}$.
+    La scrittura decimale non è sempre unica: $0{,}\overline{9} = 1$. Infatti, posto $x = 0{,}\overline{9}$, si ha $10x = 9{,}\overline{9}$ e sottraendo $9x = 9$, cioè $x = 1$. Lo stesso vale per ogni numero diverso da 0 con scrittura finita: $2{,}5 = 2{,}4\overline{9}$.
 
 ### 2.3 I numeri reali
 

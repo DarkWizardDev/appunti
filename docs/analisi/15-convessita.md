@@ -31,7 +31,7 @@ La derivata prima dice se una funzione sale o scende; la derivata seconda dice *
     <text x="216.0" y="22.0">y</text>
     <text x="167.1" y="179.3" text-anchor="middle">−1</text>
     <text x="252.9" y="179.3" text-anchor="middle">1</text>
-    <text x="210.0" y="183.3" text-anchor="middle" font-size="11">convessa</text>
+    <text x="215.0" y="118.0" text-anchor="start" font-size="11">convessa</text>
     <text x="347.1" y="110.0" text-anchor="middle" font-size="11">concava</text>
     <text x="72.9" y="110.0" text-anchor="middle" font-size="11">concava</text>
   </g>
@@ -171,7 +171,7 @@ Monotonia e convessità permettono di tracciare il grafico qualitativo di una fu
 5. **derivata seconda**: segno di $f''$, intervalli di convessità e concavità, flessi;
 6. grafico.
 
-Per gli asintoti obliqui: la retta $y = mx + q$ è asintoto per $x \to +\infty$ se $m = \lim \dfrac{f(x)}{x}$ e $q = \lim\big(f(x) - mx\big)$ esistono finiti.
+Per gli asintoti obliqui: la retta $y = mx + q$ è asintoto per $x \to +\infty$ se $m = \lim \dfrac{f(x)}{x}$ e $q = \lim\big(f(x) - mx\big)$ esistono finiti. Se $m = 0$ la retta è $y = q$, cioè un asintoto orizzontale: si parla di asintoto obliquo quando $m \neq 0$.
 
 ### Esempio svolto
 

@@ -357,7 +357,7 @@ che non dipende da quanto si allunga la molla all'inizio.
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="426" y="123.0" font-style="italic">t</text>
     <text x="46.0" y="24" font-style="italic">x</text>
-    <text x="215.6" y="123.4" text-anchor="middle" font-size="11">T ≈ 1,57</text>
+    <text x="203.0" y="123.4" text-anchor="start" font-size="11">T ≈ 1,57</text>
     <text x="391.1" y="123.4" text-anchor="middle" font-size="11">2T</text>
     <text x="34.4" y="42.6" text-anchor="end" font-size="11">A</text>
     <text x="34.4" y="179.6" text-anchor="end" font-size="11">−A</text>

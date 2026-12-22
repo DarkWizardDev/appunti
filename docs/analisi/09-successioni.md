@@ -187,7 +187,7 @@ $$
         \binom{n}{k}\frac{1}{n^k} = \frac{1}{k!}\cdot\frac{n}{n}\cdot\frac{n-1}{n}\cdots\frac{n-k+1}{n} = \frac{1}{k!}\left(1 - \frac{1}{n}\right)\left(1 - \frac{2}{n}\right)\cdots\left(1 - \frac{k-1}{n}\right).
         $$
 
-    2. **Crescenza.** Passando da $n$ a $n + 1$, ogni fattore $\left(1 - \frac{j}{n}\right)$ diventa $\left(1 - \frac{j}{n+1}\right)$, che è più grande: ogni addendo cresce. In più $a_{n+1}$ ha un addendo positivo in più ($k = n + 1$). Quindi $a_{n+1} > a_n$.
+    2. **Crescenza.** Passando da $n$ a $n + 1$, ogni fattore $\left(1 - \frac{j}{n}\right)$ diventa $\left(1 - \frac{j}{n+1}\right)$, che è più grande: nessun addendo diminuisce (quelli con $k = 0$ e $k = 1$ restano uguali a 1, gli altri crescono). Inoltre $a_{n+1}$ ha un addendo positivo in più ($k = n + 1$). Quindi $a_{n+1} > a_n$.
     3. **Limitazione.** Ogni fattore $\left(1 - \frac{j}{n}\right)$ è al più 1, quindi l'addendo $k$-esimo è al più $\frac{1}{k!}$. Inoltre $k! = 1 \cdot 2 \cdot 3 \cdots k \geq 1 \cdot 2 \cdot 2 \cdots 2 = 2^{k-1}$, cioè $\frac{1}{k!} \leq \frac{1}{2^{k-1}}$. Sommando (l'addendo $k = 0$ vale 1):
 
         $$
@@ -336,6 +336,7 @@ Dimostrazioni di due passaggi con il criterio del rapporto. In entrambi i casi s
     $$
 
     perché $\frac{n+1}{n} = 1 + \frac{1}{n} \to 1$ e $q > 1$. Per il criterio, $a_n \to 0$.
+
 - $a_n = \dfrac{n!}{n^n}$. Usando $(n+1)! = (n+1)\,n!$:
 
     $$
