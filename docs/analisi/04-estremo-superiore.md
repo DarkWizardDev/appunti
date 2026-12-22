@@ -97,7 +97,7 @@ Relazione con massimo e minimo:
 - viceversa, se $\sup A \in A$, allora $\sup A$ è il massimo;
 - lo stesso vale per minimo ed estremo inferiore.
 
-Il sup quindi c'è anche quando il massimo manca, e «al più» non appartiene all'insieme.
+Quindi un insieme non vuoto e limitato superiormente ha sempre il sup, anche quando non ha massimo: in quel caso il sup semplicemente non appartiene all'insieme.
 
 ### 3.1 Caratterizzazione con ε
 

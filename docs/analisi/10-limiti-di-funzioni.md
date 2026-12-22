@@ -107,8 +107,8 @@ La conseguenza più utile è un criterio di **non esistenza**: se si trovano due
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="414.0" y="126.0">x</text>
     <text x="226.0" y="22.0">y</text>
-    <text x="214.0" y="56.9" text-anchor="end">1</text>
-    <text x="214.0" y="171.1" text-anchor="end">−1</text>
+    <text x="226.0" y="47.5" text-anchor="start">1</text>
+    <text x="226.0" y="181.0" text-anchor="start">−1</text>
   </g>
 </svg>
 <figcaption>y = sin(1/x): avvicinandosi a 0 la funzione oscilla sempre più rapidamente fra −1 e 1, e non ha limite.</figcaption>
@@ -349,10 +349,10 @@ L'ipotesi $g(x) \neq y_0$ serve perché il limite di $f$ in $y_0$ non dice nulla
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="28" y="215">O</text>
     <text x="204" y="215">A</text>
-    <text x="160" y="104">B</text>
+    <text x="165" y="97">B</text>
     <text x="204" y="90">C</text>
     <text x="75" y="193">x</text>
-    <text x="150" y="160">sin x</text>
+    <text x="146" y="160" text-anchor="end">sin x</text>
     <text x="206" y="150">tan x</text>
   </g>
 </svg>
@@ -392,7 +392,7 @@ L'ipotesi $g(x) \neq y_0$ serve perché il limite di $f$ in $y_0$ non dice nulla
 3. **Carabinieri.** Per $x \to 0^+$ si ha $\cos x \to 1$, e la costante 1 tende a 1. La funzione $\frac{\sin x}{x}$ è stretta fra due funzioni che tendono a 1, quindi $\lim_{x \to 0^+} \frac{\sin x}{x} = 1$.
 4. **Limite sinistro.** La funzione è pari: $\frac{\sin(-x)}{-x} = \frac{-\sin x}{-x} = \frac{\sin x}{x}$. Il suo grafico è simmetrico rispetto all'asse $y$, quindi il limite per $x \to 0^-$ è uguale a quello per $x \to 0^+$, cioè 1. I due limiti laterali coincidono, e il limite vale 1.
 
-Dagli altri limiti fondamentali, $\lim_{n}\left(1 + \frac{1}{n}\right)^n = e$ e la continuità di esponenziale e logaritmo, si ricava l'intera tabella.
+Da questo limite, da $\lim_{n}\left(1 + \frac{1}{n}\right)^n = e$ e dalla continuità di esponenziale e logaritmo si ricava l'intera tabella.
 
 !!! tip "Da ricordare: limiti notevoli per x → 0"
     | Limite | Valore |

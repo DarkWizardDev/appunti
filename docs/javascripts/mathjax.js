@@ -8,6 +8,11 @@ window.MathJax = {
   options: {
     ignoreHtmlClass: ".*|",
     processHtmlClass: "arithmatex"
+  },
+  // Le formule si disegnano una volta sola, più sotto. Con anche il passaggio automatico
+  // all'avvio, il secondo ridisegna la copia nascosta per i lettori di schermo.
+  startup: {
+    typeset: false
   }
 };
 
