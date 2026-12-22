@@ -136,7 +136,7 @@ Per un minimo il ragionamento è lo stesso con i segni rovesciati.
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="334.0" y="212.2">x</text>
     <text x="72.7" y="22.0">y</text>
-    <text x="51.4" y="163.5" text-anchor="end">A</text>
+    <text x="48.0" y="187.0" text-anchor="end">A</text>
     <text x="298.2" y="13.9" text-anchor="start">B</text>
     <text x="293.3" y="212.2" text-anchor="middle">b</text>
     <text x="89.7" y="212.2" text-anchor="middle">c₁</text>
@@ -165,6 +165,7 @@ Geometricamente: c'è un punto in cui la tangente è **parallela alla corda** ch
     $$
 
     È la differenza fra $f$ e la retta $y = m(x - a)$, che ha la stessa pendenza della corda.
+
 2. **Ipotesi di Rolle.** $g$ è continua su $[a, b]$ e derivabile su $(a, b)$, perché lo sono $f$ e la retta. Agli estremi:
 
     $$
@@ -172,6 +173,7 @@ Geometricamente: c'è un punto in cui la tangente è **parallela alla corda** ch
     $$
 
     dove si è usato $m(b - a) = f(b) - f(a)$, che è la definizione di $m$. Quindi $g(a) = g(b)$.
+
 3. **Applicazione.** Per Rolle esiste $c \in (a, b)$ con $g'(c) = 0$. Poiché $g'(x) = f'(x) - m$, questo vuol dire $f'(c) = m$, che è la tesi.
 
 Rolle è il caso particolare di Lagrange in cui la corda è orizzontale.
@@ -260,6 +262,7 @@ Il teorema di Lagrange ha una versione per due funzioni, da cui segue un metodo 
     $$
 
     Le parentesi sono numeri fissi, quindi $h$ è continua su $[a, b]$ e derivabile su $(a, b)$.
+
 3. **Valori agli estremi.** Sviluppando i prodotti:
 
     $$
@@ -271,6 +274,7 @@ Il teorema di Lagrange ha una versione per due funzioni, da cui segue un metodo 
     $$
 
     Quindi $h(a) = h(b)$.
+
 4. **Rolle.** Esiste $c \in (a, b)$ con $h'(c) = 0$. Poiché $h'(x) = f'(x)\big(g(b) - g(a)\big) - g'(x)\big(f(b) - f(a)\big)$, questo vuol dire
 
     $$
@@ -371,7 +375,7 @@ Gli altri casi si riconducono a questo:
     ??? question "Soluzione"
         $h(x) = \arctan x + \arctan\tfrac{1}{x}$: $h'(x) = \dfrac{1}{1 + x^2} + \dfrac{1}{1 + 1/x^2}\cdot\left(-\dfrac{1}{x^2}\right) = 0$. Sull'intervallo $(0, +\infty)$ $h$ è costante, $h(1) = \tfrac{\pi}{4} + \tfrac{\pi}{4} = \tfrac{\pi}{2}$. Su $(-\infty, 0)$ è costante anch'essa, ma vale $h(-1) = -\tfrac{\pi}{2}$: il dominio non è un intervallo.
 
-5. Verificare che $f(x) = \begin{cases} x^2 - 2x & x \leq 2 \\ 2x - 4 - (x - 2)^2 & x > 2 \end{cases}$ soddisfa le ipotesi di Rolle su $[0, 4]$ e trovare il punto $c$.
+5. Verificare che $f(x) = \begin{cases} x^2 - 2x & x \leq 2 \\ 2x - 4 - (x - 2)^2 & x > 2 \end{cases}$ soddisfa le ipotesi di Rolle su $[0, 4]$ e trovare i punti $c$.
 
     ??? question "Soluzione"
         Continuità in 2: entrambi i tratti valgono $0$. Derivate: $2x - 2 \to 2$ a sinistra, $2 - 2(x - 2) \to 2$ a destra: derivabile. $f(0) = 0$, $f(4) = 4 - 4 = 0$. $f' = 0$: nel primo tratto $x = 1$; nel secondo $2 - 2(x - 2) = 0$, $x = 3$. I punti sono $c = 1$ e $c = 3$.

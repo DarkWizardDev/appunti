@@ -44,7 +44,7 @@ Esempi:
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="354.0" y="155.7">x</text>
     <text x="190.1" y="22.0">y</text>
-    <text x="278.9" y="155.7" text-anchor="middle">x₀</text>
+    <text x="274.0" y="133.0" text-anchor="end">x₀</text>
   </g>
 </svg>
 <figcaption>Tre primitive F(x) + c della stessa funzione: sono traslate in verticale e nello stesso punto x₀ hanno tangenti parallele, perché la derivata è la stessa.</figcaption>

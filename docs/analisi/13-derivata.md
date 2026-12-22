@@ -37,8 +37,8 @@ La derivata misura quanto rapidamente cambia una funzione: geometricamente è la
     <text x="314.3" y="21.9" text-anchor="end">Q</text>
     <text x="282.1" y="176.1" text-anchor="middle" font-size="11">Δx</text>
     <text x="329.0" y="95.5" text-anchor="start" font-size="11">Δf</text>
-    <text x="364.1" y="84.6" text-anchor="end" font-size="11">tangente</text>
-    <text x="364.1" y="38.8" text-anchor="end" font-size="11">secante</text>
+    <text x="345.0" y="53.0" text-anchor="start" font-size="11">tangente</text>
+    <text x="272.0" y="95.0" text-anchor="end" font-size="11">secante</text>
   </g>
 </svg>
 <figcaption>Quando Q si avvicina a P lungo la curva, la secante PQ (tratteggio) ruota fino alla tangente in P; la pendenza Δf/Δx tende alla derivata f′(x₀).</figcaption>
@@ -165,7 +165,7 @@ $$
     | $\ln\lvert x\rvert$ | $\dfrac{1}{x}$ | | $\sinh x$ | $\cosh x$ |
     | $\log_a x$ | $\dfrac{1}{x\ln a}$ | | $\cosh x$ | $\sinh x$ |
     | $\sin x$ | $\cos x$ | | $\lvert x\rvert$ | $\operatorname{sgn} x$ ($x \neq 0$) |
-    | $\cos x$ | $-\sin x$ | | | |
+    | $\cos x$ | $-\sin x$ | | $\operatorname{arccot} x$ | $-\dfrac{1}{1 + x^2}$ |
 
 ---
 
@@ -182,7 +182,7 @@ $$
     \end{aligned}
     $$
 
-    (le ultime due dove $g \neq 0$).
+    (quelle di $\frac{1}{g}$ e $\frac{f}{g}$ dove $g \neq 0$).
 
 **Dimostrazione del prodotto.** Bisogna calcolare il limite del rapporto incrementale di $fg$. Nel numeratore cambiano insieme sia $f$ sia $g$; il trucco è farle cambiare una alla volta, aggiungendo e togliendo il termine «misto» $f(x + h)g(x)$:
 
@@ -293,7 +293,7 @@ $f$ è derivabile in $x_0$ se e solo se le derivate destra e sinistra esistono f
 <svg viewBox="0 0 200 150" width="200" role="img" aria-label="Punto angoloso" style="max-width:100%;height:auto">
   <g fill="none" stroke="currentColor">
     <line x1="10" y1="120" x2="190" y2="120" stroke-width="1"/>
-    <line x1="100" y1="140" x2="100" y2="10" stroke-width="1"/>
+    <line x1="100" y1="130" x2="100" y2="10" stroke-width="1"/>
     <path d="M 20 40 L 100 110 Q 140 50 185 30" stroke-width="2.2"/>
   </g>
   <g fill="currentColor" font-size="12" font-family="sans-serif" text-anchor="middle"><text x="100" y="146">punto angoloso</text></g>
@@ -301,7 +301,7 @@ $f$ è derivabile in $x_0$ se e solo se le derivate destra e sinistra esistono f
 <svg viewBox="0 0 200 150" width="200" role="img" aria-label="Cuspide" style="max-width:100%;height:auto">
   <g fill="none" stroke="currentColor">
     <line x1="10" y1="120" x2="190" y2="120" stroke-width="1"/>
-    <line x1="100" y1="140" x2="100" y2="10" stroke-width="1"/>
+    <line x1="100" y1="130" x2="100" y2="10" stroke-width="1"/>
     <path d="M 20 30 Q 90 40 100 110 Q 110 40 180 30" stroke-width="2.2"/>
   </g>
   <g fill="currentColor" font-size="12" font-family="sans-serif" text-anchor="middle"><text x="100" y="146">cuspide</text></g>
@@ -309,12 +309,12 @@ $f$ è derivabile in $x_0$ se e solo se le derivate destra e sinistra esistono f
 <svg viewBox="0 0 200 150" width="200" role="img" aria-label="Flesso a tangente verticale" style="max-width:100%;height:auto">
   <g fill="none" stroke="currentColor">
     <line x1="10" y1="120" x2="190" y2="120" stroke-width="1"/>
-    <line x1="100" y1="140" x2="100" y2="10" stroke-width="1"/>
+    <line x1="100" y1="130" x2="100" y2="10" stroke-width="1"/>
     <path d="M 20 105 Q 92 100 100 70 Q 108 40 180 35" stroke-width="2.2"/>
   </g>
   <g fill="currentColor" font-size="12" font-family="sans-serif" text-anchor="middle"><text x="100" y="146">flesso a tangente verticale</text></g>
 </svg>
-<figcaption>I tre tipi di punti in cui una funzione continua non è derivabile.</figcaption>
+<figcaption>I tre casi più comuni di punti in cui una funzione continua non è derivabile.</figcaption>
 </figure>
 
 Sia $f$ continua in $x_0$ ma non derivabile.
@@ -325,6 +325,8 @@ Sia $f$ continua in $x_0$ ma non derivabile.
     | **punto angoloso** | diverse, almeno una finita | $\lvert x - 2\rvert$ in $2$: $f'_- = -1$, $f'_+ = 1$ |
     | **cuspide** | infinite di segno opposto | $\sqrt{\lvert x\rvert}$ in $0$: $f'_- = -\infty$, $f'_+ = +\infty$ |
     | **flesso a tangente verticale** | infinite dello stesso segno | $\sqrt[3]{x}$ in $0$: entrambe $+\infty$ |
+
+Questi tre casi coprono tutte le situazioni in cui le derivate laterali esistono, finite o infinite. Può anche succedere che una derivata laterale non esista affatto: $f(x) = x\sin\frac{1}{x}$, con $f(0) = 0$, è continua in $0$, ma il rapporto incrementale $\frac{f(h) - f(0)}{h} = \sin\frac{1}{h}$ oscilla fra $-1$ e $1$ e non ha limite.
 
 **Esempio.** $f(x) = e^{\sqrt{|x|}}$ in $0$. Per $h \to 0^+$, usando $e^t = 1 + t + o(t)$:
 

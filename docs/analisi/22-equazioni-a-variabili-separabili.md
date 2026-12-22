@@ -140,7 +140,7 @@ y(x_0) = y_0
 \qquad h \in C(I),\ g \in C(J),\ x_0 \in I,\ y_0 \in J.
 $$
 
-La costante $C$ si fissa imponendo $y(x_0) = y_0$. Se $g(y_0) = 0$, la soluzione è quella costante $y = y_0$.
+La costante $C$ si fissa imponendo $y(x_0) = y_0$. Se $g(y_0) = 0$, una soluzione è quella costante $y = y_0$; se $g$ è di classe $C^1$ è anche l'unica (si veda il paragrafo seguente).
 
 ---
 
@@ -314,7 +314,7 @@ $$
     <text x="216.0" y="24.0">y</text>
     <text x="204.0" y="211.7" text-anchor="end" font-size="11">1</text>
     <text x="204.0" y="163.5" text-anchor="end" font-size="11">3</text>
-    <text x="201.0" y="154.4" text-anchor="end" font-size="11">4</text>
+    <text x="217.0" y="157.0" text-anchor="start" font-size="11">4</text>
     <text x="288.8" y="252.7" text-anchor="start" font-size="11">√ln 3</text>
     <text x="131.2" y="252.7" text-anchor="end" font-size="11">−√ln 3</text>
     <text x="376.3" y="160.5" text-anchor="middle" font-size="11">y = 3</text>

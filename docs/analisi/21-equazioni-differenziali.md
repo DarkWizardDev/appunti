@@ -167,7 +167,7 @@ Non si chiede quanto vale $y'$ in qualche punto: bastano due condizioni su $y$ i
 
 ## 4. Equazioni del primo ordine
 
-Dal prossimo capitolo ci si limita al primo ordine in forma normale:
+Nei prossimi due capitoli ci si limita al primo ordine in forma normale:
 
 $$
 y' = f(x, y),

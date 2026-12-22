@@ -53,6 +53,7 @@ Ogni ipotesi in più migliora l'errore di un ordine. Se $f$ è derivabile due vo
     $$
 
     Inoltre, dire che $f$ è derivabile $n$ volte in $x_0$ significa che $f^{(n-1)}$ esiste in un intorno di $x_0$; quindi anche $R, R', \dots, R^{(n-1)}$ esistono in un intorno di $x_0$, e (essendo derivabili) sono continue.
+
 3. **Catena di forme $\tfrac{0}{0}$.** Il limite del punto 1 è una forma $\tfrac{0}{0}$, perché $R(x_0) = 0$. Derivando numeratore e denominatore si ottiene $\dfrac{R'(x)}{n(x - x_0)^{n-1}}$, ancora $\tfrac{0}{0}$ perché $R'(x_0) = 0$. Continuando, dopo $n - 1$ derivazioni:
 
     $$
@@ -111,7 +112,7 @@ Con $x_0 = 0$ il polinomio si chiama di **Mac Laurin**. Gli sviluppi da sapere:
     (1 + x)^\alpha &= 1 + \alpha x + \frac{\alpha(\alpha - 1)}{2!}x^2 + \frac{\alpha(\alpha - 1)(\alpha - 2)}{3!}x^3 + o(x^3) \\
     \sinh x &= x + \frac{x^3}{3!} + \frac{x^5}{5!} + \dots + \frac{x^{2n+1}}{(2n+1)!} + o(x^{2n+2}) \\
     \cosh x &= 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \dots + \frac{x^{2n}}{(2n)!} + o(x^{2n+1}) \\
-    \arctan x &= x - \frac{x^3}{3} + \frac{x^5}{5} - \dots + o(x^{2n+2}) \\
+    \arctan x &= x - \frac{x^3}{3} + \frac{x^5}{5} - \dots + (-1)^n\frac{x^{2n+1}}{2n+1} + o(x^{2n+2}) \\
     \tan x &= x + \frac{x^3}{3} + o(x^4)
     \end{aligned}
     $$
@@ -195,7 +196,7 @@ Con questo metodo si risolve anche il limite che con i soli asintotici dava un r
 Il segno del primo termine non nullo dello sviluppo decide il comportamento locale.
 
 !!! tip "Teorema"
-    Sia $f$ derivabile $m$ volte in $x_0$, con
+    Sia $f$ derivabile $m \geq 2$ volte in $x_0$, con
 
     $$
     f'(x_0) = f''(x_0) = \dots = f^{(m-1)}(x_0) = 0, \qquad f^{(m)}(x_0) \neq 0.
@@ -216,6 +217,7 @@ Nel secondo passaggio si è raccolto $(x - x_0)^m$: un $o\big((x - x_0)^m\big)$ 
 2. **Segno di $(x - x_0)^m$.** Dipende dalla parità di $m$.
     - **$m$ pari.** $(x - x_0)^m > 0$ sia a destra sia a sinistra di $x_0$. Quindi $f(x) - f(x_0)$ ha, da entrambi i lati, il segno di $f^{(m)}(x_0)$. Se $f^{(m)}(x_0) > 0$, vicino a $x_0$ si ha $f(x) > f(x_0)$: minimo relativo. Se $f^{(m)}(x_0) < 0$, $f(x) < f(x_0)$: massimo relativo.
     - **$m$ dispari.** $(x - x_0)^m$ è negativo a sinistra di $x_0$ e positivo a destra. Quindi $f(x) - f(x_0)$ cambia segno attraversando $x_0$. Poiché $f'(x_0) = 0$, la tangente in $x_0$ è la retta orizzontale $y = f(x_0)$, e $f$ sta sotto di essa da un lato e sopra dall'altro: è un flesso a tangente orizzontale. Se $f^{(m)}(x_0) > 0$, $f$ sta sotto a sinistra e sopra a destra (ascendente); se $f^{(m)}(x_0) < 0$, il contrario (discendente).
+3. **Perché è davvero un flesso.** Con $m$ dispari si ha $m \geq 3$, e lo sviluppo di $f''$ in $x_0$ è $f''(x) = \frac{f^{(m)}(x_0)}{(m-2)!}(x - x_0)^{m-2} + o\big((x - x_0)^{m-2}\big)$. Anche $m - 2$ è dispari, quindi, come nel punto 2, $f''$ cambia segno in $x_0$: la funzione passa da concava a convessa o viceversa.
 
 Il caso più comune è $m = 2$: se $f'(x_0) = 0$ e $f''(x_0) > 0$ c'è un minimo, se $f''(x_0) < 0$ un massimo.
 

@@ -137,6 +137,7 @@ Il senso della 6: vicino a 0, $x^2$ è molto più piccolo di $x$; quindi $o(x^2)
     $$
 
     (Semplificando $f_2$ e $g_2$ si ritrova il primo membro.) Il primo e il terzo fattore tendono a 1. Se $\frac{f_2}{g_2} \to L$, per l'algebra dei limiti $\frac{f_1}{g_1} \to 1 \cdot L \cdot 1 = L$. Viceversa, se esiste il limite di $\frac{f_1}{g_1}$, lo stesso ragionamento a ruoli scambiati dà quello di $\frac{f_2}{g_2}$.
+
 - *Prodotto.* Allo stesso modo
 
     $$
@@ -208,7 +209,7 @@ Per le funzioni **infinite** le parole si scambiano: se $\tfrac{f}{g} \to \infty
 
 ### 5.1 Ordine rispetto a un campione
 
-Per misurare l'ordine si fissa un **infinitesimo campione** $\varphi$: $|x - x_0|$ per $x \to x_0$, $\tfrac{1}{|x|}$ per $x \to \pm\infty$. (Gli **infiniti campione** sono $\tfrac{1}{|x - x_0|}$ e $|x|$.)
+Per misurare l'ordine si fissa un **infinitesimo campione** $\varphi$: $x - x_0$ per $x \to x_0$, $\tfrac{1}{x}$ per $x \to \pm\infty$. (Gli **infiniti campione** sono $\tfrac{1}{x - x_0}$ e $x$.)
 
 !!! tip "Da ricordare"
     $f$ è infinitesima di **ordine $\alpha > 0$** rispetto a $\varphi$ se
@@ -219,12 +220,15 @@ Per misurare l'ordine si fissa un **infinitesimo campione** $\varphi$: $|x - x_0
 
     In tal caso $f \sim l\,\varphi^\alpha$, e $l\,\varphi^\alpha$ si chiama **parte principale** di $f$.
 
+!!! warning "Attenzione"
+    Se $\alpha$ non è intero, $(x - x_0)^\alpha$ in generale ha senso solo per $x > x_0$. In quel caso si considera solo il limite destro, oppure si prende come campione il valore assoluto: $|x - x_0|$ (e $\tfrac{1}{|x|}$ all'infinito). Con $\alpha$ intero il valore assoluto non va messo: per $x \to 0$ il rapporto $\tfrac{\sin x}{x}$ tende a 1, mentre $\tfrac{\sin x}{|x|}$ tende a 1 da destra e a $-1$ da sinistra, quindi non ha limite.
+
 Esempi per $x \to 0$:
 
 - $\sin^2 x$ ha ordine 2: $\sin^2 x \sim x^2$.
 - $1 - \cos^2(3x) = \sin^2(3x) \sim 9x^2$: ordine 2, parte principale $9x^2$.
 - $\sqrt{\cos x} - 1 = \left(1 - \tfrac{x^2}{2} + o(x^2)\right)^{1/2} - 1 \sim -\tfrac{x^2}{4}$: ordine 2.
-- $e^{x^\alpha} - \cos x$ (con $\alpha > 0$) è $x^\alpha + \tfrac{x^2}{2} + o(x^\alpha) + o(x^2)$: ordine $\alpha$ se $\alpha < 2$, ordine 2 se $\alpha > 2$; se $\alpha = 2$ la parte principale è $\tfrac{3}{2}x^2$.
+- $e^{x^\alpha} - \cos x$ (con $\alpha > 0$ e $x \to 0^+$) è $x^\alpha + \tfrac{x^2}{2} + o(x^\alpha) + o(x^2)$: ordine $\alpha$ se $\alpha < 2$, ordine 2 se $\alpha > 2$; se $\alpha = 2$ la parte principale è $\tfrac{3}{2}x^2$.
 
 ---
 

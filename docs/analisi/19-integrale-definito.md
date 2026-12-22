@@ -181,7 +181,7 @@ La variabile di integrazione è «muta»: $\int_a^b f(x)\,dx = \int_a^b f(t)\,dt
     <text x="72.5" y="189.4" text-anchor="middle">a</text>
     <text x="334.6" y="189.4" text-anchor="middle">b</text>
     <text x="199.4" y="189.4" text-anchor="middle">c</text>
-    <text x="340.2" y="87.2" text-anchor="start" font-size="11">f(c)</text>
+    <text x="345.0" y="98.0" text-anchor="start" font-size="11">f(c)</text>
   </g>
 </svg>
 <figcaption>Teorema della media: esiste c in cui il valore f(c) è la media integrale; il rettangolo di base [a, b] e altezza f(c) (tratteggio) ha la stessa area della regione sotto il grafico.</figcaption>
@@ -217,6 +217,7 @@ Il numero $\frac{1}{b - a}\int_a^b f$ si chiama **media integrale** di $f$ su $[
     $$
 
     Dividendo per $b - a > 0$ si ottiene la prima tesi.
+
 3. **Caso continuo.** Sia $\mu = \frac{1}{b - a}\int_a^b f(x)\,dx$ la media, che per il punto 2 sta in $[m, M]$. Se $f$ è continua, per Weierstrass $m$ e $M$ sono il minimo e il massimo di $f$, e per il [teorema dei valori intermedi](11-continuita.md#5-il-teorema-dei-valori-intermedi) $f$ assume ogni valore fra $m$ e $M$. In particolare esiste $c \in [a, b]$ con $f(c) = \mu$; moltiplicando per $b - a$ si ha $\int_a^b f(x)\,dx = (b - a)\,f(c)$.
 
 Geometricamente, per $f \geq 0$: il rettangolo di base $[a, b]$ e altezza $f(c)$ ha la stessa area della regione sotto il grafico; le parti del sottografico che sporgono sopra il rettangolo compensano esattamente i vuoti sotto.
@@ -290,7 +291,7 @@ Conseguenze:
 **Esempio.** $\displaystyle\int_0^\pi\sin x\,dx = \big[-\cos x\big]_0^\pi = 1 + 1 = 2$.
 
 !!! tip "Da ricordare: sostituzione nell'integrale definito"
-    Con $t = \varphi(x)$, anche gli **estremi** si trasformano:
+    Sia $\varphi$ di classe $C^1$ su $[a, b]$ e $f$ continua su un intervallo che contiene i valori di $\varphi$. Con $t = \varphi(x)$, anche gli **estremi** si trasformano:
 
     $$
     \int_a^b f\big(\varphi(x)\big)\varphi'(x)\,dx = \int_{\varphi(a)}^{\varphi(b)}f(t)\,dt.
@@ -333,8 +334,8 @@ Conseguenze:
     <text x="153.4" y="22.0">y</text>
     <text x="82.2" y="218.4" text-anchor="middle">−1</text>
     <text x="277.8" y="218.4" text-anchor="middle">2</text>
-    <text x="294.1" y="33.4" text-anchor="start" font-size="11">y = x²</text>
-    <text x="317.0" y="67.9" text-anchor="end" font-size="11">y = x + 2</text>
+    <text x="299.0" y="29.0" text-anchor="start" font-size="11">y = x²</text>
+    <text x="292.0" y="74.0" text-anchor="start" font-size="11">y = x + 2</text>
   </g>
 </svg>
 <figcaption>La regione fra y = x + 2 (sopra) e y = x² (sotto), per x fra −1 e 2: la sua area è 9/2.</figcaption>
@@ -372,7 +373,7 @@ La funzione integrale è sempre «più regolare» della funzione integranda. Tre
 | --- | --- | --- |
 | $\operatorname{sgn} x$ (discontinua in 0) | $\lvert x\rvert$ | continua, non derivabile in 0 |
 | $\lvert x\rvert$ (continua, non derivabile in 0) | $\dfrac{x\lvert x\rvert}{2}$ | derivabile, con derivata $\lvert x\rvert$ continua: $C^1$ |
-| $\dfrac{1}{\sqrt[3]{x}}$ (illimitata vicino a 0) | $\dfrac{3}{2}\sqrt[3]{x^2}$ | continua, con tangente verticale in 0 |
+| $\dfrac{1}{\sqrt[3]{x}}$ (illimitata vicino a 0) | $\dfrac{3}{2}\sqrt[3]{x^2}$ | continua, non derivabile in 0 (cuspide) |
 
 Nel primo caso $|x|$ è una **primitiva generalizzata** di $\operatorname{sgn} x$: ha derivata $\operatorname{sgn} x$ in tutti i punti tranne uno. (Il terzo caso è un integrale improprio, perché la funzione non è limitata vicino a 0; si veda il [capitolo successivo](20-integrali-impropri.md).)
 

@@ -69,7 +69,7 @@ $$
 Si lavora dentro un insieme **universo** $U$ che contiene tutti gli insiemi considerati (per esempio $U = \mathbb{R}$).
 
 <figure>
-<svg viewBox="0 0 520 170" width="520" role="img" aria-label="Diagrammi di Venn di unione, intersezione e differenza" style="max-width:100%;height:auto">
+<svg viewBox="0 0 540 170" width="540" role="img" aria-label="Diagrammi di Venn di unione, intersezione e differenza" style="max-width:100%;height:auto">
   <defs>
     <clipPath id="venn-a1"><circle cx="65" cy="80" r="45"/></clipPath>
     <clipPath id="venn-a2"><circle cx="245" cy="80" r="45"/></clipPath>

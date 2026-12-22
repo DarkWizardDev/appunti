@@ -19,6 +19,12 @@ e si possono cancellare anche da questo file.
 - Corretti alcuni risultati numerici e un esercizio di [elettrolisi](chimica/30-elettrolisi.md#leggi-di-faraday); nuovo avviso sulla velocità a cui si riferisce la costante *k* nelle [leggi integrate](chimica/24-cinetica-chimica.md#5-concentrazione-e-tempo-le-leggi-integrate). Nelle [tabelle di dati](chimica/tabelle-dati.md#21-composti-inorganici) una nota segnala un valore anomalo per CS₂.
 - Sistemati i passaggi numerati che in alcuni esempi non apparivano come elenco, e le figure e gli schemi in cui le scritte si sovrapponevano alle linee.
 
+## 22 dicembre 2026 · Analisi ricontrollata da cima a fondo
+
+- Analisi, tutti i 24 capitoli: definizioni, dimostrazioni, esempi ed esercizi riletti e ricalcolati. Corretti l'esempio sulla differenza di funzioni crescenti ([capitolo 6](analisi/06-funzioni.md#42-somme-di-funzioni-monotone)), il campione per l'ordine di infinitesimo ([capitolo 12](analisi/12-simboli-di-landau.md#51-ordine-rispetto-a-un-campione)) e le condizioni sulle regole di derivazione ([capitolo 13](analisi/13-derivata.md#4-regole-di-derivazione)).
+- Ipotesi più precise in altri punti: punti di non derivabilità ([capitolo 13](analisi/13-derivata.md#52-classificazione)), flessi con le derivate successive ([capitolo 16](analisi/16-formula-di-taylor.md#6-classificare-i-punti-stazionari)), sostituzione nell'integrale definito ([capitolo 19](analisi/19-integrale-definito.md)), soluzioni costanti ([capitolo 22](analisi/22-equazioni-a-variabili-separabili.md)).
+- Grafici ritoccati dove le etichette finivano sopra le curve, ed elenchi che prima non andavano a capo nei capitoli 9, 12, 14, 16 e 19.
+
 ## 22 dicembre 2026 · Informatica ricontrollata
 
 - Informatica: riletti tutti i 29 capitoli e il Quiz, eseguito tutto il codice e rifatti i conti. Corretti alcuni errori, fra cui i dati elaborabili con un calcolatore più veloce ([capitolo 6](informatica/06-processore-e-ciclo-di-istruzione.md#42-lalgoritmo-conta-piu-del-processore)), il ciclo con i numeri decimali ([capitolo 4](informatica/04-numeri-reali-in-virgola-mobile.md#esercizi)) e la codifica predefinita dei file, che da Python 3.15 è UTF-8 ([capitolo 24](informatica/24-file-di-testo-e-csv.md#21-la-codifica)).

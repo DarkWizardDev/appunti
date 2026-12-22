@@ -108,7 +108,7 @@ Si dimostrano una alla volta, usando la prima disuguaglianza.
     |x + y|^2 = x^2 + 2xy + y^2, \qquad \big(|x| + |y|\big)^2 = x^2 + 2|x|\,|y| + y^2.
     $$
 
-    La differenza fra il secondo e il primo è $2\big(|xy| - xy\big)$, che è $\geq 0$ per la proprietà 2 applicata al numero $xy$. Si vede anche quando vale l'uguaglianza: esattamente quando $xy = |xy|$, cioè quando $xy \geq 0$, ossia $x$ e $y$ hanno lo stesso segno.
+    La differenza fra il secondo e il primo è $2\big(|xy| - xy\big)$, che è $\geq 0$ per la proprietà 2 applicata al numero $xy$. Si vede anche quando vale l'uguaglianza: esattamente quando $xy = |xy|$, cioè quando $xy \geq 0$, ossia $x$ e $y$ hanno lo stesso segno (o almeno uno dei due è nullo).
 
 ---
 
@@ -257,8 +257,8 @@ quindi $S = (-3, \tfrac{1}{3})$. In alternativa si possono disegnare i due grafi
     <text x="146.9" y="191.4" text-anchor="middle">-2</text>
     <text x="293.1" y="191.4" text-anchor="middle">2</text>
     <text x="366.2" y="191.4" text-anchor="middle">4</text>
-    <text x="214.0" y="144.8" text-anchor="end">1</text>
-    <text x="214.0" y="110.2" text-anchor="end">2</text>
+    <text x="214.0" y="136.0" text-anchor="end">1</text>
+    <text x="214.0" y="101.0" text-anchor="end">2</text>
   </g>
 </svg>
 <figcaption>Il grafico di y = ||x| − 2| e due rette orizzontali: la retta y = 1 lo taglia in quattro punti, la retta y = 2 in tre.</figcaption>

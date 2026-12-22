@@ -28,7 +28,7 @@ Potenze, radici, esponenziali, logaritmi, funzioni trigonometriche e iperboliche
     <text x="219.1" y="146.0" text-anchor="middle">1</text>
     <text x="100.9" y="146.0" text-anchor="middle">−1</text>
     <text x="154.0" y="102.8" text-anchor="end">1</text>
-    <text x="56.6" y="45.6" text-anchor="start" font-size="12">x²</text>
+    <text x="54.0" y="45.6" text-anchor="end" font-size="12">x²</text>
     <text x="222.0" y="45.6" text-anchor="start" font-size="12">x³</text>
   </g>
 </svg>
@@ -68,9 +68,8 @@ Tutte passano per $(0, 0)$ e $(1, 1)$. Per $|x| < 1$ più l'esponente è alto pi
     <text x="200.6" y="146.0" text-anchor="middle">1</text>
     <text x="119.4" y="146.0" text-anchor="middle">−1</text>
     <text x="154.0" y="102.8" text-anchor="end">1</text>
-    <text x="225.0" y="98.8" text-anchor="start" font-size="12">1/x²</text>
-    <text x="229.1" y="134.7" text-anchor="start" font-size="12"></text>
-    <text x="42.2" y="153.4" text-anchor="start" font-size="12">1/x</text>
+    <text x="105.0" y="66.0" text-anchor="end" font-size="12">1/x²</text>
+    <text x="42.2" y="166.0" text-anchor="start" font-size="12">1/x</text>
   </g>
 </svg>
 <figcaption>y = 1/x (tratteggio), dispari, e y = 1/x² (linea continua), pari. Gli assi sono asintoti.</figcaption>
@@ -140,7 +139,7 @@ Più in generale, per $x > 0$ e $\alpha \in \mathbb{R}$ si definisce $x^\alpha$ 
     <text x="154.0" y="174.0" text-anchor="end">1</text>
     <text x="200.6" y="219.3" text-anchor="middle">1</text>
     <text x="225.0" y="60.0" text-anchor="start" font-size="12">2ˣ</text>
-    <text x="42.2" y="60.0" text-anchor="start" font-size="12">(1/2)ˣ</text>
+    <text x="32.0" y="60.0" text-anchor="start" font-size="12">(1/2)ˣ</text>
   </g>
 </svg>
 <figcaption>y = 2ˣ (linea continua), crescente, e y = (1/2)ˣ (tratteggio), decrescente. Entrambe passano per (0, 1).</figcaption>
@@ -232,7 +231,7 @@ Per $x \to +\infty$ il logaritmo tende a $+\infty$ più lentamente di qualunque 
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="174" y="132">x</text>
     <text x="222" y="70">P</text>
-    <text x="222" y="112">sin x</text>
+    <text x="212" y="116" text-anchor="end">sin x</text>
     <text x="160" y="156">cos x</text>
     <text x="244" y="156">1</text>
     <text x="126" y="36">1</text>
@@ -287,11 +286,11 @@ Un modo per ricordare la riga del seno: $\tfrac{\sqrt{0}}{2}, \tfrac{\sqrt{1}}{2
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="414.0" y="116.0">x</text>
     <text x="170.1" y="22.0">y</text>
-    <text x="52.4" y="116.0" text-anchor="middle">−π</text>
-    <text x="220.0" y="116.0" text-anchor="middle">π/2</text>
-    <text x="275.9" y="116.0" text-anchor="middle">π</text>
-    <text x="331.8" y="116.0" text-anchor="middle">3π/2</text>
-    <text x="387.6" y="116.0" text-anchor="middle">2π</text>
+    <text x="48.0" y="116.0" text-anchor="end">−π</text>
+    <text x="215.0" y="116.0" text-anchor="end">π/2</text>
+    <text x="271.0" y="116.0" text-anchor="end">π</text>
+    <text x="337.0" y="116.0" text-anchor="start">3π/2</text>
+    <text x="392.0" y="116.0" text-anchor="start">2π</text>
     <text x="158.1" y="60.2" text-anchor="end">1</text>
     <text x="158.1" y="147.8" text-anchor="end">−1</text>
   </g>
@@ -333,8 +332,8 @@ Nessuna delle due è iniettiva su $\mathbb{R}$. Vale $\cos x = \sin\left(x + \tf
     <text x="414.0" y="136.0">x</text>
     <text x="226.0" y="22.0">y</text>
     <text x="101.2" y="136.0" text-anchor="middle">−π</text>
-    <text x="160.6" y="136.0" text-anchor="middle">−π/2</text>
-    <text x="279.4" y="136.0" text-anchor="middle">π/2</text>
+    <text x="164.0" y="136.0" text-anchor="start">−π/2</text>
+    <text x="283.0" y="136.0" text-anchor="start">π/2</text>
     <text x="338.8" y="136.0" text-anchor="middle">π</text>
     <text x="214.0" y="101.5" text-anchor="end">1</text>
   </g>
@@ -419,11 +418,11 @@ Seno, coseno e tangente non sono iniettive; restringendole a un intervallo su cu
     <text x="156.0" y="22.0">y</text>
     <text x="225.0" y="189.8" text-anchor="middle">1</text>
     <text x="75.0" y="189.8" text-anchor="middle">−1</text>
-    <text x="144.0" y="111.4" text-anchor="end">π/2</text>
+    <text x="156.0" y="106.0" text-anchor="start">π/2</text>
     <text x="144.0" y="244.3" text-anchor="end">−π/2</text>
     <text x="144.0" y="44.9" text-anchor="end">π</text>
-    <text x="191.3" y="167.5" text-anchor="start" font-size="12">arcsin</text>
-    <text x="78.8" y="80.8" text-anchor="start" font-size="12">arccos</text>
+    <text x="146.0" y="215.0" text-anchor="end" font-size="12">arcsin</text>
+    <text x="112.0" y="72.0" text-anchor="start" font-size="12">arccos</text>
   </g>
 </svg>
 <figcaption>y = arcsin x (linea continua), da [−1, 1] in [−π/2, π/2], e y = arccos x (tratteggio), da [−1, 1] in [0, π].</figcaption>
@@ -448,9 +447,9 @@ Seno, coseno e tangente non sono iniettive; restringendole a un intervallo su cu
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="414.0" y="162.7">x</text>
     <text x="226.0" y="22.0">y</text>
-    <text x="214.0" y="98.3" text-anchor="end">π/2</text>
-    <text x="214.0" y="203.0" text-anchor="end">−π/2</text>
-    <text x="214.0" y="45.9" text-anchor="end">π</text>
+    <text x="226.0" y="89.0" text-anchor="start">π/2</text>
+    <text x="226.0" y="194.0" text-anchor="start">−π/2</text>
+    <text x="226.0" y="37.5" text-anchor="start">π</text>
     <text x="318.1" y="113.3" text-anchor="start" font-size="12">arctan</text>
     <text x="51.5" y="61.7" text-anchor="start" font-size="12">arccot</text>
   </g>
@@ -485,9 +484,8 @@ Due identità utili: $\arcsin x + \arccos x = \tfrac{\pi}{2}$ per $x \in [-1, 1]
   <g fill="currentColor" font-size="12" font-family="sans-serif">
     <text x="294.0" y="153.7">x</text>
     <text x="166.0" y="22.0">y</text>
-    <text x="154.0" y="116.1" text-anchor="end">1</text>
-    <text x="35.0" y="47.9" text-anchor="start" font-size="12">cosh</text>
-    <text x="217.5" y="163.3" text-anchor="start" font-size="12"></text>
+    <text x="154.0" y="106.0" text-anchor="end">1</text>
+    <text x="27.0" y="47.9" text-anchor="start" font-size="12">cosh</text>
     <text x="35.0" y="214.6" text-anchor="start" font-size="12">sinh</text>
   </g>
 </svg>
@@ -563,7 +561,7 @@ Dominio $\mathbb{R}$, immagine $\{-1, 0, 1\}$. Vale $|x| = x \operatorname{sgn} 
     <text x="227.2" y="153.1" text-anchor="middle">2</text>
     <text x="272.1" y="153.1" text-anchor="middle">3</text>
     <text x="131.6" y="105.4" text-anchor="end">1</text>
-    <text x="131.6" y="176.9" text-anchor="end">−1</text>
+    <text x="146.0" y="176.9" text-anchor="start">−1</text>
   </g>
 </svg>
 <figcaption>La parte intera y = [x]: una scala di gradini; il pallino pieno indica il valore assunto, quello vuoto il valore escluso.</figcaption>
