@@ -3,7 +3,7 @@
 Gli schemi del [capitolo 16](16-ciclo-for-e-algoritmi-con-cicli.md) (somma, conteggio, massimo, ricerca) funzionano anche sulle liste, con un vantaggio: i dati restano in memoria e si possono scorrere più volte, modificare, spostare. Questo capitolo raccoglie gli algoritmi più comuni, mostra come combinarli e spiega che cosa succede quando una lista viene passata a una funzione.
 
 !!! note "Prerequisiti"
-    [Liste](20-liste.md), [Parametri, visibilità e moduli](19-parametri-visibilita-e-moduli.md)
+    [Liste](20-liste.md) · [Parametri, visibilità e moduli](19-parametri-visibilita-e-moduli.md)
 
 ---
 

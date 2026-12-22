@@ -13,6 +13,7 @@ Un **algoritmo** è un procedimento descritto passo per passo, così preciso che
 
 !!! tip "Da ricordare"
     Un algoritmo deve essere:
+
     - **non ambiguo**: ogni passo è preciso e non lascia nulla all'interpretazione di chi lo esegue;
     - **eseguibile**: ogni passo si può davvero compiere, con i mezzi a disposizione;
     - **finito**: dopo un numero finito di passi termina.
@@ -35,7 +36,7 @@ Sembra completo, ma una persona lo esegue bene soprattutto perché sa già cosa 
 
 L'algoritmo del dizionario usa tre modi diversi di andare avanti, e sono gli unici che servono.
 
-- **Sequenza**: un passo dopo l'altro, nell'ordine scritto (passi 1 e 2).
+- **Sequenza**: un passo dopo l'altro, nell'ordine scritto (dal passo 1 al passo 2).
 - **Scelta**: in base a una condizione si fa una cosa oppure un'altra (passo 3: metà sinistra o metà destra).
 - **Ripetizione**: un gruppo di passi si ripete finché vale una condizione (il «torna al passo 2»).
 

@@ -139,7 +139,7 @@ I numeri «normali» del mondo decimale sono approssimati, e gli errori si vedon
 ```python
 print(0.1 + 0.2)          # 0.30000000000000004
 print(0.1 + 0.2 == 0.3)   # False
-print(f"{0.1:.20f}")      # 0.10000000000000000555: il valore vero memorizzato
+print(f"{0.1:.20f}")      # 0.10000000000000000555: prime 20 cifre del valore memorizzato
 ```
 
 Gli errori si accumulano con le operazioni:
@@ -232,7 +232,7 @@ A differenza degli interi, che non vanno mai in overflow ([capitolo 2](02-numeri
     ```
 
     ??? question "Soluzione"
-        Dopo dieci somme `x` vale `0.9999999999999999`, non `1.0`, e alla somma successiva lo supera: la condizione `x != 1.0` resta sempre vera. Si corregge con un confronto d'ordine, `while x < 1.0:`, oppure contando le iterazioni con un intero e calcolando `x = i / 10`.
+        Dopo dieci somme `x` vale `0.9999999999999999`, non `1.0`, e alla somma successiva lo supera: la condizione `x != 1.0` resta sempre vera. La soluzione migliore è contare le iterazioni con un intero (`while i < 10:`) e calcolare `x = i / 10`. Con un confronto d'ordine, `while x < 1.0:`, il ciclo termina, ma fa un'iterazione di troppo: dopo dieci somme `x` è ancora appena sotto 1, quindi ne fa un'undicesima e arriva a circa 1,1.
 
 6. Perché `(1e16 + 1.0) - 1e16` dà `0.0` mentre `(1e15 + 1.0) - 1e15` dà `1.0`?
 

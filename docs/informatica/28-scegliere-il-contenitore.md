@@ -3,7 +3,7 @@
 Liste, tuple, insiemi e dizionari si possono annidare: una lista di dizionari, un dizionario di liste, un dizionario di insiemi. Con queste combinazioni si rappresenta quasi qualunque insieme di dati, ma la stessa informazione si può organizzare in più modi, e una scelta sbagliata rende il programma lungo e lento. Questo capitolo mostra le combinazioni più utili, come ordinarle con l'argomento `key` e come scegliere la struttura partendo dalle operazioni che servono.
 
 !!! note "Prerequisiti"
-    [Tabelle](23-tabelle.md), [Dizionari](27-dizionari.md)
+    [Tabelle](23-tabelle.md) · [Dizionari](27-dizionari.md)
 
 ---
 
@@ -40,7 +40,7 @@ for r in rifugi:
 Si scorre come una lista, si filtra con una condizione, si aggiunge con `append`. Cercare un rifugio **per nome**, però, richiede una ricerca lineare.
 
 !!! warning "Attenzione"
-    Dentro una f-string delimitata da doppi apici, le chiavi si scrivono con gli apici singoli: `f"{r['nome']}"`.
+    Dentro una f-string delimitata da doppi apici, le chiavi si scrivono con gli apici singoli: `f"{r['nome']}"`. Prima di Python 3.12 era obbligatorio; nelle versioni più recenti anche i doppi apici funzionano, ma così il codice resta più leggibile e gira ovunque.
 
 ---
 
@@ -123,6 +123,7 @@ Per **raggruppare** ([capitolo 27](27-dizionari.md)) i valori del dizionario son
 per_valle = {}
 for r in rifugi:
     per_valle.setdefault(r["valle"], []).append(r["nome"])
+# con i rifugi nell'ordine del §2:
 # {'Val Masino': ['Rifugio Alpe', 'Baita del Lago'], 'Valmalenco': [...]}
 ```
 

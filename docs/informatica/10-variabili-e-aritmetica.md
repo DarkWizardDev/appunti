@@ -28,6 +28,7 @@ print(incasso_massimo)   # 1020.0
 
 !!! tip "Da ricordare"
     L'istruzione `variabile = espressione` si esegue in due tempi:
+
     1. si calcola il valore dell'espressione a **destra** del segno `=`;
     2. si fa riferire la variabile a **sinistra** a quel valore, dimenticando quello precedente.
 
@@ -127,7 +128,7 @@ Le regole:
 Quando un nome è fatto di più parole, in Python si usa per convenzione lo stile **snake_case**, con le parole separate da `_` (`prezzo_biglietto`). Un'alternativa diffusa in altri linguaggi è il **camelCase** (`prezzoBiglietto`). L'importante è essere coerenti.
 
 !!! tip "Da ricordare"
-    Nomi **descrittivi**: `area_cerchio` dice cosa contiene, `ac` no. Tre lettere risparmiate oggi costano dieci minuti di comprensione domani, soprattutto a chi legge il codice di altri.
+    Nomi **descrittivi**: `area_cerchio` dice cosa contiene, `ac` no. Qualche lettera risparmiata oggi costa dieci minuti di comprensione domani, soprattutto a chi legge il codice di altri.
 
 Un errore tipico, difficile da vedere:
 
@@ -199,7 +200,7 @@ montante = capitale * (1 + tasso / 100) ** anni
 ```
 
 !!! warning "Attenzione"
-    Le parentesi devono essere bilanciate. Leggendo l'espressione da sinistra, in ogni punto il numero di `(` aperte deve essere maggiore o uguale a quello delle `)` chiuse, e alla fine i due numeri devono essere uguali. `(a + b) * c) / (2` ha tre aperte e tre chiuse, ma è sbagliata: dopo `c` ci sono più chiuse che aperte.
+    Le parentesi devono essere bilanciate. Leggendo l'espressione da sinistra, in ogni punto il numero di `(` aperte deve essere maggiore o uguale a quello delle `)` chiuse, e alla fine i due numeri devono essere uguali. `(a + b) * c) / (2` ha due aperte e due chiuse, ma è sbagliata: dopo `c` ci sono più chiuse che aperte.
 
 ### 4.2 Interi e float insieme
 
@@ -345,7 +346,7 @@ Tre rimedi, a seconda dei casi:
 
 ## 7. Esempio: quanti fogli per una stampa
 
-**Problema.** Un documento ha `pagine` pagine e si stampa fronte-retro con due pagine per facciata, cioè 4 pagine per foglio. Quanti fogli servono, e quante facciate restano parzialmente o del tutto vuote nell'ultimo foglio?
+**Problema.** Un documento ha `pagine` pagine e si stampa fronte-retro con due pagine per facciata, cioè 4 pagine per foglio. Quanti fogli servono, e quanti posti per pagina restano vuoti nell'ultimo foglio?
 
 **A mano, con valori di esempio.** 4 pagine: 1 foglio pieno. 9 pagine: 2 fogli pieni (8 pagine) più un terzo foglio con 1 sola pagina, quindi 3 fogli; nell'ultimo foglio ci sono posti per 4 pagine e ne è occupato 1, quindi 3 posti vuoti.
 
@@ -401,7 +402,7 @@ Casi di prova: 1 pagina (1 foglio, 3 posti liberi), 4 (1 foglio, 0), 5 (2 fogli,
         c = sqrt(a ** 2 + b ** 2)
         s = v0 * t + 0.5 * a * t ** 2
         ```
-        `0.5 * a * t ** 2` è corretto perché la potenza si calcola prima del prodotto. Attenzione a non scrivere `1 / 2 * a * t ** 2` pensando che dia un intero: in Python 3 `1 / 2` vale `0.5`, quindi anche questa forma funziona.
+        `0.5 * a * t ** 2` è corretto perché la potenza si calcola prima del prodotto. Va bene anche `1 / 2 * a * t ** 2`, perché `1 / 2` vale `0.5`; sarebbe invece sbagliato `1 // 2 * a * t ** 2`, perché la divisione intera `1 // 2` vale 0.
 
 4. Dato un numero intero di tre cifre `n`, scrivere le istruzioni che calcolano la somma delle sue cifre. Provarle con 472.
 

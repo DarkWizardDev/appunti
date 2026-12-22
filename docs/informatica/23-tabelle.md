@@ -3,7 +3,7 @@
 Molti dati hanno due dimensioni: le vendite di ogni negozio in ogni mese, i posti di una sala divisi in file e poltrone, i pixel di un'immagine. In Python una tabella (o **matrice**) si rappresenta come una lista di righe, dove ogni riga è a sua volta una lista. Questo capitolo mostra come crearla, scorrerla per righe e per colonne, passarla alle funzioni e copiarla senza sorprese.
 
 !!! note "Prerequisiti"
-    [Algoritmi sulle liste](21-algoritmi-sulle-liste.md), [Tuple e comprehension](22-tuple-e-comprehension.md)
+    [Algoritmi sulle liste](21-algoritmi-sulle-liste.md) · [Tuple e comprehension](22-tuple-e-comprehension.md)
 
 ---
 
@@ -27,7 +27,7 @@ vendite = [
           2 [ 21 | 18 | 17 | 25 ]
 ```
 
-Si usano **due indici**, prima la riga e poi la colonna: `vendite[1][2]` è 14, le vendite del negozio 1 nel trimestre 2. `vendite[1]` da solo è l'intera riga `[8, 9, 14, 13]`.
+Si usano **due indici**, prima la riga e poi la colonna: `vendite[1][2]` è 14, le vendite del negozio 1 nella colonna 2, cioè nel terzo trimestre (gli indici partono da 0). `vendite[1]` da solo è l'intera riga `[8, 9, 14, 13]`.
 
 - numero di righe: `len(vendite)` → 3
 - numero di colonne: `len(vendite[0])` → 4 (la lunghezza di una riga)

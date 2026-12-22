@@ -36,6 +36,7 @@ Si beve dopo 9 minuti, a 47.1 °C
     while condizione:
         istruzioni del corpo
     ```
+
     1. Si valuta la condizione.
     2. Se è vera, si esegue il **corpo** (il blocco indentato) e si torna al punto 1.
     3. Se è falsa, il ciclo termina e si prosegue con l'istruzione dopo il blocco.
@@ -59,7 +60,7 @@ Ogni ciclo ha quattro ingredienti; conviene individuarli prima di scrivere il co
 3. **Corpo**: che cosa si fa a ogni passo?
 4. **Aggiornamento**: il corpo deve cambiare qualcosa che prima o poi renderà falsa la condizione.
 
-Le variabili che servono **dopo** il ciclo (come `minuti`) vanno create fuori dal ciclo, prima. Una variabile creata dentro il corpo viene ricreata a ogni iterazione.
+Le variabili che servono **dopo** il ciclo (come `minuti`) vanno create fuori dal ciclo, prima. Una variabile assegnata solo dentro il corpo riceve un valore nuovo a ogni iterazione, e se il ciclo non parte nemmeno una volta non esiste affatto.
 
 ### 1.2 Due tipi di ciclo
 
@@ -74,7 +75,7 @@ Le variabili che servono **dopo** il ciclo (come `minuti`) vanno create fuori da
 
     Per questo caso il ciclo `for` è più comodo ([capitolo 16](16-ciclo-for-e-algoritmi-con-cicli.md)).
 
-- **Controllato da un evento**: si ripete finché succede qualcosa, senza sapere in anticipo quando. Il tè che si raffredda è di questo tipo.
+- **Controllato da un evento**: si ripete finché non succede qualcosa, senza sapere in anticipo quando. Il tè che si raffredda è di questo tipo.
 
 ---
 
