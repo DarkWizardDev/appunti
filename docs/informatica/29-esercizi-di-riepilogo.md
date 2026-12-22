@@ -3,7 +3,7 @@
 Questo capitolo raccoglie problemi completi, del tipo che si affronta in una prova pratica di programmazione: leggere uno o più file, scegliere una struttura dati adatta, elaborare, ordinare e stampare o scrivere un risultato ben formattato. Ogni problema riporta il testo, un esempio dei file e dell'uscita attesa, qualche indicazione su come impostarlo e una soluzione completa, da aprire solo dopo averci provato.
 
 !!! note "Prerequisiti"
-    [File di testo e CSV](24-file-di-testo-e-csv.md), [Dizionari](27-dizionari.md), [Scegliere il contenitore](28-scegliere-il-contenitore.md)
+    [File di testo e CSV](24-file-di-testo-e-csv.md) · [Dizionari](27-dizionari.md) · [Scegliere il contenitore](28-scegliere-il-contenitore.md)
 
 !!! tip "Come affrontare un problema di questo tipo"
     1. Leggere tutto il testo e annotare **ingressi** (quali file, che formato) e **uscite** (che cosa stampare o scrivere, in che ordine).

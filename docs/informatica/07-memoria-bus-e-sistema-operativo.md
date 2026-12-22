@@ -28,7 +28,9 @@ La memoria è divisa in **celle**, la più piccola unità a cui si accede dirett
 
 ### 1.2 Parallelismo
 
-Ogni cella contiene un numero fisso di bit, uguale per tutte le celle e letto o scritto in un'unica operazione. È un multiplo del byte e di solito coincide con la dimensione dei registri della CPU, così un registro si riempie con un solo accesso.
+Ogni cella contiene un numero fisso di bit, uguale per tutte le celle e letto o scritto in un'unica operazione. Nel modello più semplice è un multiplo del byte e coincide con la dimensione dei registri della CPU, così un registro si riempie con un solo accesso.
+
+Nei calcolatori di oggi l'indirizzo individua quasi sempre un singolo byte, ma un accesso ne trasferisce più d'uno insieme, consecutivi: il registro si riempie comunque in un colpo solo.
 
 ### 1.3 Accesso casuale e sequenziale
 
@@ -92,7 +94,7 @@ I valori cambiano con ogni generazione di hardware; contano i rapporti.
 | tempo di accesso | pochi ns | decine di ns | decine di µs | qualche ms |
 | volatile? | sì | sì | no | no |
 
-Fra cache e disco rigido il tempo di accesso cambia di circa un milione di volte: è come la differenza fra un secondo e due settimane.
+Fra cache e disco rigido il tempo di accesso cambia di circa un milione di volte: è come la differenza fra un secondo e circa dodici giorni.
 
 ---
 
@@ -210,7 +212,7 @@ Il **sistema operativo** gestisce le risorse della macchina e offre servizi di b
 5. Qual è la differenza fra un programma e un processo? Possono esserci due processi dello stesso programma?
 
     ??? question "Soluzione"
-        Il programma è il file con le istruzioni, fermo sul disco; il processo è una sua esecuzione in corso, con memoria e risorse proprie. Sì: aprendo due finestre dello stesso editor si hanno due processi dello stesso programma, ciascuno con i propri dati.
+        Il programma è il file con le istruzioni, fermo sul disco; il processo è una sua esecuzione in corso, con memoria e risorse proprie. Sì: avviando due volte l'interprete Python, in due terminali, si hanno due processi dello stesso programma, ciascuno con i propri dati.
 
 ---
 

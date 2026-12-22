@@ -19,10 +19,16 @@ e si possono cancellare anche da questo file.
 - Corretti alcuni risultati numerici e un esercizio di [elettrolisi](chimica/30-elettrolisi.md#leggi-di-faraday); nuovo avviso sulla velocità a cui si riferisce la costante *k* nelle [leggi integrate](chimica/24-cinetica-chimica.md#5-concentrazione-e-tempo-le-leggi-integrate). Nelle [tabelle di dati](chimica/tabelle-dati.md#21-composti-inorganici) una nota segnala un valore anomalo per CS₂.
 - Sistemati i passaggi numerati che in alcuni esempi non apparivano come elenco, e le figure e gli schemi in cui le scritte si sovrapponevano alle linee.
 
+## 22 dicembre 2026 · Informatica ricontrollata
+
+- Informatica: riletti tutti i 29 capitoli e il Quiz, eseguito tutto il codice e rifatti i conti. Corretti alcuni errori, fra cui i dati elaborabili con un calcolatore più veloce ([capitolo 6](informatica/06-processore-e-ciclo-di-istruzione.md#42-lalgoritmo-conta-piu-del-processore)), il ciclo con i numeri decimali ([capitolo 4](informatica/04-numeri-reali-in-virgola-mobile.md#esercizi)) e la codifica predefinita dei file, che da Python 3.15 è UTF-8 ([capitolo 24](informatica/24-file-di-testo-e-csv.md#21-la-codifica)).
+- Informatica, capitoli 3, 8, 10, 15 e 18: alcuni elenchi puntati e numerati comparivano come testo di seguito, ora si vedono come elenchi.
+
 ## 18 dicembre 2026 · Teoremi sui limiti passo per passo
 
 - Analisi, [capitolo 10](analisi/10-limiti-di-funzioni.md#3-teoremi-sui-limiti): le dimostrazioni dei teoremi sui limiti (unicità, permanenza del segno, carabinieri, limitatezza locale, prodotto) sono riscritte con un'idea iniziale a parole, i passaggi numerati e il perché di ogni scelta di ε e δ. Un riquadro spiega le tre mosse che tornano in tutte le dimostrazioni.
 - Nuove dimostrazioni per il confronto (anche con limiti infiniti), la somma, «infinitesima per limitata», il cambio di variabile (con un esempio che mostra perché serve l'ipotesi $g(x) \neq y_0$) e il collegamento fra limiti di funzioni e di successioni.
+- La permanenza del segno usa come tolleranza la distanza di $l$ da 0 ($\varepsilon = |l|$), che rende il ragionamento più diretto; un riquadro spiega quando conviene la scelta $\varepsilon = |l|/2$ dei libri.
 
 ## 17 dicembre 2026 · Definizioni anche a parole
 

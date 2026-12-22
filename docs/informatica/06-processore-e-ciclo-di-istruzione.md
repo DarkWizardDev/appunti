@@ -192,7 +192,7 @@ Si può guardare la cosa al contrario: se il calcolatore diventa 1000 volte più
 | operazioni | dati elaborabili con un calcolatore 1000 volte più veloce |
 | --- | --- |
 | $n$ | 1000 volte tanti |
-| $n \log n$ | poco meno di 1000 volte tanti |
+| $n \log n$ | qualche centinaio di volte tanti (circa 680 se oggi $n = 10^6$) |
 | $n^2$ | $\sqrt{1000} \approx 31{,}6$ volte tanti |
 | $n^3$ | $\sqrt[3]{1000} = 10$ volte tanti |
 | $2^n$ | solo circa 10 dati in più ($2^{10} \approx 1000$) |
