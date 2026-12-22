@@ -3,7 +3,7 @@
 Finora i dati arrivavano dalla tastiera o erano scritti nel programma, e i risultati sparivano alla chiusura. I **file** permettono di leggere grandi quantità di dati preparati altrove e di salvare i risultati in modo permanente. Questo capitolo tratta i file di testo: come aprirli, leggerli riga per riga, scomporre le righe in campi, scrivere risultati e usare il formato CSV.
 
 !!! note "Prerequisiti"
-    [Stringhe](11-stringhe.md), [Algoritmi sulle liste](21-algoritmi-sulle-liste.md)
+    [Stringhe](11-stringhe.md) · [Algoritmi sulle liste](21-algoritmi-sulle-liste.md)
 
 ---
 
@@ -39,7 +39,7 @@ f.close()
 
 ### 2.1 La codifica
 
-Un file di testo è una sequenza di byte che va interpretata con una codifica ([capitolo 5](05-codifica-dei-caratteri.md)). Se non la si indica, Python usa quella predefinita del sistema operativo, che non è la stessa su tutti i computer: un file con lettere accentate scritto su un sistema può apparire con caratteri strani su un altro. Conviene quindi indicare **sempre** `encoding="utf-8"`, la codifica oggi più diffusa.
+Un file di testo è una sequenza di byte che va interpretata con una codifica ([capitolo 5](05-codifica-dei-caratteri.md)). Se non la si indica, fino alla versione 3.14 Python usa quella predefinita del sistema operativo, che non è la stessa su tutti i computer: un file con lettere accentate scritto su un sistema può apparire con caratteri strani su un altro. Dalla versione 3.15 la codifica predefinita è UTF-8 ovunque. Conviene comunque indicare **sempre** `encoding="utf-8"`, la codifica oggi più diffusa: il programma si comporta allo stesso modo con qualunque versione.
 
 ### 2.2 Dove si trova il file
 
@@ -194,7 +194,7 @@ for riga in f:
     anno = int(anno)
 ```
 
-`split` accetta un secondo argomento, il numero massimo di divisioni: `"Lago di Garda 370".rsplit(" ", 1)` divide solo all'**ultimo** spazio e dà `['Lago di Garda', '370']`, utile quando l'ultimo campo è un numero e il primo può contenere spazi.
+`split` accetta un secondo argomento, il numero massimo di divisioni, contate da sinistra. La variante `rsplit` le conta da destra: `"Lago di Garda 370".rsplit(" ", 1)` divide solo all'**ultimo** spazio e dà `['Lago di Garda', '370']`, utile quando l'ultimo campo è un numero e il primo può contenere spazi.
 
 ### 5.3 Esempio completo
 
@@ -250,7 +250,7 @@ Il barone rampante,Italo Calvino,1957
 "Uno, nessuno e centomila",Luigi Pirandello,1926
 ```
 
-La seconda riga mostra il problema: un campo che contiene il delimitatore va racchiuso fra virgolette, e `split(",")` lo spezzerebbe in due. Il delimitatore poi non è sempre la virgola: nei paesi dove la virgola è il separatore decimale, come l'Italia, si usa spesso il punto e virgola.
+L'ultima riga mostra il problema: un campo che contiene il delimitatore va racchiuso fra virgolette, e `split(",")` lo spezzerebbe in due. Il delimitatore poi non è sempre la virgola: nei paesi dove la virgola è il separatore decimale, come l'Italia, si usa spesso il punto e virgola.
 
 Il modulo `csv` gestisce tutti questi casi:
 
@@ -325,7 +325,7 @@ with open("riepilogo.csv", "w", encoding="utf-8", newline="") as out:
         ```
         La barra rovesciata in fondo alla prima riga permette di continuare l'istruzione sulla riga successiva.
 
-3. Il file `voti.txt` contiene righe come `Bianchi Luca 27`: cognome, nome e voto, separati da spazi. Alcune persone hanno due cognomi (`De Luca Marta 30`). Stampare il nome completo di chi ha il voto più alto.
+3. Il file `voti.txt` contiene righe come `Bianchi Luca 27`: cognome, nome e voto, separati da spazi. Alcuni cognomi sono formati da due parole (`De Luca Marta 30`). Stampare il nome completo di chi ha il voto più alto.
 
     ??? question "Soluzione"
         Il voto è sempre l'ultimo campo: si divide all'ultimo spazio.

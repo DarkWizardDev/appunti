@@ -3,7 +3,7 @@
 Un programma vero incontra situazioni anomale: l'utente scrive «dodici» invece di 12, un file non esiste, una riga di dati è incompleta. Python segnala questi problemi con le **eccezioni**. Questo capitolo spiega come leggerle, come gestirle senza far terminare il programma e come segnalarne di proprie dalle funzioni che scriviamo.
 
 !!! note "Prerequisiti"
-    [Funzioni](18-funzioni.md), [File di testo e CSV](24-file-di-testo-e-csv.md)
+    [Funzioni](18-funzioni.md) · [File di testo e CSV](24-file-di-testo-e-csv.md)
 
 ---
 
@@ -217,7 +217,7 @@ main()
 Alcune osservazioni:
 
 - `leggi_misure` non stampa nulla e non chiede nulla: **segnala** i problemi. Il `try` interno cattura il `ValueError` di `float` solo per sollevarne uno con un messaggio più utile, che indica la riga.
-- `main` decide la politica: se il file non c'è si richiede il nome; se i dati sono sbagliati si avvisa e si termina, perché chiedere un altro file non aiuterebbe.
+- `main` decide la politica: se il file non c'è si richiede il nome; se i dati sono sbagliati si avvisa e si termina, perché il file va prima corretto.
 - `enumerate(f, start=1)` numera le righe a partire da 1, come le conta un essere umano.
 - Il controllo «fuori scala» non è un errore di Python: è una regola del problema, che la funzione fa rispettare con `raise`.
 

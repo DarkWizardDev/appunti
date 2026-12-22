@@ -13,6 +13,7 @@ La soluzione più naturale imita quello che facciamo a mano: un bit per il segno
 
 !!! tip "Da ricordare"
     Nella codifica **modulo e segno** su $N$ bit:
+
     - il primo bit (l'MSB) è il segno: 0 per positivo, 1 per negativo;
     - gli altri $N-1$ bit contengono il valore assoluto (il **modulo**) in binario.
 
@@ -39,8 +40,9 @@ Per sommare due numeri in modulo e segno si fa quello che si fa a mano con i num
 
 !!! tip "Da ricordare"
     Somma $A + B$ in modulo e segno su $N$ bit:
+
     - **segni uguali**: si sommano i moduli (gli ultimi $N-1$ bit) e il risultato prende quel segno. Se la somma dei moduli non sta in $N-1$ bit c'è **overflow**;
-    - **segni diversi**: si sottrae il modulo minore dal maggiore e il risultato prende il segno di quello con il modulo maggiore. Qui l'overflow è impossibile, perché il risultato è più piccolo, in valore assoluto, di uno dei due addendi.
+    - **segni diversi**: si sottrae il modulo minore dal maggiore e il risultato prende il segno di quello con il modulo maggiore. Qui l'overflow è impossibile, perché il modulo del risultato non supera il maggiore dei due moduli. Se i moduli sono uguali il risultato è zero, che si scrive con il segno 0.
 
 Tre esempi su 8 bit (1 bit di segno e 7 di modulo):
 
@@ -122,6 +124,7 @@ Lo stesso procedimento, applicato a un numero negativo, dà il suo opposto posit
 
 !!! info "Approfondimento"
     Due scorciatoie equivalenti.
+
     - Il complemento a due di $-x$ su $N$ bit è il binario naturale di $2^N - x$. Per $-22$ su 6 bit: $64 - 22 = 42 = 101010_2$.
     - A mano: si copiano i bit da destra fino al primo 1 compreso, poi si invertono tutti gli altri. $010110$ → si copiano «10», si invertono «0101» in «1010» → $101010$.
 

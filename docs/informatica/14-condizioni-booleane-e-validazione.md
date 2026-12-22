@@ -131,12 +131,12 @@ Negare una condizione composta richiede attenzione. Le leggi di De Morgan dicono
 
     Negando, `and` diventa `or` e viceversa, e ogni condizione si nega.
 
-Esempio: la spedizione è gratuita se l'ordine supera i 49 € **e** la destinazione è in Italia. Quando si paga?
+Esempio: la spedizione è gratuita se l'ordine è di almeno 49 € **e** la destinazione è in Italia. Quando si paga?
 
 ```python
-gratuita = totale > 49 and paese == "Italia"
+gratuita = totale >= 49 and paese == "Italia"
 # la negazione:
-a_pagamento = totale <= 49 or paese != "Italia"
+a_pagamento = totale < 49 or paese != "Italia"
 ```
 
 Si paga se l'ordine è basso **oppure** se si spedisce all'estero (o entrambe le cose).

@@ -19,7 +19,7 @@ vuoto = set()
 !!! warning "Attenzione"
     `{}` **non** è un insieme vuoto ma un dizionario vuoto ([capitolo 27](27-dizionari.md)). L'insieme vuoto si scrive `set()`.
 
-Gli elementi devono essere **immutabili**: numeri, stringhe, tuple sì; liste, insiemi e dizionari no (`{[1, 2]}` dà `TypeError`). Il motivo è che l'insieme decide dove conservare un elemento in base al suo valore, e un valore che cambia si «perderebbe».
+Gli elementi devono essere **immutabili**: numeri, stringhe e tuple (se a loro volta contengono solo valori immutabili) sì; liste, insiemi e dizionari no (`{[1, 2]}` dà `TypeError`). Il motivo è che l'insieme decide dove conservare un elemento in base al suo valore, e un valore che cambia si «perderebbe».
 
 ### 1.1 Nessun ordine, nessun indice
 

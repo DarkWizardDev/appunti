@@ -106,13 +106,13 @@ Con 1 bit si scrivono 2 numeri (0, 1); con 2 bit 4 numeri (00, 01, 10, 11); ogni
 | 16 | 65 536 | 0 | 65 535 |
 | 32 | 4 294 967 296 | 0 | 4 294 967 295 |
 
-Al contrario, per scrivere un numero $x$ servono almeno $\lceil \log_2 (x+1) \rceil$ bit. Per esempio 1000 richiede 10 bit, perché $2^9 = 512 \le 1000 < 1024 = 2^{10}$.
+Al contrario, per scrivere un numero $x \ge 1$ servono almeno $\lceil \log_2 (x+1) \rceil$ bit. Per esempio 1000 richiede 10 bit, perché $2^9 = 512 \le 1000 < 1024 = 2^{10}$.
 
 ### 3.1 Bit, byte, word
 
 - Il **bit** è la singola cifra binaria.
 - Il **byte** è un gruppo di 8 bit, l'unità con cui si misurano memorie e file.
-- La **word** (parola) è il numero di byte che il processore tratta in un colpo solo: tipicamente 1, 2, 4 o 8 byte.
+- La **word** (parola) è il gruppo di byte che il processore tratta in un colpo solo: tipicamente 1, 2, 4 o 8 byte.
 
 In un numero binario il bit più a sinistra, che ha il peso maggiore, si chiama **MSB** (*most significant bit*, bit più significativo); quello più a destra è l'**LSB** (*least significant bit*).
 
@@ -211,7 +211,7 @@ Anche qui si procede in colonna. Quando si deve fare $0 - 1$ si prende in **pres
 Esempio, $12 - 5$ su 4 bit:
 
 ```text
-prestiti    1 1 1
+prestiti  1 1 1
           1 1 0 0     (12)
         - 0 1 0 1     (5)
         ---------
