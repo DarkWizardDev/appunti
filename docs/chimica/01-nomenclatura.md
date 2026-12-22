@@ -135,7 +135,7 @@ Procedura: rompi idealmente ogni legame, sposta tutti gli elettroni di legame da
 | 7 | Bilancio di carica: la somma dei n.o. è 0 in una specie neutra ed è uguale alla carica in uno ione poliatomico. | È la regola che si usa per ricavare il n.o. incognito. |
 
 !!! info "Approfondimento: quando l'ossigeno è positivo"
-    L'ossigeno ha numero di ossidazione positivo solo quando è legato al fluoro: nel difluoruro di ossigeno OF₂, dove O = +2, e nel più raro O₂F₂, dove O = +1. Il motivo è che il fluoro è l'unico elemento più elettronegativo dell'ossigeno. Per la stessa ragione il fluoro ha solo n.o. −1 nei composti (e 0 allo stato elementare): non c'è nulla di più elettronegativo di lui, quindi non può mai cedere elettroni.
+    Nei composti che si incontrano di solito l'ossigeno ha numero di ossidazione positivo solo quando è legato al fluoro: nel difluoruro di ossigeno OF₂, dove O = +2, e nel più raro O₂F₂, dove O = +1. Il motivo è che il fluoro è l'unico elemento più elettronegativo dell'ossigeno. Per la stessa ragione il fluoro ha solo n.o. −1 nei composti (e 0 allo stato elementare): non c'è nulla di più elettronegativo di lui, quindi non può mai cedere elettroni.
 
 ### 3.3 Perché i gruppi 1 e 2 hanno un solo stato di ossidazione
 

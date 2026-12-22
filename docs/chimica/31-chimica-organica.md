@@ -74,7 +74,7 @@ Allungando la catena crescono la massa e le forze di London, e lo stato fisico c
 | --- | --- | --- |
 | da C₁ a C₄ | gas | gas naturale (metano), GPL (propano e butano) |
 | da C₅ a circa C₁₇ | liquidi | benzina (circa C₅-C₁₀), cherosene (C₁₀-C₁₆), gasolio |
-| oltre C₁₇ | liquidi densi, poi solidi | oli lubrificanti, vaselina, paraffina, bitume |
+| oltre C₁₇ | solidi cerosi; liquidi densi le miscele con molte ramificazioni | oli lubrificanti, vaselina, paraffina, bitume |
 
 Tutte queste miscele si ottengono dal petrolio per **distillazione frazionata**, separando gli alcani in base alla temperatura di ebollizione.
 

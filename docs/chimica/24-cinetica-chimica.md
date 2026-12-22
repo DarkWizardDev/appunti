@@ -466,7 +466,7 @@ $$\ln\frac{k_3}{k_1} = \frac{9{,}96\cdot10^{4}}{8{,}314}\left(\frac{1}{298{,}15}
 
 **Risultato.** $E_a \approx 100$ kJ/mol; a 60 °C $k \approx 1{,}4\cdot10^{-3}$ s⁻¹, circa 70 volte più che a 25 °C.
 
-La stessa equazione spiega due fatti di cucina. In una pentola a pressione l'acqua bolle a circa 120 °C invece che a 100 °C; per un processo con $E_a$ intorno a 60 kJ/mol la velocità aumenta di $e^{(60\,000/8{,}314)(1/373 - 1/393)} \approx 2{,}7$ volte, e i tempi di cottura si riducono a circa un terzo. Al contrario, in frigorifero a 4 °C le reazioni che guastano il cibo, con energie di attivazione simili, vanno circa quattro volte più piano che a temperatura ambiente.
+La stessa equazione spiega due fatti di cucina. In una pentola a pressione l'acqua bolle a circa 120 °C invece che a 100 °C; per un processo con $E_a$ intorno a 60 kJ/mol la velocità aumenta di $e^{(60\,000/8{,}314)(1/373 - 1/393)} \approx 2{,}7$ volte, e i tempi di cottura si riducono a circa un terzo. Al contrario, in frigorifero a 4 °C le reazioni che guastano il cibo, con energie di attivazione simili, vanno da quattro a sei volte più piano che a temperatura ambiente (20-25 °C).
 
 ## 9. La catalisi
 
